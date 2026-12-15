@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-15T14:43:34.486Z",
+ "updatedAt": "2026-12-15T14:47:32.242Z",
  "items": [
   {
    "id": "127950",
@@ -1159,17 +1159,121 @@
    "url": "https://www.musee-rodin.fr/musee/expositions/rodin-selon-rilke"
   },
   {
-   "id": "pompidou-cezanne",
+   "id": "gp-cezanne",
    "title": "Cézanne et nous",
    "teaser": "",
    "venue": "Grand Palais",
-   "address": "Paris 75008",
-   "start": null,
+   "address": "3 avenue du Général Eisenhower 75008 Paris",
+   "start": "2026-09-23T00:00:00.000Z",
    "end": "2027-01-17T00:00:00.000Z",
    "image": null,
    "price": "",
    "free": false,
-   "url": "https://www.centrepompidou.fr/fr/programme/agenda/evenement/2s1FNB8"
+   "url": "https://www.grandpalais.fr/fr/programme/cezanne-et-nous"
+  },
+  {
+   "id": "gp-ninagawa",
+   "title": "Mika Ninagawa with EiM. Alive with Shadows",
+   "teaser": "",
+   "venue": "Grand Palais",
+   "address": "3 avenue du Général Eisenhower 75008 Paris",
+   "start": "2026-12-16T00:00:00.000Z",
+   "end": "2027-03-21T00:00:00.000Z",
+   "image": null,
+   "price": "",
+   "free": false,
+   "url": "https://www.grandpalais.fr/fr/programme/mika-ninagawa-eim-alive-shadows"
+  },
+  {
+   "id": "gp-girls",
+   "title": "Girls. Adolescence, mode, rébellion",
+   "teaser": "",
+   "venue": "Grand Palais",
+   "address": "3 avenue du Général Eisenhower 75008 Paris",
+   "start": "2026-12-09T00:00:00.000Z",
+   "end": "2027-03-21T00:00:00.000Z",
+   "image": null,
+   "price": "",
+   "free": false,
+   "url": "https://www.grandpalais.fr/fr/programme/girls-adolescence-mode-rebellion"
+  },
+  {
+   "id": "gp-oli",
+   "title": "Le Musée Imaginaire d'Oli",
+   "teaser": "",
+   "venue": "Grand Palais",
+   "address": "3 avenue du Général Eisenhower 75008 Paris",
+   "start": "2026-12-02T00:00:00.000Z",
+   "end": "2027-02-21T00:00:00.000Z",
+   "image": null,
+   "price": "",
+   "free": false,
+   "url": "https://www.grandpalais.fr/fr/programme/le-musee-imaginaire-doli"
+  },
+  {
+   "id": "pp-gonzales",
+   "title": "Eva Gonzalès. Parcours d’une artiste libre",
+   "teaser": "",
+   "venue": "Petit Palais",
+   "address": "Avenue Winston Churchill 75008 Paris",
+   "start": "2026-09-15T00:00:00.000Z",
+   "end": "2027-01-24T00:00:00.000Z",
+   "image": null,
+   "price": "",
+   "free": false,
+   "url": "https://www.petitpalais.paris.fr/decouvrir-la-programmation/expositions/eva-gonzales"
+  },
+  {
+   "id": "pp-visionnaires",
+   "title": "Visionnaires. Carte blanche à Prune Nourry",
+   "teaser": "",
+   "venue": "Petit Palais",
+   "address": "Avenue Winston Churchill 75008 Paris",
+   "start": "2026-10-20T00:00:00.000Z",
+   "end": "2027-01-24T00:00:00.000Z",
+   "image": null,
+   "price": "",
+   "free": true,
+   "url": "https://www.petitpalais.paris.fr/decouvrir-la-programmation/expositions/visionnaires"
+  },
+  {
+   "id": "pp-bruxelles",
+   "title": "Bruxelles 1900",
+   "teaser": "",
+   "venue": "Petit Palais",
+   "address": "Avenue Winston Churchill 75008 Paris",
+   "start": "2026-11-10T00:00:00.000Z",
+   "end": "2027-04-25T00:00:00.000Z",
+   "image": null,
+   "price": "",
+   "free": false,
+   "url": "https://www.petitpalais.paris.fr/decouvrir-la-programmation/expositions/bruxelles-1900"
+  },
+  {
+   "id": "marmottan-paysages",
+   "title": "Histoires de paysages. De Monet à Hockney (1890-2026)",
+   "teaser": "",
+   "venue": "Musée Marmottan Monet",
+   "address": "2 rue Louis Boilly 75016 Paris",
+   "start": "2026-09-24T00:00:00.000Z",
+   "end": "2027-01-31T00:00:00.000Z",
+   "image": null,
+   "price": "",
+   "free": false,
+   "url": "https://www.marmottan.fr/expositions/histoires-de-paysages/"
+  },
+  {
+   "id": "marmottan-soriano",
+   "title": "Monet / Soriano. Cartographie du Mont Kolsås",
+   "teaser": "",
+   "venue": "Musée Marmottan Monet",
+   "address": "2 rue Louis Boilly 75016 Paris",
+   "start": "2026-09-24T00:00:00.000Z",
+   "end": "2027-01-31T00:00:00.000Z",
+   "image": null,
+   "price": "",
+   "free": false,
+   "url": "https://www.marmottan.fr/expositions/monet-soriano/"
   },
   {
    "id": "pompidou-vies-minuscules",
