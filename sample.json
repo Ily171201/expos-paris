@@ -1,0 +1,6 @@
+{ "demo": true, "updatedAt": "2026-12-15T12:00:00Z", "items": [
+ {"id":"d1","title":"Peintures, 1880–1910","teaser":"Exemple de description.","venue":"Musée d'exemple","start":"2026-09-20T00:00:00Z","end":"2026-12-19T00:00:00Z","free":false,"price":"14 €","url":"https://example.org","image":null},
+ {"id":"d2","title":"Photographies d'hiver","teaser":"Exemple de description.","venue":"Autre musée","start":"2026-12-10T00:00:00Z","end":"2026-12-27T00:00:00Z","free":true,"price":"Gratuit","url":"https://example.org","image":null},
+ {"id":"d3","title":"Sculptures contemporaines","teaser":"Exemple de description.","venue":"Troisième lieu","start":"2026-11-02T00:00:00Z","end":"2027-03-14T00:00:00Z","free":false,"price":"14 €","url":"https://example.org","image":null},
+ {"id":"d4","title":"Dessins et estampes","teaser":"Exemple de description.","venue":"Musée d'exemple","start":"2026-12-12T00:00:00Z","end":"2027-02-01T00:00:00Z","free":true,"price":"Gratuit","url":"https://example.org","image":null}
+]}
