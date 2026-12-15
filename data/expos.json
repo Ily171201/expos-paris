@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-15T15:31:52.181Z",
+ "updatedAt": "2026-12-15T15:36:15.682Z",
  "items": [
   {
    "id": "127950",
@@ -953,7 +953,7 @@
   {
    "id": "louvre-zurbaran",
    "title": "Zurbarán",
-   "teaser": "",
+   "teaser": "Rétrospective co-organisée avec la National Gallery de Londres et l’Art Institute of Chicago : grandes commandes monastiques andalouses, portraits, natures mortes et œuvres de son fils Juan.",
    "venue": "Musée du Louvre",
    "address": "Rue de Rivoli 75001 Paris",
    "start": "2026-10-07T00:00:00.000Z",
@@ -966,7 +966,7 @@
   {
    "id": "louvre-sculpter-la-couleur",
    "title": "Sculpter la couleur",
-   "teaser": "",
+   "teaser": "La sculpture espagnole du XVIIe siècle en bois polychromé, avec un paso de procession de Gregorio Fernández présenté à hauteur d’homme.",
    "venue": "Musée du Louvre",
    "address": "Rue de Rivoli 75001 Paris",
    "start": "2026-10-07T00:00:00.000Z",
@@ -979,7 +979,7 @@
   {
    "id": "louvre-photo",
    "title": "Louvre Photo",
-   "teaser": "",
+   "teaser": "Plus de 300 photographies du Louvre, de ses œuvres et de ses coulisses, de l’invention de la photographie à aujourd’hui.",
    "venue": "Musée du Louvre",
    "address": "Rue de Rivoli 75001 Paris",
    "start": "2026-11-04T00:00:00.000Z",
@@ -992,7 +992,7 @@
   {
    "id": "louvre-eau-primordiale",
    "title": "L'Eau primordiale",
-   "teaser": "",
+   "teaser": "Les débuts de l’irrigation et des ouvrages hydrauliques en Mésopotamie antique, à partir des seules collections du musée.",
    "venue": "Musée du Louvre",
    "address": "Rue de Rivoli 75001 Paris",
    "start": "2026-05-20T00:00:00.000Z",
@@ -1005,7 +1005,7 @@
   {
    "id": "louvre-lacoste",
    "title": "La donation Michel Lacoste au musée du Louvre",
-   "teaser": "",
+   "teaser": "Cent pièces d’orfèvrerie française du XVIe au XVIIIe siècle, données au Louvre par Michel Lacoste en novembre 2025.",
    "venue": "Musée du Louvre",
    "address": "Rue de Rivoli 75001 Paris",
    "start": "2026-06-26T00:00:00.000Z",
@@ -1016,48 +1016,9 @@
    "url": "https://www.louvre.fr/agenda/expositions/la-donation-michel-lacoste-au-musee-du-louvre"
   },
   {
-   "id": "louvre-art-romain",
-   "title": "L'art romain du Louvre",
-   "teaser": "",
-   "venue": "Musée du Louvre",
-   "address": "Rue de Rivoli 75001 Paris",
-   "start": "2026-06-11T00:00:00.000Z",
-   "end": "2027-04-18T00:00:00.000Z",
-   "image": "https://api-www.louvre.fr/sites/default/files/2026-03/mosaique-de-sol-le-jugement-de-paris.jpg",
-   "price": "",
-   "free": false,
-   "url": "https://www.louvre.fr/agenda/expositions/l-art-romain-du-louvre"
-  },
-  {
-   "id": "louvre-crosscurrents",
-   "title": "Crosscurrents",
-   "teaser": "",
-   "venue": "Musée du Louvre",
-   "address": "Rue de Rivoli 75001 Paris",
-   "start": "2026-06-19T00:00:00.000Z",
-   "end": "2027-01-24T00:00:00.000Z",
-   "image": "https://api-www.louvre.fr/sites/default/files/2026-07/aiguiere-provenant-du-gujarat-1585-1615-departement-des-arts-de-l-islam_1.jpg",
-   "price": "",
-   "free": false,
-   "url": "https://www.louvre.fr/agenda/expositions/crosscurrents"
-  },
-  {
-   "id": "louvre-islamic-art",
-   "title": "From the Louvre: Masterpieces of Islamic Art",
-   "teaser": "",
-   "venue": "Musée du Louvre",
-   "address": "Rue de Rivoli 75001 Paris",
-   "start": "2026-09-26T00:00:00.000Z",
-   "end": "2027-01-18T00:00:00.000Z",
-   "image": "https://api-www.louvre.fr/sites/default/files/2026-08/coupe-aux-oiseaux-et-au-decor-vegetal.jpg",
-   "price": "",
-   "free": false,
-   "url": "https://www.louvre.fr/agenda/expositions/from-the-louvre-masterpieces-of-islamic-art"
-  },
-  {
    "id": "rodin-rilke",
    "title": "Rodin selon Rilke",
-   "teaser": "",
+   "teaser": "Les sculptures de Rodin éclairées par des extraits des écrits de Rilke, en six sections, pour le centenaire de la disparition du poète.",
    "venue": "Musée Rodin",
    "address": "77 rue de Varenne 75007 Paris",
    "start": "2026-12-15T00:00:00.000Z",
@@ -1239,7 +1200,7 @@
   {
    "id": "jacquemart-tintoret",
    "title": "Éternel Tintoret",
-   "teaser": "Find out all about Timeless Tintoretto at the Musée Jacquemart-André in Paris.",
+   "teaser": "Un panorama complet de la carrière du Tintoret, une première en France : une quarantaine de peintures et d’œuvres graphiques, et son influence sur la peinture française du XIXe siècle.",
    "venue": "Musée Jacquemart-André",
    "address": "158 boulevard Haussmann 75008 Paris",
    "start": "2026-09-11T00:00:00.000Z",
@@ -1252,7 +1213,7 @@
   {
    "id": "flv-fayet",
    "title": "Gustave Fayet, Collectionneur – Créateur. Icônes de l’art moderne",
-   "teaser": "",
+   "teaser": "Collectionneur puis créateur méconnu (1865-1925), Gustave Fayet est présenté à travers 728 œuvres et documents, dans tous les espaces de la Fondation.",
    "venue": "Fondation Louis Vuitton",
    "address": "8 avenue du Mahatma Gandhi 75116 Paris",
    "start": "2026-10-09T00:00:00.000Z",
@@ -1278,7 +1239,7 @@
   {
    "id": "qb-mivekannin",
    "title": "Violence silencieuse. Sous le regard de Roméo Mivekannin",
-   "teaser": "",
+   "teaser": "L’artiste franco-béninois Roméo Mivekannin interroge l’héritage colonial des musées et la violence silencieuse des images des exhibitions ethnographiques à Paris.",
    "venue": "Musée du quai Branly – Jacques Chirac",
    "address": "37 quai Branly 75007 Paris",
    "start": "2026-11-10T00:00:00.000Z",
@@ -1286,7 +1247,7 @@
    "image": null,
    "price": "",
    "free": false,
-   "url": "https://quaibranly.fr/en/exhibitions-and-events/at-the-museum"
+   "url": "https://quaibranly.fr/en/exhibitions-and-events/at-the-museum/exhibitions/event-details/e/silent-violence-41153"
   },
   {
    "id": "qb-premieres-nations",
@@ -1294,10 +1255,10 @@
    "start": "2026-09-28T00:00:00.000Z",
    "end": "2027-01-16T00:00:00.000Z",
    "url": "https://quaibranly.fr/en/exhibitions-and-events/at-the-museum/exhibitions/event-details/e/first-nations-41155",
-   "teaser": "Arts and Civilizations of Africa, Asia, Oceania and the Americas | Exhibitions, Live shows, Colloquiums and Conferences.",
+   "teaser": "Histoire, art et cultures des Premières Nations de la côte nord-ouest de l’Amérique du Nord.",
    "venue": "Musée du quai Branly – Jacques Chirac",
    "address": "37 quai Branly 75007 Paris",
-   "image": null,
+   "image": "https://www.quaibranly.fr/sites/default/files/styles/landscape_16_9_full_overflow_xl/public/2026-08/RVB_Premi%C3%A8res-Nations_Pack-WEB-5-1440x615.jpg.avif?itok=qkTysW9F",
    "price": "",
    "free": false
   },
@@ -1307,7 +1268,7 @@
    "start": "2026-03-12T00:00:00.000Z",
    "end": "2027-02-21T00:00:00.000Z",
    "url": null,
-   "teaser": "",
+   "teaser": "Projet lauréat de la résidence sonore 2025.",
    "venue": "Musée du quai Branly – Jacques Chirac",
    "address": "37 quai Branly 75007 Paris",
    "image": null,
