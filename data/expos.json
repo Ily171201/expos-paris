@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-15T15:43:30.213Z",
+ "updatedAt": "2026-12-15T15:52:11.221Z",
  "items": [
   {
    "id": "126203",
@@ -841,7 +841,7 @@
    "address": "77 rue de Varenne 75007 Paris",
    "start": "2026-12-15T00:00:00.000Z",
    "end": "2027-04-18T00:00:00.000Z",
-   "image": null,
+   "image": "https://www.musee-rodin.fr/sites/default/files/styles/diaporama_mav/public/2026-11/261028_mr_expo_rodin_selon_rilke_banniere_site_1600x730.jpg?itok=6q3x2clO",
    "price": "",
    "free": false,
    "url": "https://www.musee-rodin.fr/musee/expositions/rodin-selon-rilke"
@@ -1023,7 +1023,7 @@
    "address": "158 boulevard Haussmann 75008 Paris",
    "start": "2026-09-11T00:00:00.000Z",
    "end": "2027-01-24T00:00:00.000Z",
-   "image": null,
+   "image": "https://www.musee-jacquemart-andre.com/sites/default/files/styles/oeuvre_lightbox/public/2026-08/tintoret_deploration_christ_foule_ange.png.webp?itok=1Zd7FRWh",
    "price": "",
    "free": false,
    "url": "https://www.musee-jacquemart-andre.com/en/timeless-tintoretto"
@@ -1036,10 +1036,10 @@
    "address": "8 avenue du Mahatma Gandhi 75116 Paris",
    "start": "2026-10-09T00:00:00.000Z",
    "end": "2027-03-08T00:00:00.000Z",
-   "image": null,
+   "image": "https://flv-prd-oxud8mggj93od145.imgix.net/a3a288a0-f449-41a7-bbcc-fdad7e93aed4/FayetV1.png?auto=compress%2Cformat&fit=min&fm=pjpg&q=80&rect=119%2C0%2C5770%2C2881&w=1920&dpr=1&dpi=72&cs=srgb&s=4d0a4db2e7ecf6c6986978c126497617",
    "price": "",
    "free": false,
-   "url": "https://www.fondationlouisvuitton.fr"
+   "url": "https://www.fondationlouisvuitton.fr/fr/evenements/gustave-fayet-collectionneur-createur"
   },
   {
    "id": "flv-openspace",
@@ -1049,10 +1049,10 @@
    "address": "8 avenue du Mahatma Gandhi 75116 Paris",
    "start": "2026-10-09T00:00:00.000Z",
    "end": "2027-01-18T00:00:00.000Z",
-   "image": null,
+   "image": "https://flv-prd-oxud8mggj93od145.imgix.net/1adb2bfe-8736-4cc9-a8f6-72732fbd52bf/MohammadAlfaraj1.jpg?auto=compress%2Cformat&fit=min&fm=pjpg&q=80&rect=0%2C269%2C3024%2C1514&w=1920&dpr=1&dpi=72&cs=srgb&s=33fab25f7e32142e2f668157066a05ad",
    "price": "",
    "free": false,
-   "url": "https://www.fondationlouisvuitton.fr"
+   "url": "https://www.fondationlouisvuitton.fr/fr/evenements/open-space-19-mohammad-alfaraj"
   },
   {
    "id": "qb-mivekannin",
@@ -1062,7 +1062,7 @@
    "address": "37 quai Branly 75007 Paris",
    "start": "2026-11-10T00:00:00.000Z",
    "end": "2027-04-04T00:00:00.000Z",
-   "image": null,
+   "image": "https://www.quaibranly.fr/sites/default/files/styles/landscape_16_9_full_overflow_xl/public/2026-11/RVB_Violence-Silencieuse_Pack-WEB-1-390x390_1.jpg.avif?itok=6Grcc-3u",
    "price": "",
    "free": false,
    "url": "https://quaibranly.fr/en/exhibitions-and-events/at-the-museum/exhibitions/event-details/e/silent-violence-41153"
@@ -1085,7 +1085,7 @@
    "title": "Echoes of the tides (Échos des marées)",
    "start": "2026-03-12T00:00:00.000Z",
    "end": "2027-02-21T00:00:00.000Z",
-   "url": null,
+   "url": "https://quaibranly.fr/en/exhibitions-and-events/at-the-museum/exhibitions/event-details/e/echoes-of-the-tide-de-yo-e-ryou",
    "teaser": "Projet lauréat de la résidence sonore 2025.",
    "venue": "Musée du quai Branly – Jacques Chirac",
    "address": "37 quai Branly 75007 Paris",
@@ -1096,10 +1096,10 @@
   {
    "teaser": "Environ 700 œuvres de plus de 70 artistes : un hommage à la photographie pour le bicentenaire de son invention, avec une œuvre de Barbara Kruger dans la Rotonde.",
    "address": "2 rue de Viarmes 75001 Paris",
-   "image": null,
+   "image": "https://www.pinaultcollection.com/www.pinaultcollection.com/p/expo/main/bkr_36911_untitled_remember_me_1988_2020.jpg",
    "price": "",
    "free": false,
-   "url": "https://www.pinaultcollection.com/boursedecommerce/fr",
+   "url": "https://www.pinaultcollection.com/fr/boursedecommerce/remember-me",
    "id": "bourse-remember-me",
    "title": "Remember Me. Chefs-d’œuvre photographiques de la Collection Pinault",
    "venue": "Bourse de Commerce — Pinault Collection",
@@ -1135,10 +1135,10 @@
   {
    "teaser": "Pour son centenaire, la maison Fragonard présente environ 270 peintures et objets du XVIIIe siècle dans les salons de la Monnaie, avec un parcours olfactif.",
    "address": "11 quai de Conti 75006 Paris",
-   "image": null,
+   "image": "https://www.monnaiedeparis.fr/media/contentmanager/content/1920_x_864-FLACON.jpg",
    "price": "",
    "free": false,
-   "url": null,
+   "url": "https://www.monnaiedeparis.fr/fr/exposition-fragonard-100-ans-collections-savoir-faire",
    "id": "monnaie-fragonard",
    "title": "Fragonard, 100 ans de collections et de savoir-faire",
    "venue": "Monnaie de Paris",
