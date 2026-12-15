@@ -14,7 +14,7 @@
 :root{--bg:#FAF7F2;--ink:#1C1A19;--mute:#7A726B;--line:#D9D2C8;--wine:#6B1E3A;--tone:#E7DFD3}
 *{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
 html{-webkit-text-size-adjust:100%}
-body{background:var(--bg);color:var(--ink);font:400 15px/1.45 Jost,system-ui,sans-serif;padding-bottom:96px}
+body{background:var(--bg);color:var(--ink);font:400 15px/1.45 Jost,system-ui,sans-serif;padding-bottom:118px}
 button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .app{max-width:640px;margin:0 auto}
 h1,h2,.rt,.hn,.sht{font-family:'Cormorant Garamond',Georgia,serif;font-weight:600}
@@ -68,9 +68,9 @@ h2{font-size:28px;padding:0 22px 14px;font-style:italic;display:flex;align-items
 select.q{margin-top:10px;border-radius:12px;appearance:none;-webkit-appearance:none;font-size:14px}
 .cnt{padding:16px 22px 8px;font-size:12.5px;color:var(--mute)}
 .empty{padding:40px 30px;text-align:center;color:var(--mute);font-family:'Cormorant Garamond',Georgia,serif;font-size:20px;font-style:italic}
-nav{position:fixed;bottom:0;left:50%;transform:translateX(-50%);width:100%;max-width:640px;display:flex;background:rgba(250,247,242,.93);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-top:1px solid var(--line);padding:8px 0 calc(env(safe-area-inset-bottom) + 8px);z-index:20}
-nav button{flex:1;display:flex;flex-direction:column;align-items:center;gap:3px;font-size:11px;letter-spacing:.06em;color:var(--mute)}
-nav button.on{color:var(--wine)}
+nav{position:fixed;bottom:calc(env(safe-area-inset-bottom) + 12px);left:50%;transform:translateX(-50%);width:calc(100% - 36px);max-width:400px;display:flex;background:rgba(250,247,242,.86);-webkit-backdrop-filter:blur(18px) saturate(1.4);backdrop-filter:blur(18px) saturate(1.4);border:1px solid var(--line);border-radius:999px;padding:6px;box-shadow:0 10px 30px rgba(28,26,25,.16);z-index:20}
+nav button{flex:1;display:flex;flex-direction:column;align-items:center;gap:3px;font-size:11px;letter-spacing:.06em;color:var(--mute);border-radius:999px;padding:7px 0}
+nav button.on{color:var(--wine);background:rgba(107,30,58,.09)}
 nav svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
 .seg{display:flex;margin:14px 22px 6px;border:1px solid var(--line);border-radius:999px;padding:3px}
 .seg button{flex:1;padding:8px;border-radius:999px;font-size:13.5px;color:var(--mute)}
@@ -86,7 +86,10 @@ nav svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.5;st
 .sd{color:var(--mute);font-size:14px}
 .bar{height:3px;background:var(--tone);border-radius:3px;margin:14px 0 4px;overflow:hidden}.bar i{display:block;height:100%;background:var(--wine)}
 .tz{margin-top:14px;line-height:1.6;font-size:15px}
-.acts{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:20px}
+.qa{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:8px;margin-top:20px}.qa .btn{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;padding:12px 4px;border-radius:18px;font-size:12.5px;line-height:1.1;letter-spacing:.02em}.qa svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.acts{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}
+.rc .cb{position:absolute;top:8px;right:8px;width:34px;height:34px;border-radius:50%;background:rgba(250,247,242,.95);color:var(--ink);z-index:3;box-shadow:0 1px 8px rgba(0,0,0,.2)}.rc .cb.on{color:var(--wine)}.rc .cb svg{width:18px;height:18px}
+.gh{margin:22px 0 2px;font:600 11px/1 'Jost',sans-serif;letter-spacing:.22em;text-transform:uppercase;color:var(--wine)}
 .btn{padding:13px 10px;border:1px solid var(--ink);border-radius:999px;text-align:center;font-size:14px;display:block;color:var(--ink);text-decoration:none}
 .btn.on{background:var(--wine);border-color:var(--wine);color:#fff}
 .btn.pri{background:var(--ink);color:var(--bg)}
@@ -167,7 +170,7 @@ function pickHero(){
   if(!c.length)return null;
   return c[Math.floor(TODAY.getTime()/864e5)%c.length];
 }
-function card(e){var b=badge(e);return '<div class="rc" data-act="open" data-id="'+esc(e.id)+'">'+(left(e)<=14?'<i class="jx">'+(left(e)<=0?'Dernier jour':left(e)===1?'Demain':'J-'+left(e))+'</i>':'')+cover(e,'p')+'<div class="rv">'+esc(e.venue)+'</div><div class="rt">'+esc(T(e))+'</div><div class="rd">'+(b?'<b>'+esc(b)+'</b>':esc('Jusqu’au '+fd(D(e.end))))+'</div></div>'}
+function card(e){var b=badge(e);return '<div class="rc" data-act="open" data-id="'+esc(e.id)+'">'+(left(e)<=14?'<i class="jx">'+(left(e)<=0?'Dernier jour':left(e)===1?'Demain':'J-'+left(e))+'</i>':'')+'<button class="hb cb'+(favs.indexOf(e.id)>-1?' on':'')+'" data-act="fav" data-id="'+esc(e.id)+'" aria-label="Ajouter aux envies">'+heart(favs.indexOf(e.id)>-1)+'</button>'+cover(e,'p')+'<div class="rv">'+esc(e.venue)+'</div><div class="rt">'+esc(T(e))+'</div><div class="rd">'+(b?'<b>'+esc(b)+'</b>':esc('Jusqu’au '+fd(D(e.end))))+'</div></div>'}
 function row(e){
   var on=favs.indexOf(e.id)>-1,b=badge(e);
   return '<div class="row" data-act="open" data-id="'+esc(e.id)+'">'+cover(e,'t')+'<div class="rb"><div class="rv">'+esc(e.venue)+'</div><div class="rt">'+esc(T(e))+'</div><div class="rd">'+esc(range(e))+(b?' · <b>'+esc(b)+'</b>':'')+(e.free?'<span class="fr">Gratuit</span>':'')+'</div>'+(when[e.id]?'<div class="pl">Prévu le '+esc(fd(D(when[e.id]),true))+'</div>':'')+'</div><button class="hb'+(on?' on':'')+'" data-act="fav" data-id="'+esc(e.id)+'" aria-label="Ajouter aux envies">'+heart(on)+'</button></div>';
@@ -198,6 +201,8 @@ function renderExplore(){
   o+='<select class="q" id="vsel"><option value="">Tous les lieux</option>'+names.map(function(n){return '<option value="'+esc(n)+'"'+(S.v===n?' selected':'')+'>'+esc(n)+' ('+vs[n]+')</option>'}).join('')+'</select></div><div id="res"></div>';
   return o;
 }
+var GN=['Cette semaine','Ce mois-ci','D’ici 3 mois','Plus tard'];
+function GRP(l){var o='',g=-1;l.forEach(function(e){var n=left(e),k=n<=7?0:n<=31?1:n<=92?2:3;if(k!==g){g=k;o+='<h3 class="gh">'+GN[k]+'</h3>'}o+=row(e)});return o}
 function fillRes(){
   var q=norm(S.q);
   var l=V().filter(function(e){
@@ -210,7 +215,7 @@ function fillRes(){
     return true;
   }).sort(function(a,b){return D(a.end)-D(b.end)});
   var r=$('#res');if(!r)return;
-  r.innerHTML='<div class="cnt">'+l.length+' exposition'+(l.length>1?'s':'')+'</div>'+(l.length?l.map(row).join(''):'<div class="empty">'+CAT+'Rien ne correspond à cette recherche.</div>');
+  r.innerHTML='<div class="cnt">'+l.length+' exposition'+(l.length>1?'s':'')+' · par date de fin</div>'+(l.length?GRP(l):'<div class="empty">'+CAT+'Rien ne correspond à cette recherche.</div>');
 }
 function renderEnvies(){
   var ids=S.seg==='duo'?duo:favs;
@@ -249,10 +254,11 @@ function openSheet(id){
   var h='<button class="x" data-act="close" aria-label="Fermer">×</button>'+cover(e,'s')+'<div class="sb"><div class="rv">'+esc(e.venue)+'</div><div class="sht">'+esc(T(e))+'</div><div class="sd">'+esc(e.address||'')+(e.address?'<br>':'')+esc(range(e))+(badge(e)?' · '+esc(badge(e)):'')+(e.free?' · Gratuit':(e.price?' · '+esc(e.price):''))+'</div>'+bar;
   if(e.teaser)h+='<p class="tz">'+esc(tzc(e.teaser))+'</p>';
   h+='<div class="dt"><span>Prévoir une date</span><label class="dp"><span>'+(w?esc(fd(D(w),true)):'Choisir une date')+'</span><input type="date" data-when="'+esc(id)+'" value="'+esc(w)+'" min="'+pd(TODAY).replace(/(\d{4})(\d\d)(\d\d)/,'$1-$2-$3')+'"></label></div>';
+  var tk0=tkUrl(e),rq0=(!e.free&&(tk0||e.url))?(tk0||e.url):'';h+='<div class="qa">'+(rq0?'<a class="btn pri" target="_blank" rel="noopener" href="'+esc(rq0)+'"><svg viewBox="0 0 24 24"><path d="M3.5 7h17v3a2 2 0 0 0 0 4v3h-17v-3a2 2 0 0 0 0-4z"/></svg>'+(tk0?'Réserver':'Billets')+'</a>':'')+'<a class="btn" href="'+esc(gcalUrl(e))+'"><svg viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/></svg>Agenda</a><a class="btn"'+(cm?'':' target="_blank" rel="noopener"')+' href="'+esc(cm||map)+'"><svg viewBox="0 0 24 24"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/></svg>Itinéraire</a></div>';
   h+='<div class="acts"><button class="btn'+(on?' on':'')+'" data-act="fav" data-id="'+esc(id)+'">'+(on?'Dans mes envies':'Ajouter aux envies')+'</button><button class="btn'+(dd?' on':'')+'" data-act="duo" data-id="'+esc(id)+'">'+(dd?'On y va à deux':'Y aller à deux')+'</button>';
-  h+='<a class="btn"'+(cm?'':' target="_blank" rel="noopener"')+' href="'+esc(cm||map)+'">Itinéraire</a><a class="btn" href="'+esc(gcalUrl(e))+'">Ajouter à Google Agenda</a>';
+  
   var tk=tkUrl(e),two=!!(e.url&&(e.free||tk));
-  if(!e.free&&(tk||e.url))h+='<a class="btn pri" style="grid-column:1/3" target="_blank" rel="noopener" href="'+esc(tk||e.url)+'">'+(tk?'Réserver ma place':'Billets &amp; infos')+'</a>';
+  
   h+='<button class="btn"'+(two?'':' style="grid-column:1/3"')+' data-act="share" data-id="'+esc(id)+'">Partager</button>';
   if(two)h+='<a class="btn'+(e.free?' pri':'')+'" target="_blank" rel="noopener" href="'+esc(e.url)+'">Site officiel</a>';
   h+='</div></div>';
@@ -294,7 +300,7 @@ document.addEventListener('click',function(ev){
     if(navigator.share){navigator.share({title:T(se),text:tx,url:su}).catch(function(){})}
     else if(navigator.clipboard){navigator.clipboard.writeText(tx+' '+su).then(function(){t.textContent='Copié ✓'})}
     return}
-  if(a==='fav'){ev.stopPropagation();tog(favs,id);sv('favs',favs);keep(render);if(S.open){var y=$('#shc').scrollTop;openSheet(S.open);$('#shc').scrollTop=y}return}
+  if(a==='fav'){ev.stopPropagation();tog(favs,id);sv('favs',favs);var rs0=[].map.call(document.querySelectorAll('.rs'),function(x){return x.scrollLeft});keep(render);[].forEach.call(document.querySelectorAll('.rs'),function(x,i){x.scrollLeft=rs0[i]||0});if(S.open){var y=$('#shc').scrollTop;openSheet(S.open);$('#shc').scrollTop=y}return}
   if(a==='duo'){tog(duo,id);sv('duo',duo);keep(render);var y2=$('#shc').scrollTop;openSheet(id);$('#shc').scrollTop=y2;return}
   if(a==='nav'){closeSheet();S.view=t.getAttribute('data-v');render();window.scrollTo(0,0);return}
   if(a==='chip'){S.f=t.getAttribute('data-f');keep(render);return}
