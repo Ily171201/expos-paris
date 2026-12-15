@@ -275,7 +275,7 @@ document.addEventListener('click',function(ev){
     if(navigator.share){navigator.share({title:T(se),text:tx,url:su}).catch(function(){})}
     else if(navigator.clipboard){navigator.clipboard.writeText(tx+' '+su).then(function(){t.textContent='Copié ✓'})}
     return}
-  if(a==='cal'){var ce=S.by[id];if(ce)window.open(gcalUrl(ce),'_blank');return}
+  if(a==='cal'){var ce=S.by[id];if(ce){var cw=window.open(gcalUrl(ce),'_blank');var cb=function(){if(document.visibilityState==='visible'){document.removeEventListener('visibilitychange',cb);try{cw&&cw.close()}catch(x){}}};document.addEventListener('visibilitychange',cb)}return}
   if(a==='fav'){ev.stopPropagation();tog(favs,id);sv('favs',favs);keep(render);if(S.open){var y=$('#shc').scrollTop;openSheet(S.open);$('#shc').scrollTop=y}return}
   if(a==='duo'){tog(duo,id);sv('duo',duo);keep(render);var y2=$('#shc').scrollTop;openSheet(id);$('#shc').scrollTop=y2;return}
   if(a==='nav'){closeSheet();S.view=t.getAttribute('data-v');render();window.scrollTo(0,0);return}
