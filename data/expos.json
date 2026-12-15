@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-15T15:40:05.545Z",
+ "updatedAt": "2026-12-15T15:43:30.213Z",
  "items": [
   {
    "id": "126203",
@@ -1092,6 +1092,71 @@
    "image": null,
    "price": "",
    "free": false
+  },
+  {
+   "teaser": "Environ 700 œuvres de plus de 70 artistes : un hommage à la photographie pour le bicentenaire de son invention, avec une œuvre de Barbara Kruger dans la Rotonde.",
+   "address": "2 rue de Viarmes 75001 Paris",
+   "image": null,
+   "price": "",
+   "free": false,
+   "url": "https://www.pinaultcollection.com/boursedecommerce/fr",
+   "id": "bourse-remember-me",
+   "title": "Remember Me. Chefs-d’œuvre photographiques de la Collection Pinault",
+   "venue": "Bourse de Commerce — Pinault Collection",
+   "start": "2026-10-07T00:00:00.000Z",
+   "end": "2027-01-18T00:00:00.000Z"
+  },
+  {
+   "teaser": "Le Palais Galliera explore les façons de construire, transformer ou réinventer la silhouette, du XVIIe siècle à nos jours, à travers près de 300 vêtements et accessoires.",
+   "address": "10 avenue Pierre Ier de Serbie 75016 Paris",
+   "image": "https://www.palaisgalliera.paris.fr/sites/default/files/styles/metatag/public/images/2024-11/EspacesPriv_HD_3257_%40Galliera_Paris%20Mus%C3%A9es_%C2%A9Pierre%20Antoine.jpg?h=72fbd2bb&itok=kGvi4mIk",
+   "price": "",
+   "free": false,
+   "url": "https://www.palaisgalliera.paris.fr/en/exhibitions/expositions-venir",
+   "id": "galliera-en-volume",
+   "title": "En volume ! Donner corps à la mode",
+   "venue": "Palais Galliera",
+   "start": "2026-12-12T00:00:00.000Z",
+   "end": "2027-10-17T00:00:00.000Z"
+  },
+  {
+   "teaser": "Comment des femmes du XIXe siècle ont utilisé le vêtement pour affirmer leur liberté, leur identité et leur place dans la société.",
+   "address": "10 avenue Pierre Ier de Serbie 75016 Paris",
+   "image": "https://www.palaisgalliera.paris.fr/sites/default/files/styles/metatag/public/images/2024-11/EspacesPriv_HD_3257_%40Galliera_Paris%20Mus%C3%A9es_%C2%A9Pierre%20Antoine.jpg?h=72fbd2bb&itok=kGvi4mIk",
+   "price": "",
+   "free": false,
+   "url": "https://www.palaisgalliera.paris.fr/en/exhibitions/expositions-en-cours",
+   "id": "galliera-vestiaire",
+   "title": "Un vestiaire à soi. Féminités dissidentes au 19e siècle",
+   "venue": "Palais Galliera",
+   "start": "2026-09-26T00:00:00.000Z",
+   "end": "2027-02-14T00:00:00.000Z"
+  },
+  {
+   "teaser": "Pour son centenaire, la maison Fragonard présente environ 270 peintures et objets du XVIIIe siècle dans les salons de la Monnaie, avec un parcours olfactif.",
+   "address": "11 quai de Conti 75006 Paris",
+   "image": null,
+   "price": "",
+   "free": false,
+   "url": null,
+   "id": "monnaie-fragonard",
+   "title": "Fragonard, 100 ans de collections et de savoir-faire",
+   "venue": "Monnaie de Paris",
+   "start": "2026-11-13T00:00:00.000Z",
+   "end": "2027-01-10T00:00:00.000Z"
+  },
+  {
+   "teaser": "Pour les 400 ans du Muséum : plus de 300 œuvres sur quatre siècles de dialogue entre art et science, dans la Grande Galerie de l’Évolution.",
+   "address": "36 rue Geoffroy Saint-Hilaire 75005 Paris",
+   "image": "https://www.jardindesplantesdeparis.fr/system/files/styles/19_10_medium/mnhn/2026-06/ARTISTES_Bann_Web_2048x975.jpg.webp?itok=ikXbeLxf",
+   "price": "",
+   "free": false,
+   "url": "https://www.jardindesplantesdeparis.fr/fr/expo-artistes",
+   "id": "mnhn-artistes",
+   "title": "Artistes au Muséum",
+   "venue": "Muséum national d’Histoire naturelle",
+   "start": "2026-09-23T00:00:00.000Z",
+   "end": "2027-03-07T00:00:00.000Z"
   }
  ]
 }
