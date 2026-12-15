@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-15T16:04:14.718Z",
+ "updatedAt": "2026-12-15T16:34:29.834Z",
  "items": [
   {
    "id": "126203",
@@ -25,7 +25,9 @@
    "image": "https://cdn.paris.fr/qfapv4/2026/12/03/huge-73f2bee387ca3a2ff0b16190791c4da8.jpg",
    "price": "",
    "free": true,
-   "url": "https://www.paris.fr/evenements/open-studio-lisa-ouakil-dans-les-echelles-de-la-lumiere-128790"
+   "url": "https://www.paris.fr/evenements/open-studio-lisa-ouakil-dans-les-echelles-de-la-lumiere-128790",
+   "lat": 48.84067,
+   "lng": 2.31208
   },
   {
    "id": "128835",
@@ -38,7 +40,9 @@
    "image": "https://cdn.paris.fr/qfapv4/2026/12/04/huge-56dfa1cb318bbb2704b127f2803b52f4.jpg",
    "price": "",
    "free": true,
-   "url": "https://www.paris.fr/evenements/noir-vivant-128835"
+   "url": "https://www.paris.fr/evenements/noir-vivant-128835",
+   "lat": 48.86672,
+   "lng": 2.33981
   },
   {
    "id": "126885",
@@ -51,7 +55,9 @@
    "image": "https://cdn.paris.fr/qfapv4/2026/10/30/huge-12845bae1bae931c0240fb3165c43af7.jpg",
    "price": "",
    "free": true,
-   "url": "https://www.paris.fr/evenements/exposition-de-tina-barney-early-works-126885"
+   "url": "https://www.paris.fr/evenements/exposition-de-tina-barney-early-works-126885",
+   "lat": 48.85478,
+   "lng": 2.33623
   },
   {
    "id": "124445",
@@ -64,7 +70,9 @@
    "image": "https://cdn.paris.fr/qfapv4/2026/09/21/huge-f6d66cedf0aa4177428debca88c2fa3f.jpg",
    "price": "",
    "free": true,
-   "url": "https://www.paris.fr/evenements/u2-une-histoire-irlandaise-124445"
+   "url": "https://www.paris.fr/evenements/u2-une-histoire-irlandaise-124445",
+   "lat": 48.84421,
+   "lng": 2.34602
   },
   {
    "id": "128582",
@@ -77,7 +85,9 @@
    "image": "https://cdn.paris.fr/qfapv4/2026/11/30/huge-2e7201c8c232e390a667c1eac3daaf25.jpg",
    "price": "",
    "free": true,
-   "url": "https://www.paris.fr/evenements/carte-blanche-a-thibault-le-forestier-128582"
+   "url": "https://www.paris.fr/evenements/carte-blanche-a-thibault-le-forestier-128582",
+   "lat": 48.85148,
+   "lng": 2.34995
   },
   {
    "id": "126876",
@@ -90,7 +100,9 @@
    "image": "https://cdn.paris.fr/qfapv4/2026/10/30/huge-f33bc1590c42a075d484f8a2e7b952c3.jpg",
    "price": "",
    "free": true,
-   "url": "https://www.paris.fr/evenements/a-l-instant-t-serge-najjar-126876"
+   "url": "https://www.paris.fr/evenements/a-l-instant-t-serge-najjar-126876",
+   "lat": 48.85741,
+   "lng": 2.36743
   },
   {
    "id": "128803",
@@ -103,7 +115,9 @@
    "image": "https://cdn.paris.fr/qfapv4/2026/12/03/huge-a0445fc458fb524f93033ec7b205f5b1.jpg",
    "price": "",
    "free": true,
-   "url": "https://www.paris.fr/evenements/supplement-d-ame-128803"
+   "url": "https://www.paris.fr/evenements/supplement-d-ame-128803",
+   "lat": 48.87882,
+   "lng": 2.33687
   },
   {
    "id": "127580",
@@ -116,7 +130,9 @@
    "image": "https://cdn.paris.fr/qfapv4/2026/11/14/huge-7245ea358cdacd40e78ff3fb1d95bcff.jpg",
    "price": "Entrée libre. Ouvert du lundi au vendredi de 10h à 13h et de 15h à 19h, le samedi de 12h à 19h. Fermé le dimanche.",
    "free": true,
-   "url": "https://www.paris.fr/evenements/sanle-sory-jour-et-nuit-127580"
+   "url": "https://www.paris.fr/evenements/sanle-sory-jour-et-nuit-127580",
+   "lat": 48.86581,
+   "lng": 2.29911
   },
   {
    "id": "128804",
@@ -129,7 +145,9 @@
    "image": "https://cdn.paris.fr/qfapv4/2026/12/03/huge-313f5e5996d810b6eecaf63c45882ba0.jpg",
    "price": "",
    "free": true,
-   "url": "https://www.paris.fr/evenements/explorations-128804"
+   "url": "https://www.paris.fr/evenements/explorations-128804",
+   "lat": 48.87882,
+   "lng": 2.33687
   },
   {
    "id": "128544",
@@ -142,7 +160,9 @@
    "image": "https://cdn.paris.fr/qfapv4/2026/11/29/huge-565c460d018c5b3418a14b8b66e1662f.jpg",
    "price": "",
    "free": true,
-   "url": "https://www.paris.fr/evenements/legacy-exposition-photographique-internationale-128544"
+   "url": "https://www.paris.fr/evenements/legacy-exposition-photographique-internationale-128544",
+   "lat": 48.85601,
+   "lng": 2.33926
   },
   {
    "id": "117993",
@@ -155,7 +175,9 @@
    "image": "https://cdn.paris.fr/qfapv4/2026/08/25/huge-50ab8fa1f4411febe162e45063a04972.png",
    "price": "",
    "free": true,
-   "url": "https://www.paris.fr/evenements/in-imaginable-introduction-au-lowbrow-et-au-pop-surrealisme-117993"
+   "url": "https://www.paris.fr/evenements/in-imaginable-introduction-au-lowbrow-et-au-pop-surrealisme-117993",
+   "lat": 48.86303,
+   "lng": 2.30993
   },
   {
    "id": "128386",
@@ -168,7 +190,9 @@
    "image": "https://cdn.paris.fr/qfapv4/2026/11/26/huge-1f48e40207bc237efd4e84514181cae6.jpg",
    "price": "De 0 à 13 euros.",
    "free": false,
-   "url": "https://www.paris.fr/evenements/la-naissance-des-vagues-128386"
+   "url": "https://www.paris.fr/evenements/la-naissance-des-vagues-128386",
+   "lat": 48.85568,
+   "lng": 2.34592
   },
   {
    "id": "106878",
@@ -181,7 +205,9 @@
    "image": "https://cdn.paris.fr/qfapv4/2026/02/25/huge-87d14b1e0a529862e07ef509b10a8780.jpg",
    "price": "De 0 à 11 euros.",
    "free": false,
-   "url": "https://www.paris.fr/evenements/robert-capa-photographe-de-guerre-106878"
+   "url": "https://www.paris.fr/evenements/robert-capa-photographe-de-guerre-106878",
+   "lat": 48.83401,
+   "lng": 2.33188
   },
   {
    "id": "128862",
@@ -194,7 +220,9 @@
    "image": "https://cdn.paris.fr/qfapv4/2026/12/04/huge-f9a53bd01490a5834afd4621d0c20746.jpg",
    "price": "Entrée libre. Vernissage le vendredi 11 décembre, de 18h à 21h, inscription conseillée.",
    "free": true,
-   "url": "https://www.paris.fr/evenements/expo-de-noel-galerie-paul-13-13-artistes-et-createurs-128862"
+   "url": "https://www.paris.fr/evenements/expo-de-noel-galerie-paul-13-13-artistes-et-createurs-128862",
+   "lat": 48.88748,
+   "lng": 2.32387
   },
   {
    "id": "128917",
@@ -207,7 +235,9 @@
    "image": "https://cdn.paris.fr/qfapv4/2026/12/07/huge-a79c9b972f5041c8be326f692ea03822.jpg",
    "price": "",
    "free": false,
-   "url": "https://www.paris.fr/evenements/comme-des-singes-128917"
+   "url": "https://www.paris.fr/evenements/comme-des-singes-128917",
+   "lat": 48.85909,
+   "lng": 2.35337
   },
   {
    "id": "126918",
@@ -220,7 +250,9 @@
    "image": "https://cdn.paris.fr/qfapv4/2026/11/02/huge-a0b895345a2441f3ee5557535955a0ce.jpg",
    "price": "",
    "free": true,
-   "url": "https://www.paris.fr/evenements/un-ete-sans-fin-exposition-de-matthieu-bourgade-126918"
+   "url": "https://www.paris.fr/evenements/un-ete-sans-fin-exposition-de-matthieu-bourgade-126918",
+   "lat": 48.83259,
+   "lng": 2.32305
   },
   {
    "id": "127234",
@@ -233,7 +265,9 @@
    "image": "https://cdn.paris.fr/qfapv4/2026/11/06/huge-ee014760e7bdfe764bbc5b0bc992b921.jpg",
    "price": "",
    "free": true,
-   "url": "https://www.paris.fr/evenements/exposition-andre-dauchez-1870-1948-du-fleuve-a-l-ocean-127234"
+   "url": "https://www.paris.fr/evenements/exposition-andre-dauchez-1870-1948-du-fleuve-a-l-ocean-127234",
+   "lat": 48.84389,
+   "lng": 2.32847
   },
   {
    "id": "127520",
@@ -246,7 +280,9 @@
    "image": "https://cdn.paris.fr/qfapv4/2026/11/17/huge-aa2381c133c25a7ac6a017f05f54ce04.jpg",
    "price": "Tarifs Tarif normal : 9,50 € Tarif réduit : 5 euros Moins de 12 ans : Gratuit",
    "free": false,
-   "url": "https://www.paris.fr/evenements/la-ou-le-sol-pousse-127520"
+   "url": "https://www.paris.fr/evenements/la-ou-le-sol-pousse-127520",
+   "lat": 48.83759,
+   "lng": 2.33152
   },
   {
    "id": "116280",
@@ -259,7 +295,9 @@
    "image": "https://cdn.paris.fr/qfapv4/2026/07/15/huge-41172293ff748f95b818c775a96a189b.jpg",
    "price": "",
    "free": true,
-   "url": "https://www.paris.fr/evenements/klodin-erb-premiere-exposition-personnelle-en-france-116280"
+   "url": "https://www.paris.fr/evenements/klodin-erb-premiere-exposition-personnelle-en-france-116280",
+   "lat": 48.85827,
+   "lng": 2.3597
   },
   {
    "id": "126829",
@@ -272,7 +310,9 @@
    "image": "https://cdn.paris.fr/qfapv4/2026/10/29/huge-5f443e86e12e3c549479dd2c8aef7a4b.jpg",
    "price": "",
    "free": true,
-   "url": "https://www.paris.fr/evenements/pm-gallery-les-monstres-tendres-du-6-11-au-24-12-126829"
+   "url": "https://www.paris.fr/evenements/pm-gallery-les-monstres-tendres-du-6-11-au-24-12-126829",
+   "lat": 48.85504,
+   "lng": 2.3367
   },
   {
    "id": "125776",
@@ -285,7 +325,9 @@
    "image": "https://cdn.paris.fr/qfapv4/2026/10/09/huge-b620ddc4d9bb6abe3e154661062d9980.jpg",
    "price": "",
    "free": true,
-   "url": "https://www.paris.fr/evenements/chris-lovasoa-kauffmann-mammoth-steps-125776"
+   "url": "https://www.paris.fr/evenements/chris-lovasoa-kauffmann-mammoth-steps-125776",
+   "lat": 48.85827,
+   "lng": 2.3597
   },
   {
    "id": "126879",
@@ -298,7 +340,9 @@
    "image": "https://cdn.paris.fr/qfapv4/2026/10/30/huge-444b626c59a27c325c3797fe3fc6b0c7.jpg",
    "price": "",
    "free": true,
-   "url": "https://www.paris.fr/evenements/pierre-et-gilles-rose-pour-toi-rose-pour-moi-126879"
+   "url": "https://www.paris.fr/evenements/pierre-et-gilles-rose-pour-toi-rose-pour-moi-126879",
+   "lat": 48.86203,
+   "lng": 2.35408
   },
   {
    "id": "117725",
@@ -311,7 +355,9 @@
    "image": "https://cdn.paris.fr/qfapv4/2026/08/18/huge-6a19499d613f66a66149b66d3afad4ca.jpg",
    "price": "De 10 à 15 euros.",
    "free": false,
-   "url": "https://www.paris.fr/evenements/the-history-of-tears-117725"
+   "url": "https://www.paris.fr/evenements/the-history-of-tears-117725",
+   "lat": 48.86295,
+   "lng": 2.3424
   },
   {
    "id": "126331",
@@ -324,7 +370,9 @@
    "image": "https://cdn.paris.fr/qfapv4/2026/10/20/huge-f2e84f768c0dc4c4d5ba3c675f3802e2.jpeg",
    "price": "",
    "free": true,
-   "url": "https://www.paris.fr/evenements/balade-en-mer-126331"
+   "url": "https://www.paris.fr/evenements/balade-en-mer-126331",
+   "lat": 48.8592,
+   "lng": 2.35484
   },
   {
    "id": "128817",
@@ -337,7 +385,9 @@
    "image": "https://cdn.paris.fr/qfapv4/2026/12/04/huge-0e5c7d07778c4845dd9db0b8a9da391b.png",
    "price": "",
    "free": true,
-   "url": "https://www.paris.fr/evenements/exposition-juanjo-guarnido-le-dernier-croque-mitaine-128817"
+   "url": "https://www.paris.fr/evenements/exposition-juanjo-guarnido-le-dernier-croque-mitaine-128817",
+   "lat": 48.88195,
+   "lng": 2.34163
   },
   {
    "id": "117757",
@@ -350,7 +400,9 @@
    "image": "https://cdn.paris.fr/qfapv4/2026/08/18/huge-cbe5664b47f746fdad72cc3ba6b236b5.jpg",
    "price": "De 0 à 9 euros.",
    "free": false,
-   "url": "https://www.paris.fr/evenements/karen-knorr-au-musee-delacroix-117757"
+   "url": "https://www.paris.fr/evenements/karen-knorr-au-musee-delacroix-117757",
+   "lat": 48.85444,
+   "lng": 2.33564
   },
   {
    "id": "126332",
@@ -363,7 +415,9 @@
    "image": "https://cdn.paris.fr/qfapv4/2026/10/20/huge-30854d26388423bc21e5cc382ea728a8.jpeg",
    "price": "",
    "free": true,
-   "url": "https://www.paris.fr/evenements/balade-olfactive-126332"
+   "url": "https://www.paris.fr/evenements/balade-olfactive-126332",
+   "lat": 48.8592,
+   "lng": 2.35484
   },
   {
    "id": "117739",
@@ -376,7 +430,9 @@
    "image": "https://cdn.paris.fr/qfapv4/2026/08/18/huge-d733cb9cab79c9e71fbd41f5b6a0649b.jpg",
    "price": "",
    "free": true,
-   "url": "https://www.paris.fr/evenements/mariella-simoni-117739"
+   "url": "https://www.paris.fr/evenements/mariella-simoni-117739",
+   "lat": 48.86438,
+   "lng": 2.29353
   },
   {
    "id": "117738",
@@ -389,7 +445,9 @@
    "image": "https://cdn.paris.fr/qfapv4/2026/08/18/huge-c72d69ce23b0a9471a8d38053fd6df57.jpg",
    "price": "",
    "free": true,
-   "url": "https://www.paris.fr/evenements/stephane-bordarier-117738"
+   "url": "https://www.paris.fr/evenements/stephane-bordarier-117738",
+   "lat": 48.86438,
+   "lng": 2.29353
   },
   {
    "id": "117737",
@@ -402,7 +460,9 @@
    "image": "https://cdn.paris.fr/qfapv4/2026/08/18/huge-cc0fa1b557cedbfc59085cc8fc40f390.png",
    "price": "",
    "free": true,
-   "url": "https://www.paris.fr/evenements/daniel-dezeuze-117737"
+   "url": "https://www.paris.fr/evenements/daniel-dezeuze-117737",
+   "lat": 48.86438,
+   "lng": 2.29353
   },
   {
    "id": "117740",
@@ -415,7 +475,9 @@
    "image": "https://cdn.paris.fr/qfapv4/2026/08/18/huge-86785cce8237dfc519919332f05e79ff.png",
    "price": "",
    "free": true,
-   "url": "https://www.paris.fr/evenements/jean-francois-bauret-117740"
+   "url": "https://www.paris.fr/evenements/jean-francois-bauret-117740",
+   "lat": 48.86438,
+   "lng": 2.29353
   },
   {
    "id": "115754",
@@ -428,7 +490,9 @@
    "image": "https://cdn.paris.fr/qfapv4/2026/07/06/huge-246841eaee0f1a5aa326b72ec9652f07.jpg",
    "price": "",
    "free": true,
-   "url": "https://www.paris.fr/evenements/florian-krewer-woven-thin-115754"
+   "url": "https://www.paris.fr/evenements/florian-krewer-woven-thin-115754",
+   "lat": 48.86438,
+   "lng": 2.29353
   },
   {
    "id": "107533",
@@ -454,7 +518,9 @@
    "image": "https://cdn.paris.fr/qfapv4/2026/12/03/huge-c451df91a622bd40881088fc445fbb63.jpg",
    "price": "De 10 à 13 euros.",
    "free": false,
-   "url": "https://www.paris.fr/evenements/benoit-marini-turbulence-empreintes-invisibles-128732"
+   "url": "https://www.paris.fr/evenements/benoit-marini-turbulence-empreintes-invisibles-128732",
+   "lat": 48.8629,
+   "lng": 2.28834
   },
   {
    "id": "117959",
@@ -467,7 +533,9 @@
    "image": "https://cdn.paris.fr/qfapv4/2026/08/24/huge-aaf8e0c1109688a2041e39f91a94e187.jpg",
    "price": "De 10 à 13 euros.",
    "free": false,
-   "url": "https://www.paris.fr/evenements/francois-morellet-traits-d-esprit-117959"
+   "url": "https://www.paris.fr/evenements/francois-morellet-traits-d-esprit-117959",
+   "lat": 48.8629,
+   "lng": 2.28834
   },
   {
    "id": "116992",
@@ -480,7 +548,9 @@
    "image": "https://cdn.paris.fr/qfapv4/2026/08/18/huge-195adb5593126eddb27bee7cd9a19e1a.jpeg",
    "price": "",
    "free": true,
-   "url": "https://www.paris.fr/evenements/helene-fauquet-vivresse-116992"
+   "url": "https://www.paris.fr/evenements/helene-fauquet-vivresse-116992",
+   "lat": 48.8592,
+   "lng": 2.35484
   },
   {
    "id": "108233",
@@ -493,7 +563,9 @@
    "image": "https://cdn.paris.fr/qfapv4/2026/03/18/huge-6d63cf82f75ca8c41bb9208a7d584ad9.png",
    "price": "De 10 à 13 euros.",
    "free": false,
-   "url": "https://www.paris.fr/evenements/patrimoines-en-resistance-de-tombouctou-a-odessa-108233"
+   "url": "https://www.paris.fr/evenements/patrimoines-en-resistance-de-tombouctou-a-odessa-108233",
+   "lat": 48.8629,
+   "lng": 2.28834
   },
   {
    "id": "124908",
@@ -506,7 +578,9 @@
    "image": "https://cdn.paris.fr/qfapv4/2026/11/12/huge-db36fafb47c3d649e83d3f85d1e8c23c.jpg",
    "price": "De 0 à 13 euros.",
    "free": false,
-   "url": "https://www.paris.fr/evenements/kennedy-yanco-124908"
+   "url": "https://www.paris.fr/evenements/kennedy-yanco-124908",
+   "lat": 48.8629,
+   "lng": 2.28834
   },
   {
    "id": "124909",
@@ -519,7 +593,9 @@
    "image": "https://cdn.paris.fr/qfapv4/2026/12/03/huge-3fd814c26c87c2e16f477279cb1edb8a.jpg",
    "price": "De 10 à 13 euros.",
    "free": false,
-   "url": "https://www.paris.fr/evenements/ma-kelu-124909"
+   "url": "https://www.paris.fr/evenements/ma-kelu-124909",
+   "lat": 48.8629,
+   "lng": 2.28834
   },
   {
    "id": "117997",
@@ -532,7 +608,9 @@
    "image": "https://cdn.paris.fr/qfapv4/2026/08/25/huge-a6b2fd679fbd3b0880b6c42019573573.jpg",
    "price": "",
    "free": false,
-   "url": "https://www.paris.fr/evenements/tenter-l-art-pour-soigner-a-l-hopital-psychiatrique-de-blida-joinville-dans-les-annees-1960-117997"
+   "url": "https://www.paris.fr/evenements/tenter-l-art-pour-soigner-a-l-hopital-psychiatrique-de-blida-joinville-dans-les-annees-1960-117997",
+   "lat": 48.84917,
+   "lng": 2.35621
   },
   {
    "id": "117962",
@@ -545,7 +623,9 @@
    "image": "https://cdn.paris.fr/qfapv4/2026/08/24/huge-ef246ec713240d5335a4e3bc5fcf7d96.jpg",
    "price": "De 0 à 13 euros.",
    "free": false,
-   "url": "https://www.paris.fr/evenements/le-savoir-en-trompe-l-oeil-coree-18e-20e-siecle-117962"
+   "url": "https://www.paris.fr/evenements/le-savoir-en-trompe-l-oeil-coree-18e-20e-siecle-117962",
+   "lat": 48.86502,
+   "lng": 2.2937
   },
   {
    "id": "117973",
@@ -558,7 +638,9 @@
    "image": "https://cdn.paris.fr/qfapv4/2026/08/25/huge-9fc32438e931f3f78f804f38dfa2e7c6.jpg",
    "price": "De 0 à 8 euros.",
    "free": false,
-   "url": "https://www.paris.fr/evenements/portraits-de-famille-117973"
+   "url": "https://www.paris.fr/evenements/portraits-de-famille-117973",
+   "lat": 48.88304,
+   "lng": 2.30771
   },
   {
    "id": "127133",
@@ -571,7 +653,9 @@
    "image": "https://cdn.paris.fr/qfapv4/2026/11/05/huge-5e9069c154f362bce9cbe6a4b3a79956.jpg",
    "price": "",
    "free": true,
-   "url": "https://www.paris.fr/evenements/charles-freger-silhouettes-127133"
+   "url": "https://www.paris.fr/evenements/charles-freger-silhouettes-127133",
+   "lat": 48.8635,
+   "lng": 2.35556
   },
   {
    "id": "127144",
@@ -584,7 +668,9 @@
    "image": "https://cdn.paris.fr/qfapv4/2026/11/05/huge-0ce7fd14075762a7103e760bcb27c231.jpg",
    "price": "",
    "free": true,
-   "url": "https://www.paris.fr/evenements/esmorzar-la-tablee-fantasmagorique-de-sandrine-torredemer-a-la-slow-galerie-127144"
+   "url": "https://www.paris.fr/evenements/esmorzar-la-tablee-fantasmagorique-de-sandrine-torredemer-a-la-slow-galerie-127144",
+   "lat": 48.84806,
+   "lng": 2.34073
   },
   {
    "id": "127307",
@@ -597,7 +683,9 @@
    "image": "https://cdn.paris.fr/qfapv4/2026/11/09/huge-9bcb3b2a2e0618840f1083ab4fbeb1ad.jpg",
    "price": "De 0 à 15 euros.e",
    "free": false,
-   "url": "https://www.paris.fr/evenements/marion-delarue-pierre-plume-ciseaux-127307"
+   "url": "https://www.paris.fr/evenements/marion-delarue-pierre-plume-ciseaux-127307",
+   "lat": 48.86321,
+   "lng": 2.33332
   },
   {
    "id": "102409",
@@ -610,7 +698,9 @@
    "image": "https://cdn.paris.fr/qfapv4/2026/04/01/huge-41f16cd1bf72a6014355cafeb6827519.jpg",
    "price": "",
    "free": true,
-   "url": "https://www.paris.fr/evenements/zeus-le-cheval-metallique-au-muam-l-installation-102409"
+   "url": "https://www.paris.fr/evenements/zeus-le-cheval-metallique-au-muam-l-installation-102409",
+   "lat": 48.86571,
+   "lng": 2.35542
   },
   {
    "id": "116800",
@@ -623,7 +713,9 @@
    "image": "https://cdn.paris.fr/qfapv4/2026/07/21/huge-757686f419a37ae26c7ff42acf018c6a.jpg",
    "price": "",
    "free": true,
-   "url": "https://www.paris.fr/evenements/soleil-et-lune-andreas-eriksson-en-dialogue-avec-ivan-agueli-116800"
+   "url": "https://www.paris.fr/evenements/soleil-et-lune-andreas-eriksson-en-dialogue-avec-ivan-agueli-116800",
+   "lat": 48.85811,
+   "lng": 2.3623
   },
   {
    "id": "116713",
@@ -636,7 +728,9 @@
    "image": "https://cdn.paris.fr/qfapv4/2026/07/20/huge-ed62c58fbbd75241e247eb4753d2bce7.jpg",
    "price": "De 0 à 14 euros.",
    "free": false,
-   "url": "https://www.paris.fr/evenements/stan-douglas-parallax-116713"
+   "url": "https://www.paris.fr/evenements/stan-douglas-parallax-116713",
+   "lat": 48.86599,
+   "lng": 2.3232
   },
   {
    "id": "126874",
@@ -649,7 +743,9 @@
    "image": "https://cdn.paris.fr/qfapv4/2026/10/30/huge-647e880a9d46013b2988ad428eead9f2.jpg",
    "price": "",
    "free": true,
-   "url": "https://www.paris.fr/evenements/gerard-malanga-126874"
+   "url": "https://www.paris.fr/evenements/gerard-malanga-126874",
+   "lat": 48.83131,
+   "lng": 2.37504
   },
   {
    "id": "117923",
@@ -662,7 +758,9 @@
    "image": "https://cdn.paris.fr/qfapv4/2026/08/24/huge-98c9ec3092cdb000c3accd3543c4110a.jpg",
    "price": "De 0 à 14 euros.",
    "free": false,
-   "url": "https://www.paris.fr/evenements/andy-warhol-la-ligne-et-l-image-117923"
+   "url": "https://www.paris.fr/evenements/andy-warhol-la-ligne-et-l-image-117923",
+   "lat": 48.84889,
+   "lng": 2.33407
   },
   {
    "id": "117724",
@@ -675,7 +773,9 @@
    "image": "https://cdn.paris.fr/qfapv4/2026/08/18/huge-1ea40e4789abff919f8b1ae0c15a66a2.jpg",
    "price": "De 7 à 9 euros.",
    "free": false,
-   "url": "https://www.paris.fr/evenements/le-monde-selon-penn-117724"
+   "url": "https://www.paris.fr/evenements/le-monde-selon-penn-117724",
+   "lat": 48.86295,
+   "lng": 2.3424
   },
   {
    "id": "114430",
@@ -688,7 +788,9 @@
    "image": "https://cdn.paris.fr/qfapv4/2026/06/18/huge-b2066c75b6dfd0d8d5fb51d70572d5f0.jpg",
    "price": "Plein tarif : 13 € Gratuités habituelles applicables",
    "free": true,
-   "url": "https://www.paris.fr/evenements/exposition-animalia-bestiaire-de-la-collection-al-thani-114430"
+   "url": "https://www.paris.fr/evenements/exposition-animalia-bestiaire-de-la-collection-al-thani-114430",
+   "lat": 48.86673,
+   "lng": 2.32294
   },
   {
    "id": "louvre-zurbaran",
@@ -701,7 +803,9 @@
    "image": "https://api-www.louvre.fr/sites/default/files/2026-06/sainte-casilda-francisco-de-zurbaran-huile-sur-toile-vers-1635-museo-nacional-thyssen-bornemisza-madrid.jpg",
    "price": "",
    "free": false,
-   "url": "https://www.louvre.fr/agenda/expositions/zurbaran"
+   "url": "https://www.louvre.fr/agenda/expositions/zurbaran",
+   "lat": 48.86244,
+   "lng": 2.3362
   },
   {
    "id": "louvre-sculpter-la-couleur",
@@ -714,7 +818,9 @@
    "image": "https://api-www.louvre.fr/sites/default/files/2026-06/V%C3%A9ronique%20HD.jpg",
    "price": "",
    "free": false,
-   "url": "https://www.louvre.fr/agenda/expositions/sculpter-la-couleur"
+   "url": "https://www.louvre.fr/agenda/expositions/sculpter-la-couleur",
+   "lat": 48.86244,
+   "lng": 2.3362
   },
   {
    "id": "louvre-photo",
@@ -727,7 +833,9 @@
    "image": "https://api-www.louvre.fr/sites/default/files/2026-06/rene-dagron-grand-ballon-a-vapeur-d-henri-giffard-1878-epreuve-argentique.jpg",
    "price": "",
    "free": false,
-   "url": "https://www.louvre.fr/agenda/expositions/louvre-photo"
+   "url": "https://www.louvre.fr/agenda/expositions/louvre-photo",
+   "lat": 48.86244,
+   "lng": 2.3362
   },
   {
    "id": "louvre-eau-primordiale",
@@ -740,7 +848,9 @@
    "image": "https://api-www.louvre.fr/sites/default/files/2026-02/gudea-au-vase-jaillissant.JPG",
    "price": "",
    "free": false,
-   "url": "https://www.louvre.fr/agenda/expositions/l-eau-primordiale-0"
+   "url": "https://www.louvre.fr/agenda/expositions/l-eau-primordiale-0",
+   "lat": 48.86244,
+   "lng": 2.3362
   },
   {
    "id": "louvre-lacoste",
@@ -753,7 +863,9 @@
    "image": "https://api-www.louvre.fr/sites/default/files/2026-04/claude-ii-ballin-1661-1754-bouquet-de-chandelier-a-deux-lumieres-paris-vers-1735-1736-argent-h-155-cm.jpg",
    "price": "",
    "free": false,
-   "url": "https://www.louvre.fr/agenda/expositions/la-donation-michel-lacoste-au-musee-du-louvre"
+   "url": "https://www.louvre.fr/agenda/expositions/la-donation-michel-lacoste-au-musee-du-louvre",
+   "lat": 48.86244,
+   "lng": 2.3362
   },
   {
    "id": "rodin-rilke",
@@ -766,7 +878,9 @@
    "image": "https://www.musee-rodin.fr/sites/default/files/styles/diaporama_mav/public/2026-11/261028_mr_expo_rodin_selon_rilke_banniere_site_1600x730.jpg?itok=6q3x2clO",
    "price": "",
    "free": false,
-   "url": "https://www.musee-rodin.fr/musee/expositions/rodin-selon-rilke"
+   "url": "https://www.musee-rodin.fr/musee/expositions/rodin-selon-rilke",
+   "lat": 48.85587,
+   "lng": 2.31599
   },
   {
    "id": "gp-cezanne",
@@ -779,7 +893,9 @@
    "image": "https://www.grandpalais.fr/sites/default/files/medias/images/2026-05/visuel_oeuvre_cezanne_exposition_grandpalaisrmn_2026.jpg",
    "price": "",
    "free": false,
-   "url": "https://www.grandpalais.fr/fr/programme/cezanne-et-nous"
+   "url": "https://www.grandpalais.fr/fr/programme/cezanne-et-nous",
+   "lat": 48.86719,
+   "lng": 2.31268
   },
   {
    "id": "gp-ninagawa",
@@ -792,7 +908,9 @@
    "image": "https://www.grandpalais.fr/sites/default/files/medias/images/2026-08/visuel_fleurs_denses_mika_ninagawa_exposition_grandpalais_2026.jpg",
    "price": "",
    "free": false,
-   "url": "https://www.grandpalais.fr/fr/programme/mika-ninagawa-eim-alive-shadows"
+   "url": "https://www.grandpalais.fr/fr/programme/mika-ninagawa-eim-alive-shadows",
+   "lat": 48.86719,
+   "lng": 2.31268
   },
   {
    "id": "gp-girls",
@@ -805,7 +923,9 @@
    "image": "https://www.grandpalais.fr/sites/default/files/medias/images/2026-06/visuel_expo_girls-c-jim_britt.jpg",
    "price": "",
    "free": false,
-   "url": "https://www.grandpalais.fr/fr/programme/girls-adolescence-mode-rebellion"
+   "url": "https://www.grandpalais.fr/fr/programme/girls-adolescence-mode-rebellion",
+   "lat": 48.86719,
+   "lng": 2.31268
   },
   {
    "id": "gp-oli",
@@ -818,7 +938,9 @@
    "image": "https://www.grandpalais.fr/sites/default/files/medias/images/2026-11/visuel_expo_oli.jpg",
    "price": "",
    "free": false,
-   "url": "https://www.grandpalais.fr/fr/programme/le-musee-imaginaire-doli"
+   "url": "https://www.grandpalais.fr/fr/programme/le-musee-imaginaire-doli",
+   "lat": 48.86719,
+   "lng": 2.31268
   },
   {
    "id": "pp-gonzales",
@@ -831,7 +953,9 @@
    "image": "https://www.petitpalais.paris.fr/sites/default/files/styles/metatag/public/images/2026-07/13_Eva_Gonzales_Le_Reveil_1877.jpg.webp?h=6c5afc2f&itok=t7MzmTyH",
    "price": "",
    "free": false,
-   "url": "https://www.petitpalais.paris.fr/decouvrir-la-programmation/expositions/eva-gonzales"
+   "url": "https://www.petitpalais.paris.fr/decouvrir-la-programmation/expositions/eva-gonzales",
+   "lat": 48.86608,
+   "lng": 2.31364
   },
   {
    "id": "pp-visionnaires",
@@ -844,7 +968,9 @@
    "image": "https://www.petitpalais.paris.fr/sites/default/files/styles/metatag/public/images/2026-08/Prune%20Nourry%20-%20Jane%20Poupelet%20derni%C3%A8re%20version.png.webp?h=8981e320&itok=P4jsz0Hx",
    "price": "",
    "free": true,
-   "url": "https://www.petitpalais.paris.fr/decouvrir-la-programmation/expositions/visionnaires"
+   "url": "https://www.petitpalais.paris.fr/decouvrir-la-programmation/expositions/visionnaires",
+   "lat": 48.86608,
+   "lng": 2.31364
   },
   {
    "id": "pp-bruxelles",
@@ -857,7 +983,9 @@
    "image": "https://www.petitpalais.paris.fr/sites/default/files/styles/metatag/public/images/2026-08/Format%20paysage%20site%20web%20%282%29.png.webp?h=f995c0c2&itok=pikJIBK-",
    "price": "",
    "free": false,
-   "url": "https://www.petitpalais.paris.fr/decouvrir-la-programmation/expositions/bruxelles-1900"
+   "url": "https://www.petitpalais.paris.fr/decouvrir-la-programmation/expositions/bruxelles-1900",
+   "lat": 48.86608,
+   "lng": 2.31364
   },
   {
    "id": "marmottan-paysages",
@@ -870,7 +998,9 @@
    "image": "https://www.marmottan.fr/wp-content/uploads/2026/05/AKZ_2529_300dpi-scaled.jpg",
    "price": "",
    "free": false,
-   "url": "https://www.marmottan.fr/expositions/histoires-de-paysages/"
+   "url": "https://www.marmottan.fr/expositions/histoires-de-paysages/",
+   "lat": 48.85921,
+   "lng": 2.26728
   },
   {
    "id": "marmottan-soriano",
@@ -883,7 +1013,9 @@
    "image": "https://www.marmottan.fr/wp-content/uploads/2026/07/MUR-V-DSC_1105-scaled.jpg",
    "price": "",
    "free": false,
-   "url": "https://www.marmottan.fr/expositions/monet-soriano/"
+   "url": "https://www.marmottan.fr/expositions/monet-soriano/",
+   "lat": 48.85921,
+   "lng": 2.26728
   },
   {
    "id": "pompidou-vies-minuscules",
@@ -896,7 +1028,9 @@
    "image": "https://www.centrepompidou.fr/fileadmin/user_upload/Agenda/visuels_Constellation/2026/Paris/Exposition/20260925_exp_vies-minuscules_3_carte.jpg",
    "price": "",
    "free": false,
-   "url": "https://www.centrepompidou.fr/fr/programme/agenda/evenement/zfJ5Enx"
+   "url": "https://www.centrepompidou.fr/fr/programme/agenda/evenement/zfJ5Enx",
+   "lat": 48.859,
+   "lng": 2.347
   },
   {
    "id": "pompidou-duchamp",
@@ -909,7 +1043,9 @@
    "image": "https://www.centrepompidou.fr/fileadmin/user_upload/Agenda/visuels_Constellation/2026/Paris/Exposition/20261002_exp_prix-marcel-duchamp_carte.jpg",
    "price": "",
    "free": false,
-   "url": "https://www.centrepompidou.fr/fr/programme/agenda/evenement/LlITTOD"
+   "url": "https://www.centrepompidou.fr/fr/programme/agenda/evenement/LlITTOD",
+   "lat": 48.859,
+   "lng": 2.347
   },
   {
    "id": "pompidou-bourgeois",
@@ -922,7 +1058,9 @@
    "image": "https://www.centrepompidou.fr/fileadmin/user_upload/Agenda/visuels_Constellation/2026/Paris/Exposition/20261020_exp_louise-bourgeois_carte.jpg",
    "price": "",
    "free": false,
-   "url": "https://www.centrepompidou.fr/fr/programme/agenda/evenement/f4odRda"
+   "url": "https://www.centrepompidou.fr/fr/programme/agenda/evenement/f4odRda",
+   "lat": 48.859,
+   "lng": 2.347
   },
   {
    "id": "pompidou-bataille-couleurs",
@@ -935,7 +1073,9 @@
    "image": "https://www.centrepompidou.fr/fileadmin/user_upload/Agenda/visuels_Constellation/2026/Paris/Exposition/20260213_exp_La-bataille-des-couleurs_carte.jpg",
    "price": "",
    "free": false,
-   "url": "https://www.centrepompidou.fr/fr/programme/agenda/evenement/evqZFlN"
+   "url": "https://www.centrepompidou.fr/fr/programme/agenda/evenement/evqZFlN",
+   "lat": 48.859,
+   "lng": 2.347
   },
   {
    "id": "jacquemart-tintoret",
@@ -948,7 +1088,9 @@
    "image": "https://www.musee-jacquemart-andre.com/sites/default/files/styles/oeuvre_lightbox/public/2026-08/tintoret_deploration_christ_foule_ange.png.webp?itok=1Zd7FRWh",
    "price": "",
    "free": false,
-   "url": "https://www.musee-jacquemart-andre.com/en/timeless-tintoretto"
+   "url": "https://www.musee-jacquemart-andre.com/en/timeless-tintoretto",
+   "lat": 48.87526,
+   "lng": 2.31087
   },
   {
    "id": "flv-fayet",
@@ -987,7 +1129,9 @@
    "image": "https://www.quaibranly.fr/sites/default/files/styles/landscape_16_9_full_overflow_xl/public/2026-11/RVB_Violence-Silencieuse_Pack-WEB-1-390x390_1.jpg.avif?itok=6Grcc-3u",
    "price": "",
    "free": false,
-   "url": "https://quaibranly.fr/en/exhibitions-and-events/at-the-museum/exhibitions/event-details/e/silent-violence-41153"
+   "url": "https://quaibranly.fr/en/exhibitions-and-events/at-the-museum/exhibitions/event-details/e/silent-violence-41153",
+   "lat": 48.8615,
+   "lng": 2.29774
   },
   {
    "id": "qb-premieres-nations",
@@ -1000,7 +1144,9 @@
    "address": "37 quai Branly 75007 Paris",
    "image": "https://www.quaibranly.fr/sites/default/files/styles/landscape_16_9_full_overflow_xl/public/2026-08/RVB_Premi%C3%A8res-Nations_Pack-WEB-5-1440x615.jpg.avif?itok=qkTysW9F",
    "price": "",
-   "free": false
+   "free": false,
+   "lat": 48.8615,
+   "lng": 2.29774
   },
   {
    "id": "qb-echoes-tides",
@@ -1013,7 +1159,9 @@
    "address": "37 quai Branly 75007 Paris",
    "image": null,
    "price": "",
-   "free": false
+   "free": false,
+   "lat": 48.8615,
+   "lng": 2.29774
   },
   {
    "teaser": "Environ 700 œuvres de plus de 70 artistes : un hommage à la photographie pour le bicentenaire de son invention, avec une œuvre de Barbara Kruger dans la Rotonde.",
@@ -1026,7 +1174,9 @@
    "title": "Remember Me. Chefs-d’œuvre photographiques de la Collection Pinault",
    "venue": "Bourse de Commerce — Pinault Collection",
    "start": "2026-10-07T00:00:00.000Z",
-   "end": "2027-01-18T00:00:00.000Z"
+   "end": "2027-01-18T00:00:00.000Z",
+   "lat": 48.86295,
+   "lng": 2.3424
   },
   {
    "teaser": "Le Palais Galliera explore les façons de construire, transformer ou réinventer la silhouette, du XVIIe siècle à nos jours, à travers près de 300 vêtements et accessoires.",
@@ -1039,7 +1189,9 @@
    "title": "En volume ! Donner corps à la mode",
    "venue": "Palais Galliera",
    "start": "2026-12-12T00:00:00.000Z",
-   "end": "2027-10-17T00:00:00.000Z"
+   "end": "2027-10-17T00:00:00.000Z",
+   "lat": 48.86597,
+   "lng": 2.29657
   },
   {
    "teaser": "Comment des femmes du XIXe siècle ont utilisé le vêtement pour affirmer leur liberté, leur identité et leur place dans la société.",
@@ -1052,7 +1204,9 @@
    "title": "Un vestiaire à soi. Féminités dissidentes au 19e siècle",
    "venue": "Palais Galliera",
    "start": "2026-09-26T00:00:00.000Z",
-   "end": "2027-02-14T00:00:00.000Z"
+   "end": "2027-02-14T00:00:00.000Z",
+   "lat": 48.86597,
+   "lng": 2.29657
   },
   {
    "teaser": "Pour son centenaire, la maison Fragonard présente environ 270 peintures et objets du XVIIIe siècle dans les salons de la Monnaie, avec un parcours olfactif.",
@@ -1065,7 +1219,9 @@
    "title": "Fragonard, 100 ans de collections et de savoir-faire",
    "venue": "Monnaie de Paris",
    "start": "2026-11-13T00:00:00.000Z",
-   "end": "2027-01-10T00:00:00.000Z"
+   "end": "2027-01-10T00:00:00.000Z",
+   "lat": 48.85675,
+   "lng": 2.3392
   },
   {
    "teaser": "Pour les 400 ans du Muséum : plus de 300 œuvres sur quatre siècles de dialogue entre art et science, dans la Grande Galerie de l’Évolution.",
@@ -1078,7 +1234,9 @@
    "title": "Artistes au Muséum",
    "venue": "Muséum national d’Histoire naturelle",
    "start": "2026-09-23T00:00:00.000Z",
-   "end": "2027-03-07T00:00:00.000Z"
+   "end": "2027-03-07T00:00:00.000Z",
+   "lat": 48.84149,
+   "lng": 2.35599
   },
   {
    "id": "cartier-mahama",
@@ -1091,7 +1249,9 @@
    "free": false,
    "url": "https://www.fondationcartier.com/en/program/exhibition/ibrahim-mahama-the-harvest-season",
    "image": "https://www.fondationcartier.com/img/cf4746ba-d7bd-44f8-a48c-f607a66b515c/tvoi-261021-fondation-cartier-mahama-554-2.jpg?w=1200",
-   "teaser": "Première grande exposition en France de l’artiste ghanéen Ibrahim Mahama, avec neuf artistes associés et des installations monumentales dont Things Fall Apart."
+   "teaser": "Première grande exposition en France de l’artiste ghanéen Ibrahim Mahama, avec neuf artistes associés et des installations monumentales dont Things Fall Apart.",
+   "lat": 48.86238,
+   "lng": 2.33732
   },
   {
    "id": "pdt-cherri",
@@ -1103,7 +1263,9 @@
    "free": false,
    "url": "https://palaisdetokyo.com/en/exposition/today-is-ok/",
    "image": "https://admin.palaisdetokyo.com/wp-content/uploads/2026/07/PdT-2026-Ali-Cherri-011-1920x1440.jpg",
-   "teaser": "Ali Cherri présente son exposition dans la saison d’automne-hiver du Palais de Tokyo, consacrée à la notion de territoire."
+   "teaser": "Ali Cherri présente son exposition dans la saison d’automne-hiver du Palais de Tokyo, consacrée à la notion de territoire.",
+   "lat": 48.86438,
+   "lng": 2.29353
   }
  ]
 }
