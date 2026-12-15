@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-15T14:54:25.706Z",
+ "updatedAt": "2026-12-15T14:55:46.118Z",
  "items": [
   {
    "id": "127950",
@@ -39,32 +39,6 @@
    "price": "",
    "free": true,
    "url": "https://www.paris.fr/evenements/open-studio-lisa-ouakil-dans-les-echelles-de-la-lumiere-128790"
-  },
-  {
-   "id": "128925",
-   "title": "Visite guidée de l'exposition « Penn & Fashion »",
-   "teaser": "Les visites guidées pour les visiteur·euses individuel·les sont menées par un·e conférencier·e de la MEP. Elles privilégient une approche sensible de quelques œuvres et éclairent les visiteur·euses sur les thématiques et partis pris de l’exposition.",
-   "venue": "Maison Européenne de la Photographie",
-   "address": "5/7 rue de fourcy 75004 Paris",
-   "start": "2026-12-17T19:00:00.000Z",
-   "end": "2026-12-17T20:30:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/09/04/huge-608002cd9560c7bd5c7caf1b637c1f3a.png",
-   "price": "Plein tarif : 17 € Tarif réduit* : 13 € Tarif Pass Culture : 10 € *Moins de 25 ans, étudiant·es, enseignant·es, artistes auteur·ices, demandeur·euses d’emploi, Pass Paris Seniors, personnes en situation de handicap + accompagnateur·ice, presse, ICOM, Ville de Paris, RSA, ASS et ASPA.",
-   "free": false,
-   "url": "https://www.paris.fr/evenements/visite-guidee-de-l-exposition-penn-fashion-128925"
-  },
-  {
-   "id": "128923",
-   "title": "Projection du film « Funny Face » de Stanley Donen en VOSTFR",
-   "teaser": "Dans le cadre du cycle «L’étoffe des modèles», en regard de l’exposition «Penn & Fashion», cette séance vous invite à la projection du film «Funny Face» de Stanley Donen.",
-   "venue": "Maison Européenne de la Photographie",
-   "address": "5/7 rue de fourcy 75004 Paris",
-   "start": "2026-12-17T19:00:00.000Z",
-   "end": "2026-12-17T20:30:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/12/07/huge-97428108447da343fdd015011ff4a975.jpg",
-   "price": "De 0 à 14 €. Entrée libre sur achat d’un billet d’exposition et dans la limite des places disponibles.",
-   "free": false,
-   "url": "https://www.paris.fr/evenements/projection-du-film-funny-face-de-stanley-donen-en-vostfr-128923"
   },
   {
    "id": "128835",
@@ -117,32 +91,6 @@
    "price": "",
    "free": true,
    "url": "https://www.paris.fr/evenements/u2-une-histoire-irlandaise-124445"
-  },
-  {
-   "id": "117029",
-   "title": "Visites-conférences pour les collections permanentes",
-   "teaser": "Découvrez l'histoire du musée Bourdelle et les chefs-d'œuvre de ses collections permanentes.",
-   "venue": "Musée Bourdelle",
-   "address": "18, rue Antoine Bourdelle 75015 Paris",
-   "start": "2026-08-09T12:00:00.000Z",
-   "end": "2026-12-19T15:30:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/07/27/huge-a42e68b5680b3f27902b8106a111bd94.png",
-   "price": "Plein tarif : 7 € Tarif réduit : 5 €",
-   "free": false,
-   "url": "https://www.paris.fr/evenements/visites-conferences-pour-les-collections-permanentes-117029"
-  },
-  {
-   "id": "125438",
-   "title": "À chacun son style - Atelier de modelage en famille, autour de l'exposition « L’étoffe de l’artiste »",
-   "teaser": "Un atelier de modelage en famille autour de la nouvelle exposition temporaire du musée Bourdelle",
-   "venue": "Musée Bourdelle",
-   "address": "18, rue Antoine Bourdelle 75015 Paris",
-   "start": "2026-10-24T15:30:00.000Z",
-   "end": "2026-12-19T16:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/10/05/huge-bf01d6c0afc455248ab5fad0e4fe4f11.jpg",
-   "price": "Achetez vos billets sur la billetterie en ligne de Paris Musées",
-   "free": false,
-   "url": "https://www.paris.fr/evenements/a-chacun-son-style-atelier-de-modelage-en-famille-autour-de-l-exposition-l-etoffe-de-l-artiste-125438"
   },
   {
    "id": "128582",
@@ -535,19 +483,6 @@
    "url": "https://www.paris.fr/evenements/l-exposition-permanente-du-musee-banksy-sur-le-plus-mysterieux-des-graffeurs-51551"
   },
   {
-   "id": "124565",
-   "title": "Planète Océan, Immersion vers les profondeurs à l’Atelier Des Lumières",
-   "teaser": "Plongez au cœur d’une aventure sous-marine grandiose et inédite à l’Atelier des Lumières ! À partir du 16 octobre, vivez une odyssée sensorielle et poétique de 50 minutes, des eaux de surface jusqu’aux profondeurs les plus mystérieuses. Une expérience immersive à 360° à vivre en famille ou entre amis dès les vacances de la Toussaint.",
-   "venue": "L'Atelier des Lumières",
-   "address": "38 Rue Saint-Maur 75011 Paris",
-   "start": "2026-10-16T00:00:00.000Z",
-   "end": "2026-12-31T23:59:59.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/09/22/huge-66f817b2f777295e4c69f8d038e0fd0f.jpg",
-   "price": "",
-   "free": false,
-   "url": "https://www.paris.fr/evenements/planete-ocean-immersion-vers-les-profondeurs-a-l-atelier-des-lumieres-124565"
-  },
-  {
    "id": "126331",
    "title": "Balade en mer",
    "teaser": "Laissez-vous guider jusqu'au bord de mer, en compagnie d'un·e médiateur·trice !",
@@ -834,19 +769,6 @@
    "url": "https://www.paris.fr/evenements/portraits-de-famille-117973"
   },
   {
-   "id": "128930",
-   "title": "Le temps d’une image - Rencontre avec Lorraine de Sagazan, autrice et metteuse en scène",
-   "teaser": "La MEP poursuit son nouveau cycle de rencontres « Le temps d’une image », proposé chaque premier jeudi du mois. Animé par le journaliste Arnaud Laporte, ce rendez-vous invite une personnalité à choisir une image qui l’accompagne, la trouble ou nourrit son imaginaire, et à en déplier les multiples résonances au cours d’une conversation de quarante-cinq minutes.",
-   "venue": "Maison Européenne de la Photographie",
-   "address": "5/7 rue de fourcy 75004 Paris",
-   "start": "2027-01-07T19:00:00.000Z",
-   "end": "2027-01-07T20:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/12/07/huge-9fecb17d1033ad3cc9a61bbe6c011bb9.png",
-   "price": "De 0 à 14 €. La billetterie ouvrira le 14 septembre.",
-   "free": false,
-   "url": "https://www.paris.fr/evenements/copie-de-le-temps-d-une-image-rencontre-avec-phil-casoar-journaliste-et-auteur-128930"
-  },
-  {
    "id": "127133",
    "title": "Charles Fréger – Silhouettes",
    "teaser": "La galerie Les filles du calvaire présente une nouvelle exposition consacrée au travail de Charles Fréger, dans son espace du 21 rue Chapon.",
@@ -858,19 +780,6 @@
    "price": "",
    "free": true,
    "url": "https://www.paris.fr/evenements/charles-freger-silhouettes-127133"
-  },
-  {
-   "id": "126884",
-   "title": "Payram. Que vos pas soient légers car vous marchez sur mes rêves",
-   "teaser": "Du 5 novembre 2026 au 9 janvier 2027, la Galerie Maubert présente Que vos pas soient légers car vous marchez sur mes rêves, la troisième exposition personnelle du photographe iranien Payram à la galerie à Paris, dans le cadre du bicentenaire de la photographie.",
-   "venue": "Galerie Maubert",
-   "address": "20, rue Saint-Gilles 75003 Paris",
-   "start": "2026-11-05T13:00:00.000Z",
-   "end": "2027-01-09T19:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/10/30/huge-475c8d2bf23558b23d299f6509cd790e.png",
-   "price": "",
-   "free": true,
-   "url": "https://www.paris.fr/evenements/payram-que-vos-pas-soient-legers-car-vous-marchez-sur-mes-reves-126884"
   },
   {
    "id": "128808",
