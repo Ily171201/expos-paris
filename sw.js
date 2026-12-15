@@ -1,4 +1,4 @@
-var C='expos-v1',A=['./','index.html','manifest.webmanifest','icon.svg'];
+var C='expos-v2',A=['./','index.html','manifest.webmanifest','icon.svg','icon-180.png'];
 self.addEventListener('install',function(e){e.waitUntil(caches.open(C).then(function(c){return c.addAll(A)}).then(function(){return self.skipWaiting()}))});
 self.addEventListener('activate',function(e){e.waitUntil(caches.keys().then(function(k){return Promise.all(k.filter(function(x){return x!==C}).map(function(x){return caches.delete(x)}))}).then(function(){return self.clients.claim()}))});
 self.addEventListener('fetch',function(e){
