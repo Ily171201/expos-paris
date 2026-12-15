@@ -52,6 +52,11 @@ select{font:inherit;color:var(--ink);background:transparent;border:0;border-bott
 .note{font-size:12px;color:var(--mute);text-align:center;margin:30px 0 0}
 .demo{background:#F1E9DC;padding:8px 12px;font-size:12px;margin-bottom:14px;color:var(--wine)}
 .empty{text-align:center;color:var(--mute);padding:50px 0;font:italic 400 19px 'Cormorant Garamond',serif}
+.search{width:100%;margin-top:14px;font:inherit;font-size:16px;color:var(--ink);background:transparent;border:0;border-bottom:.5px solid var(--line);padding:10px 0;outline:0;border-radius:0;-webkit-appearance:none}
+.search:focus{border-color:var(--wine)}
+.row .go,.go{flex:none;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--mute);text-decoration:none;display:grid;place-items:center;height:38px;padding:0 6px}
+.row .t{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.t-big{display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
 </style>
 </head>
 <body>
@@ -62,6 +67,7 @@ select{font:inherit;color:var(--ink);background:transparent;border:0;border-bott
   <p class="sub">Pour Pauline, avec amour</p>
   <div id="demo"></div>
   <div class="tabs" role="tablist" id="tabs"></div>
+  <input id="q" class="search" type="search" placeholder="Rechercher un artiste, un musée…" aria-label="Rechercher" autocomplete="off">
   <div class="filter"><span id="count"></span><select id="venue" aria-label="Lieu"></select></div>
   <div id="list"></div>
   <p class="note" id="note"></p>
@@ -72,7 +78,9 @@ const DAY=864e5, now=new Date();
 const store=(k)=>{try{return new Set(JSON.parse(localStorage.getItem(k)||"[]"))}catch(e){return new Set()}};
 const save=(k,s)=>{try{localStorage.setItem(k,JSON.stringify([...s]))}catch(e){}};
 const favs=store("favs"), duo=store("duo");
-let items=[], tab="all", venue="";
+let items=[], tab="all", venue="", q="";
+const cleanTitle=(t)=>t.replace(/^Exposition\s*[:«]?\s*/i,"").replace(/[«»]/g,"").replace(/^\s*[:\-–]\s*/,"").replace(/\s+/g," ").trim();
+const goLink=(e)=>{const g=el("a","go","Plan");g.href="https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(e.venue+" "+(e.address||"Paris"));g.target="_blank";g.rel="noopener";g.setAttribute("aria-label","Itinéraire vers "+e.venue);return g};
 const fmt=(d)=>new Date(d).toLocaleDateString("fr-FR",{day:"numeric",month:"long"});
 const daysLeft=(e)=>Math.ceil((new Date(e)-now)/DAY);
 const left=(n)=>n<=0?"Dernier jour":n===1?"1 jour":n<60?n+" jours":Math.round(n/30)+" mois";
@@ -82,6 +90,7 @@ function btn(kind,set,key,id,label){const b=el("button","ic");b.innerHTML=ICO[ki
   b.onclick=(ev)=>{ev.preventDefault();set.has(id)?set.delete(id):set.add(id);save(key,set);b.setAttribute("aria-pressed",set.has(id));if(tab==="fav")render()};return b}
 function pass(e){
   if(venue&&e.venue!==venue)return false;
+  if(q&&!(e.title+" "+e.venue).toLowerCase().includes(q))return false;
   const n=daysLeft(e.end);
   if(tab==="new")return e.start&&(now-new Date(e.start))/DAY<=14;
   if(tab==="soon")return n<=14;
@@ -93,7 +102,8 @@ function render(){
   const data=items.filter(pass);
   document.getElementById("count").textContent=data.length+(data.length>1?" expositions":" exposition");
   if(!data.length){list.append(el("div","empty",tab==="fav"?"Marquez vos envies avec le signet.":"Rien pour ce filtre."));return}
-  data.forEach((e,i)=>{
+  const hero0=data.find(x=>x.image&&daysLeft(x.end)>=2)||data[0];
+  [hero0,...data.filter(x=>x!==hero0)].forEach((e,i)=>{
     const n=daysLeft(e.end),a=e.url?"a":"div";
     if(i===0){
       const h=el(a,"hero");if(e.url){h.href=e.url;h.target="_blank";h.rel="noopener"}
@@ -101,19 +111,20 @@ function render(){
       if(n<=14)ph.append(el("span","badge",n<=7?"Dernière semaine":"Bientôt terminée"));
       h.append(ph,el("p","venue",e.venue),el("p","t-big",e.title));
       const bar=el("div","bar");bar.append(el("span","","Jusqu'au "+fmt(e.end)+(e.free?" · Gratuit":e.price?" · "+e.price:"")));
-      const acts=el("div","acts");acts.append(btn("mark",favs,"favs",e.id,"Mes envies"),btn("duo",duo,"duo",e.id,"À faire à deux"));bar.append(acts);
+      const acts=el("div","acts");acts.append(btn("mark",favs,"favs",e.id,"Mes envies"),btn("duo",duo,"duo",e.id,"À faire à deux"));acts.prepend(goLink(e));bar.append(acts);
       list.append(h,bar);return}
     const r=el("div","row");const l=el(a);if(e.url){l.href=e.url;l.target="_blank";l.rel="noopener"}
     l.append(el("p","venue",e.venue),el("p","t",e.title),el("p","meta","Jusqu'au "+fmt(e.end)+(e.free?" · Gratuit":e.price?" · "+e.price:"")));
     const rt=el("div","right");rt.append(el("span","left"+(n>30?" calm":""),left(n)));
-    const acts=el("div","acts");acts.append(btn("mark",favs,"favs",e.id,"Mes envies"),btn("duo",duo,"duo",e.id,"À faire à deux"));rt.append(acts);
+    const acts=el("div","acts");acts.append(btn("mark",favs,"favs",e.id,"Mes envies"),btn("duo",duo,"duo",e.id,"À faire à deux"));acts.prepend(goLink(e));rt.append(acts);
     r.append(l,rt);list.append(r)})}
 function setup(d){
-  items=(d.items||[]).filter(e=>new Date(e.end)>=new Date(now.toDateString())).sort((a,b)=>new Date(a.end)-new Date(b.end));
+  items=(d.items||[]).filter(e=>new Date(e.end)>=new Date(now.toDateString())).map(e=>({...e,title:cleanTitle(e.title)})).sort((a,b)=>new Date(a.end)-new Date(b.end));
   if(d.demo){document.getElementById("demo").append(el("div","demo","Aperçu avec des données d'exemple."))}
   const v=document.getElementById("venue");v.append(new Option("Tous les lieux",""));
   [...new Set(items.map(e=>e.venue).filter(Boolean))].sort((a,b)=>a.localeCompare(b,"fr")).forEach(x=>v.append(new Option(x,x)));
   v.onchange=()=>{venue=v.value;render()};
+  document.getElementById("q").oninput=(ev)=>{q=ev.target.value.trim().toLowerCase();render()};
   document.getElementById("note").textContent=d.updatedAt?"Mis à jour le "+new Date(d.updatedAt).toLocaleDateString("fr-FR",{day:"numeric",month:"long"}):"";
   render()}
 const tabs=document.getElementById("tabs");
