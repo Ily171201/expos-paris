@@ -106,12 +106,14 @@ nav svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.5;st
 .pc{color:var(--mute);font-size:13px}
 .pf{position:fixed;left:0;right:0;bottom:0;padding:12px 22px calc(env(safe-area-inset-bottom) + 14px);background:linear-gradient(to top,var(--bg) 70%,rgba(250,247,242,0))}
 .pf .btn{max-width:596px;margin:0 auto;width:100%}
+nav button{position:relative}
+.dot{position:absolute;top:-1px;left:calc(50% + 7px);width:9px;height:9px;border-radius:50%;background:#C23B3B;border:2px solid var(--bg);box-sizing:content-box}
 </style></head><body>
 <div class="app" id="main"></div>
 <nav>
 <button data-act="nav" data-v="home" id="n-home"><svg viewBox="0 0 24 24"><path d="M4 11l8-7 8 7v9H4z"/></svg>Accueil</button>
 <button data-act="nav" data-v="explore" id="n-explore"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>Explorer</button>
-<button data-act="nav" data-v="envies" id="n-envies"><svg viewBox="0 0 24 24"><path d="M12 20.5s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.6a4.3 4.3 0 0 1 7.5 2.7c0 5.6-7.5 10.2-7.5 10.2z"/></svg>Envies</button>
+<button data-act="nav" data-v="envies" id="n-envies"><svg viewBox="0 0 24 24"><path d="M12 20.5s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.6a4.3 4.3 0 0 1 7.5 2.7c0 5.6-7.5 10.2-7.5 10.2z"/></svg>Envies<i class="dot" id="dot" style="display:none"></i></button>
 </nav>
 <div id="sheet" data-act="close"><div class="sh" id="shc"></div></div>
 <div id="hello"><div class="a">Joyeux anniversaire,<br>Pauline.</div><p class="b">Pour que plus aucune exposition ne te passe sous le nez — et qu’on y aille ensemble.</p><div class="c">— Ilyas</div><button data-act="hello">Découvrir</button></div>
@@ -203,6 +205,8 @@ function render(){
   m.innerHTML=S.view==='explore'?renderExplore():(S.view==='envies'?renderEnvies():renderHome());
   ['home','explore','envies'].forEach(function(v){$('#n-'+v).className=S.view===v?'on':''});
   if(S.view==='explore')fillRes();
+  var soon=favs.some(function(id){return S.by[id]&&left(S.by[id])<=14});
+  $('#dot').style.display=soon?'block':'none';
 }
 function pd(x){return x.getFullYear()+('0'+(x.getMonth()+1)).slice(-2)+('0'+x.getDate()).slice(-2)}
 function icsLink(e){
@@ -222,7 +226,8 @@ function openSheet(id){
   h+='<div class="dt"><span>Prévoir une date</span><input type="date" data-when="'+esc(id)+'" value="'+esc(w)+'" min="'+pd(TODAY).replace(/(\d{4})(\d\d)(\d\d)/,'$1-$2-$3')+'"></div>';
   h+='<div class="acts"><button class="btn'+(on?' on':'')+'" data-act="fav" data-id="'+esc(id)+'">'+(on?'Dans mes envies':'Ajouter aux envies')+'</button><button class="btn'+(dd?' on':'')+'" data-act="duo" data-id="'+esc(id)+'">'+(dd?'On y va à deux':'Y aller à deux')+'</button>';
   h+='<a class="btn" target="_blank" rel="noopener" href="'+esc(map)+'">Itinéraire</a><a class="btn" download="exposition.ics" href="'+icsLink(e)+'">Ajouter au calendrier</a>';
-  if(e.url)h+='<a class="btn pri" style="grid-column:1/3" target="_blank" rel="noopener" href="'+esc(e.url)+'">Site officiel</a>';
+  h+='<button class="btn"'+(e.url?'':' style="grid-column:1/3"')+' data-act="share" data-id="'+esc(id)+'">Partager</button>';
+  if(e.url)h+='<a class="btn pri" target="_blank" rel="noopener" href="'+esc(e.url)+'">Site officiel</a>';
   h+='</div></div>';
   $('#shc').innerHTML=h;$('#sheet').className='open';document.body.style.overflow='hidden';$('#shc').scrollTop=0;
 }
@@ -231,10 +236,11 @@ function venueList(){var c={};S.items.forEach(function(e){if(e.venue)c[e.venue]=
 function drawPick(){
   var c=venueList(),names=Object.keys(c),known=ls('known',null),y=$('#pick').scrollTop;
   var srt=function(a,b){return a.localeCompare(b,'fr')};
-  var big=names.filter(function(n){return BIG.test(n)}).sort(srt),oth=names.filter(function(n){return !BIG.test(n)}).sort(srt);
+  var mn=function(n){return BIG.test(n)||c[n]>=2};var big=names.filter(mn).sort(srt),oth=names.filter(function(n){return !mn(n)}).sort(srt);
   function it(n){var on=P.indexOf(n)>-1,nw=known&&known.indexOf(n)<0;return '<div class="pr'+(on?' on':'')+'" data-act="pk" data-n="'+esc(n)+'"><span class="ck">'+(on?'✓':'')+'</span><span class="pn">'+esc(n)+(nw?' <em>Nouveau</em>':'')+'</span><span class="pc">'+c[n]+'</span></div>'}
   var h='<div class="pt">'+(S.first?'<div class="kick">Bienvenue</div>':'')+'<h1>Tes musées</h1><p class="sub">Choisis les lieux qui t’intéressent : tu ne verras que leurs expositions. Tu pourras changer quand tu veux.</p><div class="pa"><button data-act="pall">Tout sélectionner</button><button data-act="pnone">Tout effacer</button></div></div>';
-  h+='<div class="ph">Les grands musées</div>'+big.map(it).join('')+'<div class="ph">Galeries et autres lieux</div>'+oth.map(it).join('');
+  var ns=oth.filter(function(n){return P.indexOf(n)>-1}).length;
+  h+='<div class="ph">Les lieux principaux</div>'+big.map(it).join('')+'<button class="more" style="margin:16px 22px;width:calc(100% - 44px)" data-act="poth">'+(S.oth?'Masquer':'Voir')+' les autres lieux ('+oth.length+(ns?' · '+ns+' choisi'+(ns>1?'s':''):'')+')</button>'+(S.oth?oth.map(it).join(''):'');
   $('#pickb').innerHTML=h;$('#pick').scrollTop=y;
   $('#pick .x').style.display=S.first?'none':'block';
   $('#pok').textContent=P.length?'Valider · '+P.length+' lieu'+(P.length>1?'x':''):'Choisis au moins un lieu';
@@ -249,6 +255,10 @@ document.addEventListener('click',function(ev){
   var a=t.getAttribute('data-act'),id=t.getAttribute('data-id');
   if(a==='close'){if(t.id==='sheet'&&ev.target!==t)return;closeSheet();return}
   if(a==='open'){openSheet(id);return}
+  if(a==='share'){var se=S.by[id];if(!se)return;var tx=T(se)+' — '+se.venue+' ('+range(se)+')';var su=se.url||location.href.split('?')[0];
+    if(navigator.share){navigator.share({title:T(se),text:tx,url:su}).catch(function(){})}
+    else if(navigator.clipboard){navigator.clipboard.writeText(tx+' '+su).then(function(){t.textContent='Copié ✓'})}
+    return}
   if(a==='fav'){ev.stopPropagation();tog(favs,id);sv('favs',favs);keep(render);if(S.open)openSheet(S.open);return}
   if(a==='duo'){tog(duo,id);sv('duo',duo);keep(render);openSheet(id);return}
   if(a==='nav'){closeSheet();S.view=t.getAttribute('data-v');render();window.scrollTo(0,0);return}
@@ -256,6 +266,7 @@ document.addEventListener('click',function(ev){
   if(a==='seg'){S.seg=t.getAttribute('data-s');render();return}
   if(a==='hello'){$('#hello').className='';sv('hello',1);if(S.sel===null&&S.items.length)openPick(true);return}
   if(a==='pick'){openPick(false);return}
+  if(a==='poth'){S.oth=!S.oth;drawPick();return}
   if(a==='pk'){tog(P,t.getAttribute('data-n'));drawPick();return}
   if(a==='pall'){P=Object.keys(venueList());drawPick();return}
   if(a==='pnone'){P=[];drawPick();return}
@@ -283,5 +294,6 @@ fetch('data/expos.json?'+Date.now()).then(function(r){if(!r.ok)throw 0;return r.
 .catch(function(){S.demo=true;return fetch('sample.json').then(function(r){return r.json()})})
 .then(load).catch(function(){$('#main').innerHTML='<div class="empty">Impossible de charger les expositions pour le moment.</div>'});
 try{var cn=document.createElement('canvas');cn.width=cn.height=180;var cx=cn.getContext('2d');cx.fillStyle='#6B1E3A';cx.fillRect(0,0,180,180);cx.fillStyle='#FAF7F2';cx.font='italic 600 120px Georgia,serif';cx.textAlign='center';cx.textBaseline='middle';cx.fillText('P',90,98);document.querySelector('link[rel=apple-touch-icon]').href=cn.toDataURL('image/png')}catch(e){}
+if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(function(){});
 if(!ls('hello',0))$('#hello').className='open';
 </script></body></html>
