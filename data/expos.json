@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-15T14:47:32.242Z",
+ "updatedAt": "2026-12-15T14:54:25.706Z",
  "items": [
   {
    "id": "127950",
@@ -1326,6 +1326,58 @@
    "price": "",
    "free": false,
    "url": "https://www.centrepompidou.fr/fr/programme/agenda/evenement/evqZFlN"
+  },
+  {
+   "id": "jacquemart-tintoret",
+   "title": "Éternel Tintoret",
+   "teaser": "",
+   "venue": "Musée Jacquemart-André",
+   "address": "158 boulevard Haussmann 75008 Paris",
+   "start": "2026-09-11T00:00:00.000Z",
+   "end": "2027-01-24T00:00:00.000Z",
+   "image": null,
+   "price": "",
+   "free": false,
+   "url": "https://www.musee-jacquemart-andre.com/en/timeless-tintoretto"
+  },
+  {
+   "id": "flv-fayet",
+   "title": "Gustave Fayet, Collectionneur – Créateur. Icônes de l’art moderne",
+   "teaser": "",
+   "venue": "Fondation Louis Vuitton",
+   "address": "8 avenue du Mahatma Gandhi 75116 Paris",
+   "start": "2026-10-09T00:00:00.000Z",
+   "end": "2027-03-08T00:00:00.000Z",
+   "image": null,
+   "price": "",
+   "free": false,
+   "url": "https://www.fondationlouisvuitton.fr"
+  },
+  {
+   "id": "flv-openspace",
+   "title": "Open Space #19 Mohammad Alfaraj",
+   "teaser": "",
+   "venue": "Fondation Louis Vuitton",
+   "address": "8 avenue du Mahatma Gandhi 75116 Paris",
+   "start": "2026-10-09T00:00:00.000Z",
+   "end": "2027-01-18T00:00:00.000Z",
+   "image": null,
+   "price": "",
+   "free": false,
+   "url": "https://www.fondationlouisvuitton.fr"
+  },
+  {
+   "id": "qb-mivekannin",
+   "title": "Violence silencieuse. Sous le regard de Roméo Mivekannin",
+   "teaser": "",
+   "venue": "Musée du quai Branly – Jacques Chirac",
+   "address": "37 quai Branly 75007 Paris",
+   "start": "2026-11-10T00:00:00.000Z",
+   "end": "2027-04-04T00:00:00.000Z",
+   "image": null,
+   "price": "",
+   "free": false,
+   "url": "https://quaibranly.fr/en/exhibitions-and-events/at-the-museum"
   }
  ]
 }
