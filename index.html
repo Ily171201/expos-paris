@@ -310,7 +310,7 @@ document.addEventListener('change',function(ev){
 document.addEventListener('keydown',function(ev){if(ev.key==='Escape')closeSheet()});
 function load(j){
   var a=Array.isArray(j)?j:(j.items||[]);S.upd=Array.isArray(j)?'':(j.updatedAt||'');
-  S.items=a.filter(function(e){return e&&e.id&&e.end&&left(e)>=0});
+  a.forEach(function(e){if(!e)return;for(var k in e)if(typeof e[k]==='string'&&e[k].indexOf('&')>-1){var x=document.createElement('textarea');x.innerHTML=e[k];e[k]=x.value.replace(/\u00a0/g,' ')}});S.items=a.filter(function(e){return e&&e.id&&e.end&&left(e)>=0});
   S.by={};S.items.forEach(function(e){S.by[e.id]=e});
   render();
   if(S.sel===null&&!$('#hello').className)openPick(true);
