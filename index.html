@@ -92,15 +92,17 @@ nav svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.5;st
 .btn.pri{background:var(--ink);color:var(--bg)}
 .dt{margin-top:16px;display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:14px;color:var(--mute)}
 .dt input{font:inherit;padding:8px 10px;border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--ink)}
-#hello{position:fixed;inset:0;z-index:60;background:var(--wine);color:#fff;display:none;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:30px}
+#hello{position:fixed;inset:0;z-index:60;background:var(--wine);color:#fff;display:none;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:24px 30px;overflow-y:auto}
 #hello.open{display:flex}
-#hello .a{font:italic 600 44px/1.1 'Cormorant Garamond',Georgia,serif}
+#hello .a{font:italic 600 36px/1.1 'Cormorant Garamond',Georgia,serif}
 #hello .b{margin:18px 0 6px;font-size:16px;line-height:1.6;opacity:.92;max-width:320px}
 #hello .c{font:italic 500 22px 'Cormorant Garamond',Georgia,serif;opacity:.9}
 #hello .bk{font:500 11px 'Jost',sans-serif;letter-spacing:.28em;text-transform:uppercase;opacity:.75;margin-bottom:16px}
-#hello .cat{width:46px;height:46px;margin:0 auto 16px;opacity:.92}
-#hello .hd{margin-top:22px;font:italic 500 15px 'Cormorant Garamond',Georgia,serif;opacity:.7}
-#hello button{margin-top:34px;padding:13px 30px;border:1px solid #fff;border-radius:999px;color:#fff;letter-spacing:.06em}
+#hello .cat{width:26px;height:26px;margin:14px auto 0;opacity:.92;flex:none}
+#hello .ph{flex:none;height:min(34vh,270px);aspect-ratio:3/4;box-sizing:border-box;padding:5px;border:1px solid rgba(201,169,106,.85);border-radius:999px 999px 0 0;margin:0 auto 20px}
+#hello .ph img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 35%;border-radius:999px 999px 0 0}
+#hello .hd{margin-top:10px;font:italic 500 15px 'Cormorant Garamond',Georgia,serif;opacity:.7}
+#hello button{margin-top:24px;padding:13px 30px;border:1px solid #fff;border-radius:999px;color:#fff;letter-spacing:.06em}
 .top{position:relative}
 .mm{position:absolute;top:calc(env(safe-area-inset-top) + 24px);right:22px;padding:7px 14px;border:1px solid var(--line);border-radius:999px;font-size:12.5px;background:#fff}
 #pick{position:fixed;inset:0;z-index:50;background:var(--bg);overflow-y:auto;display:none;-webkit-overflow-scrolling:touch}
@@ -128,7 +130,7 @@ nav button{position:relative}
 <button data-act="nav" data-v="envies" id="n-envies"><svg viewBox="0 0 24 24"><path d="M12 20.5s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.6a4.3 4.3 0 0 1 7.5 2.7c0 5.6-7.5 10.2-7.5 10.2z"/></svg>Envies<i class="dot" id="dot" style="display:none"></i></button>
 </nav>
 <div id="sheet" data-act="close"><div class="sh" id="shc"></div></div>
-<div id="hello"><div class="bk">25 ans · 17 décembre 2026</div><svg class="cat" viewBox="0 0 64 64" aria-hidden="true"><path fill="#fff" d="M22 58C14 56 14 40 24 33h16c10 7 10 23 2 25z"/><circle fill="#fff" cx="32" cy="24" r="9"/><path fill="#fff" d="M24 21l1-11 6 6zM40 21l-1-11-6 6z"/><path fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" d="M42 57c11 2 15-9 10-16"/></svg><div class="a">Joyeux anniversaire,<br>Pauline.</div><p class="b">Pour que plus aucune exposition ne te passe sous le nez — et qu’on y aille ensemble.</p><div class="c">— Ilyas</div><div class="hd">Depuis Nice, le 22 juillet 2021</div><button data-act="hello">Découvrir</button></div>
+<div id="hello"><div class="bk">25 ans · 17 décembre 2026</div><div class="ph"><img src="9E4B72F4-0807-47BC-982F-2ED7F561F4C8.JPG" alt="" decoding="async"></div><div class="a">Joyeux anniversaire,<br>Pauline.</div><p class="b">Paris cache ses plus belles salles. J’ai voulu que tu les trouves toutes, et que je les traverse avec toi.</p><div class="c">— Ilyas</div><svg class="cat" viewBox="0 0 64 64" aria-hidden="true"><path fill="#fff" d="M22 58C14 56 14 40 24 33h16c10 7 10 23 2 25z"/><circle fill="#fff" cx="32" cy="24" r="9"/><path fill="#fff" d="M24 21l1-11 6 6zM40 21l-1-11-6 6z"/><path fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" d="M42 57c11 2 15-9 10-16"/></svg><div class="hd">Depuis Nice, le 22 juillet 2021</div><button data-act="hello">Découvrir</button></div>
 <div id="pick"><button class="x" data-act="pclose" aria-label="Fermer">×</button><div id="pickb"></div><div class="pf"><button class="btn pri" id="pok" data-act="pok">Valider</button></div></div>
 <script>
 var $=function(s){return document.querySelector(s)};
