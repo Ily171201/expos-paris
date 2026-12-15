@@ -21,6 +21,7 @@ h1,h2,.rt,.hn,.sht{font-family:'Cormorant Garamond',Georgia,serif;font-weight:60
 .top{padding:calc(env(safe-area-inset-top) + 26px) 22px 14px}
 .kick{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--mute)}
 h1{font-size:44px;line-height:1.02;font-style:italic;margin-top:4px}
+.pc{position:absolute;right:22px;top:calc(env(safe-area-inset-top) + 74px);width:38px;height:38px;padding:0;border:1px solid var(--line);border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center}.pc .cat{width:22px;height:22px;margin:0;opacity:1}.pc:active{transform:scale(.94)}
 .top:after{content:"";display:block;width:34px;height:1px;background:var(--wine);margin-top:14px}
 .sub{color:var(--mute);margin-top:6px;font-size:14px}
 .demo{margin:0 22px 12px;padding:8px 12px;border:1px solid var(--line);font-size:12px;color:var(--mute);border-radius:10px}
@@ -173,7 +174,7 @@ function rail(t,l){return l.length?'<section class="rail"><h2>'+t+'</h2><div cla
 function renderHome(){
   var h=pickHero(),o='';
   var ds=TODAY.toLocaleDateString('fr-FR',{weekday:'long',day:'numeric',month:'long'});
-  o+='<header class="top"><button class="mm" data-act="pick">Mes musées'+(S.sel?' · '+S.sel.length:'')+'</button><div class="kick">Paris · '+esc(ds)+'</div><h1>Atrium</h1><p class="sub">Les expositions en cours dans les musées de Paris</p></header>';
+  o+='<header class="top"><button class="mm" data-act="pick">Mes musées'+(S.sel?' · '+S.sel.length:'')+'</button><div class="kick">Paris · '+esc(ds)+'</div><h1>Atrium</h1><p class="sub">Les expositions en cours dans les musées de Paris</p><button class="pc" data-act="hi" aria-label="Page des 25 ans">'+CAT+'</button></header>';
   if(S.demo)o+='<div class="demo">Aperçu — données de démonstration</div>';
   if(h)o+='<section class="hero" data-act="open" data-id="'+esc(h.id)+'">'+cover(h,'h')+'<div class="hs"></div><div class="ht"><div class="hk">À ne pas manquer</div><div class="hn">'+esc(T(h))+'</div><div class="hm">'+esc(h.venue)+' · '+esc(range(h))+'</div></div></section>';
   var byEnd=V().slice().sort(function(a,b){return D(a.end)-D(b.end)});
@@ -296,6 +297,7 @@ document.addEventListener('click',function(ev){
   if(a==='nav'){closeSheet();S.view=t.getAttribute('data-v');render();window.scrollTo(0,0);return}
   if(a==='chip'){S.f=t.getAttribute('data-f');keep(render);return}
   if(a==='seg'){S.seg=t.getAttribute('data-s');render();return}
+  if(a==='hi'){$('#hello').className='open';return}
   if(a==='hello'){$('#hello').className='';sv('hello',1);if(S.sel===null&&S.items.length)openPick(true);return}
   if(a==='pick'){openPick(false);return}
   if(a==='poth'){S.oth=!S.oth;drawPick();return}
