@@ -350,6 +350,32 @@
    "price": "",
    "free": false,
    "url": "https://quaibranly.fr/en/exhibitions-and-events/at-the-museum"
+  },
+  {
+   "id": "qb-premieres-nations",
+   "title": "Premières Nations",
+   "start": "2026-09-28T00:00:00.000Z",
+   "end": "2027-01-16T00:00:00.000Z",
+   "url": "https://quaibranly.fr/en/exhibitions-and-events/at-the-museum/exhibitions/event-details/e/first-nations-41155",
+   "teaser": "",
+   "venue": "Musée du quai Branly – Jacques Chirac",
+   "address": "37 quai Branly 75007 Paris",
+   "image": null,
+   "price": "",
+   "free": false
+  },
+  {
+   "id": "qb-echoes-tides",
+   "title": "Echoes of the tides (Échos des marées)",
+   "start": "2026-03-12T00:00:00.000Z",
+   "end": "2027-02-21T00:00:00.000Z",
+   "url": null,
+   "teaser": "",
+   "venue": "Musée du quai Branly – Jacques Chirac",
+   "address": "37 quai Branly 75007 Paris",
+   "image": null,
+   "price": "",
+   "free": false
   }
  ]
 }
