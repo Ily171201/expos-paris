@@ -12,13 +12,24 @@ const DROP = /parvis|biblioth|m[ée]diath|mairie|ehpad|aphp|h[ôo]pital|paris an
 const KEEP = /mus[ée]e|galerie|gallery|fondation|palais|collection|bourse (de|du) commerce|maison europ|cit[ée] de l|cit[ée] internationale|centre culturel|centre d.art|lafayette|jeu de paume|monnaie|conciergerie|orangerie|pompidou|arts d[ée]coratifs|institut|atelier|fluctuart|korner|cartier|hôtel de|h[ôo]tel de/i;
 const keepVenue = (v) => !!v && !DROP.test(v) && KEEP.test(v);
 const ALIAS = [[/^bourse (de|du) commerce.*/i, "Bourse de Commerce — Pinault Collection"], [/.*ancienne fondation cartier.*/i, "Ancienne Fondation Cartier"]];
-const normVenue = (v) => { for (const [re, to] of ALIAS) if (re.test(v)) return to; return v; };
+const ALIAS2 = [[/^institut su[ée]dois$/i, "Institut suédois"], [/^mus[ée]e de la lib[ée]ration de paris.*/i, "Musée de la Libération de Paris"]];
+const normVenue = (v) => { for (const [re, to] of ALIAS.concat(ALIAS2)) if (re.test(v)) return to; return v; };
+// Titres : retire les préfixes « Exposition » et les suffixes « à la <lieu> » que l'API ajoute parfois.
+const cleanTitle = (t) => t
+  .replace(/^expositions?\s*:\s*/i, "")
+  .replace(/^expositions?\s+(de |du |des |d[’'])\s*/i, "")
+  .replace(/^[Ee]xpositions?\s+(?=[A-ZÀ-Ý«"“])/, "")
+  .replace(/\s+(à|au|aux)\s+(la |l[’']|le |les )?(Cité|SLOW|[Mm]usée|Fondation|[Gg]alerie)(?=\s|$).*$/, "")
+  .replace(/\s+/g, " ").trim();
+// Écartés : enfants, permanent, promos, doublons connus.
+const EXCLUDE = /pok[ée]mon|mon petit carnavalet|exposition permanente|et si entrer dans une galerie/i;
+const EXCLUDE_ID = new Set(["127436"]);
 function normalize(r) {
   const end = r.date_end ? new Date(r.date_end) : null;
   const start = r.date_start ? new Date(r.date_start) : null;
   return {
     id: String(r.id || r.event_id || r.url || r.title),
-    title: clean(r.title), teaser: clean(r.lead_text), venue: normVenue(clean(r.address_name)),
+    title: cleanTitle(clean(r.title)), teaser: clean(r.lead_text), venue: normVenue(clean(r.address_name)),
     address: clean([r.address_street, r.address_zipcode, r.address_city].filter(Boolean).join(" ")),
     start: start && !isNaN(start) ? start.toISOString() : null,
     end: end && !isNaN(end) ? end.toISOString() : null,
@@ -67,7 +78,7 @@ async function enrichManual(manual) {
   try { manual = JSON.parse(fs.readFileSync("data/manual.json", "utf8")).items || []; } catch (e) { console.log("manual.json absent ou illisible"); }
   await enrichManual(manual);
   const seen = new Set();
-  const all = rows.filter(isExpo).map(normalize).filter((e) => e.title && e.end && keepVenue(e.venue) && !(e.start && e.start.slice(0, 10) === e.end.slice(0, 10))).concat(manual.filter((e) => e.title && e.end && new Date(e.end) >= new Date(today)));
+  const all = rows.filter(isExpo).map(normalize).filter((e) => e.title && e.end && keepVenue(e.venue) && !EXCLUDE.test(e.title) && !EXCLUDE_ID.has(e.id) && !(e.start && e.start.slice(0, 10) === e.end.slice(0, 10))).concat(manual.filter((e) => e.title && e.end && new Date(e.end) >= new Date(today)));
   const items = all.filter((e) => { const k = e.title.toLowerCase() + "|" + e.venue.toLowerCase(); if (seen.has(k)) return false; seen.add(k); return true; });
   if (!items.length) throw new Error("Aucune exposition trouvée : vérifier les champs dans scripts/update.js");
   fs.mkdirSync("data", { recursive: true });
