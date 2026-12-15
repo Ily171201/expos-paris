@@ -65,7 +65,7 @@ h2{font-size:28px;padding:0 22px 14px;font-style:italic;display:flex;align-items
 .chips{display:flex;gap:8px;margin:12px 0 0;flex-wrap:wrap}
 .chip{padding:7px 14px;border:1px solid var(--line);border-radius:999px;font-size:13px;background:transparent}
 .chip.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-select.q{margin-top:10px;border-radius:12px;appearance:none;-webkit-appearance:none;font-size:14px}
+input.q[type=date]{margin-top:6px;border-radius:12px;font-size:14px;-webkit-appearance:none;appearance:none;min-height:46px}.dl{display:block;margin-top:12px;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--mute)}select.q{margin-top:10px;border-radius:12px;appearance:none;-webkit-appearance:none;font-size:14px}
 .cnt{padding:16px 22px 8px;font-size:12.5px;color:var(--mute)}
 .empty{padding:40px 30px;text-align:center;color:var(--mute);font-family:'Cormorant Garamond',Georgia,serif;font-size:20px;font-style:italic}
 nav{position:fixed;bottom:calc(env(safe-area-inset-bottom) + 12px);left:50%;transform:translateX(-50%);width:calc(100% - 36px);max-width:400px;display:flex;background:rgba(250,247,242,.86);-webkit-backdrop-filter:blur(18px) saturate(1.4);backdrop-filter:blur(18px) saturate(1.4);border:1px solid var(--line);border-radius:999px;padding:6px;box-shadow:0 10px 30px rgba(28,26,25,.16);z-index:20}
@@ -138,7 +138,7 @@ nav button{position:relative}
 <script>
 var $=function(s){return document.querySelector(s)};
 function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
-var S={items:[],by:{},view:'home',f:'all',q:'',v:'',seg:'favs',demo:false,upd:''};
+var S={items:[],by:{},view:'home',f:'all',q:'',v:'',th:'',ar:0,d:'',seg:'favs',demo:false,upd:''};
 function ls(k,d){try{var v=JSON.parse(localStorage.getItem(k));return v||d}catch(e){return d}}
 function sv(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
 var favs=ls('favs',[]),duo=ls('duo',[]),when=ls('when',{});
@@ -196,9 +196,9 @@ function renderExplore(){
   var names=Object.keys(vs).sort(function(a,b){return a.localeCompare(b,'fr')});
   var o='<header class="top"><div class="kick">Toutes les expositions</div><h1>Explorer</h1></header><div class="fld">';
   o+='<input class="q" id="q" type="search" placeholder="Un artiste, un musée…" value="'+esc(S.q)+'" autocomplete="off">';
-  o+='<div class="chips">'+[['all','Tout'],['week','Cette semaine'],['new','Nouveautés'],['next','À venir'],['free','Gratuit']].map(function(c){return '<button class="chip'+(S.f===c[0]?' on':'')+'" data-act="chip" data-f="'+c[0]+'">'+c[1]+'</button>'}).join('')+'</div>';
+  o+='<div class="chips">'+[['all','Tout'],['week','Cette semaine'],['wk','Ce week-end'],['new','Nouveautés'],['next','À venir'],['free','Gratuit']].map(function(c){return '<button class="chip'+(S.f===c[0]?' on':'')+'" data-act="chip" data-f="'+c[0]+'">'+c[1]+'</button>'}).join('')+'</div>';
   if(S.sel)o+='<button class="chip'+(S.all?' on':'')+'" style="margin-top:10px" data-act="allv">Tous les musées</button>';
-  o+='<select class="q" id="vsel"><option value="">Tous les lieux</option>'+names.map(function(n){return '<option value="'+esc(n)+'"'+(S.v===n?' selected':'')+'>'+esc(n)+' ('+vs[n]+')</option>'}).join('')+'</select></div><div id="res"></div>';
+  o+='<select class="q" id="vsel"><option value="">Tous les lieux</option>'+names.map(function(n){return '<option value="'+esc(n)+'"'+(S.v===n?' selected':'')+'>'+esc(n)+' ('+vs[n]+')</option>'}).join('')+'</select>';var tc={},ac={};V().forEach(function(e){tc[e.th]=(tc[e.th]||0)+1;if(e.ar)ac[e.ar]=(ac[e.ar]||0)+1});o+='<select class="q" id="thsel"><option value="">Tous les thèmes</option>'+TO.filter(function(t){return tc[t]}).map(function(t){return '<option value="'+esc(t)+'"'+(S.th===t?' selected':'')+'>'+esc(t)+' ('+tc[t]+')</option>'}).join('')+'</select><select class="q" id="arsel"><option value="">Tous les arrondissements</option>'+Object.keys(ac).map(Number).sort(function(a,b){return a-b}).map(function(n){return '<option value="'+n+'"'+(+S.ar===n?' selected':'')+'>Paris '+ORD(n)+' ('+ac[n]+')</option>'}).join('')+'</select><label class="dl">Un jour précis<input class="q" id="dsel" type="date" value="'+esc(S.d)+'"></label></div><div id="res"></div>';
   return o;
 }
 var GN=['Cette semaine','Ce mois-ci','D’ici 3 mois','Plus tard'];
@@ -211,6 +211,9 @@ function fillRes(){
     if(S.f==='new'){var s0=D(e.start);if(!(s0&&s0<=TODAY&&(TODAY-s0)/864e5<=30))return false}
     if(S.f==='next'){var s1=D(e.start);if(!(s1&&s1>TODAY))return false}
     if(S.v&&e.venue!==S.v)return false;
+    if(S.th&&e.th!==S.th)return false;if(S.ar&&e.ar!==+S.ar)return false;
+    if(S.f==='wk'){var dw=TODAY.getDay(),sat=new Date(TODAY);sat.setDate(TODAY.getDate()+(dw===0?-1:6-dw));var sun=new Date(sat);sun.setDate(sat.getDate()+1);var w0=D(e.start);if((w0&&w0>sun)||D(e.end)<sat)return false}
+    if(S.d){var dy=D(S.d),d0=D(e.start);if((d0&&d0>dy)||D(e.end)<dy)return false}
     if(q&&norm(e.title+' '+e.venue+' '+e.teaser).indexOf(q)<0)return false;
     return true;
   }).sort(function(a,b){return D(a.end)-D(b.end)});
@@ -325,12 +328,18 @@ document.addEventListener('input',function(ev){
 document.addEventListener('change',function(ev){
   var t=ev.target;
   if(t.id==='vsel'){S.v=t.value;fillRes()}
+  if(t.id==='thsel'){S.th=t.value;fillRes()}
+  if(t.id==='arsel'){S.ar=t.value;fillRes()}
+  if(t.id==='dsel'){S.d=t.value;fillRes()}
   if(t.hasAttribute&&t.hasAttribute('data-when')){var id=t.getAttribute('data-when');if(t.value)when[id]=t.value;else delete when[id];sv('when',when);openSheet(id);keep(render)}
 });
 document.addEventListener('keydown',function(ev){if(ev.key==='Escape')closeSheet()});
 var DT={};
+var TH={"Photographie":["127580","bourse-remember-me","117724","127133","126874","128544","117740","126885","117757","louvre-photo","106878","qb-voir-tahiti"],"Mode & design":["galliera-vestiaire","galliera-en-volume","gp-girls","127307","louvre-lacoste"],"Architecture & sciences":["128732","108233","mnhn-artistes","102409"],"Histoire & civilisations":["117962","qb-premieres-nations","qb-mivekannin","louvre-eau-primordiale","107533","128386","114430","monnaie-fragonard","124445","117997"],"Beaux-arts & classiques":["gp-cezanne","louvre-zurbaran","louvre-sculpter-la-couleur","rodin-rilke","marmottan-paysages","marmottan-soriano","pp-gonzales","pp-bruxelles","jacquemart-tintoret","117973","flv-fayet","127234"]},THM={},TO=['Photographie','Art moderne & contemporain','Beaux-arts & classiques','Histoire & civilisations','Mode & design','Architecture & sciences'];for(var tk in TH)TH[tk].forEach(function(i){THM[i]=tk});
+function AR(e){var m=/\b75(\d{3})\b/.exec(e.address||''),n=m?+m[1]:0;if(n===116)n=16;if(n<1||n>20)n=(e.venue==='Maison Pompidou')?3:0;return n}
+function ORD(n){return n===1?'1er':n+'e'}
 function load(j){
-  var a=Array.isArray(j)?j:(j.items||[]);var dt=(DT&&DT.items)||{};a=a.concat((DT&&DT.add)||[]);a=a.filter(function(e){return !(e&&dt[e.id]&&dt[e.id].x)});a.forEach(function(e){var d=e&&dt[e.id];if(!d)return;if(d.s)e.start=d.s;if(d.e)e.end=d.e;if(d.free!==undefined)e.free=d.free;if(d.p!==undefined)e.pp=d.p;if(d.h)e.hrs=d.h;if(d.n)e.nt=d.n});S.upd=Array.isArray(j)?'':(j.updatedAt||'');
+  var a=Array.isArray(j)?j:(j.items||[]);var dt=(DT&&DT.items)||{};a=a.concat((DT&&DT.add)||[]);a=a.filter(function(e){return !(e&&dt[e.id]&&dt[e.id].x)});a.forEach(function(e){var d=e&&dt[e.id];if(!d)return;if(d.s)e.start=d.s;if(d.e)e.end=d.e;if(d.free!==undefined)e.free=d.free;if(d.p!==undefined)e.pp=d.p;if(d.h)e.hrs=d.h;if(d.n)e.nt=d.n});a.forEach(function(e){if(e){e.th=THM[e.id]||'Art moderne & contemporain';e.ar=AR(e)}});S.upd=Array.isArray(j)?'':(j.updatedAt||'');
   a.forEach(function(e){if(!e)return;for(var k in e)if(typeof e[k]==='string'&&e[k].indexOf('&')>-1){var x=document.createElement('textarea');x.innerHTML=e[k];e[k]=x.value.replace(/\u00a0/g,' ')}});S.items=a.filter(function(e){return e&&e.id&&e.end&&left(e)>=0});
   S.by={};S.items.forEach(function(e){S.by[e.id]=e});
   render();
