@@ -239,7 +239,7 @@ function openSheet(id){
   if(e.teaser)h+='<p class="tz">'+esc(tzc(e.teaser))+'</p>';
   h+='<div class="dt"><span>Prévoir une date</span><label class="dp"><span>'+(w?esc(fd(D(w),true)):'Choisir une date')+'</span><input type="date" data-when="'+esc(id)+'" value="'+esc(w)+'" min="'+pd(TODAY).replace(/(\d{4})(\d\d)(\d\d)/,'$1-$2-$3')+'"></label></div>';
   h+='<div class="acts"><button class="btn'+(on?' on':'')+'" data-act="fav" data-id="'+esc(id)+'">'+(on?'Dans mes envies':'Ajouter aux envies')+'</button><button class="btn'+(dd?' on':'')+'" data-act="duo" data-id="'+esc(id)+'">'+(dd?'On y va à deux':'Y aller à deux')+'</button>';
-  h+='<a class="btn"'+(cm?'':' target="_blank" rel="noopener"')+' href="'+esc(cm||map)+'">Itinéraire</a><button class="btn" data-act="cal" data-id="'+esc(id)+'">Ajouter à Google Agenda</button>';
+  h+='<a class="btn"'+(cm?'':' target="_blank" rel="noopener"')+' href="'+esc(cm||map)+'">Itinéraire</a><a class="btn" href="'+esc(gcalUrl(e))+'">Ajouter à Google Agenda</a>';
   var tk=tkUrl(e),two=!!(e.url&&(e.free||tk));
   if(!e.free&&(tk||e.url))h+='<a class="btn pri" style="grid-column:1/3" target="_blank" rel="noopener" href="'+esc(tk||e.url)+'">'+(tk?'Réserver ma place':'Billets &amp; infos')+'</a>';
   h+='<button class="btn"'+(two?'':' style="grid-column:1/3"')+' data-act="share" data-id="'+esc(id)+'">Partager</button>';
@@ -275,7 +275,6 @@ document.addEventListener('click',function(ev){
     if(navigator.share){navigator.share({title:T(se),text:tx,url:su}).catch(function(){})}
     else if(navigator.clipboard){navigator.clipboard.writeText(tx+' '+su).then(function(){t.textContent='Copié ✓'})}
     return}
-  if(a==='cal'){var ce=S.by[id];if(ce){var cw=window.open(gcalUrl(ce),'_blank');var cb=function(){if(document.visibilityState==='visible'){document.removeEventListener('visibilitychange',cb);try{cw&&cw.close()}catch(x){}}};document.addEventListener('visibilitychange',cb)}return}
   if(a==='fav'){ev.stopPropagation();tog(favs,id);sv('favs',favs);keep(render);if(S.open){var y=$('#shc').scrollTop;openSheet(S.open);$('#shc').scrollTop=y}return}
   if(a==='duo'){tog(duo,id);sv('duo',duo);keep(render);var y2=$('#shc').scrollTop;openSheet(id);$('#shc').scrollTop=y2;return}
   if(a==='nav'){closeSheet();S.view=t.getAttribute('data-v');render();window.scrollTo(0,0);return}
