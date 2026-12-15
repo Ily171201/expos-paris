@@ -109,6 +109,7 @@ nav svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.5;st
 .pf{position:fixed;left:0;right:0;bottom:0;padding:12px 22px calc(env(safe-area-inset-bottom) + 14px);background:linear-gradient(to top,var(--bg) 70%,rgba(250,247,242,0))}
 .pf .btn{max-width:596px;margin:0 auto;width:100%}
 nav button{position:relative}
+.dp{position:relative;display:inline-block;padding:9px 18px;border:1px solid var(--line);border-radius:999px;background:#fff;color:var(--ink);font-size:14px;min-width:150px;text-align:center;cursor:pointer}.dt .dp input{position:absolute;inset:0;width:100%;height:100%;opacity:0;font-size:16px;border:0;padding:0}
 .dot{position:absolute;top:-1px;left:calc(50% + 7px);width:9px;height:9px;border-radius:50%;background:#C23B3B;border:2px solid var(--bg);box-sizing:content-box}
 </style></head><body>
 <div class="app" id="main"></div>
@@ -228,7 +229,7 @@ function openSheet(id){
   var map='https://www.google.com/maps/search/?api=1&query='+encodeURIComponent((e.venue||'')+' '+(e.address||'')+' Paris');
   var h='<button class="x" data-act="close" aria-label="Fermer">×</button>'+cover(e,'s')+'<div class="sb"><div class="rv">'+esc(e.venue)+'</div><div class="sht">'+esc(T(e))+'</div><div class="sd">'+esc(e.address||'')+(e.address?'<br>':'')+esc(range(e))+(badge(e)?' · '+esc(badge(e)):'')+(e.free?' · Gratuit':(e.price?' · '+esc(e.price):''))+'</div>'+bar;
   if(e.teaser)h+='<p class="tz">'+esc(e.teaser)+'</p>';
-  h+='<div class="dt"><span>Prévoir une date</span><input type="date" data-when="'+esc(id)+'" value="'+esc(w)+'" min="'+pd(TODAY).replace(/(\d{4})(\d\d)(\d\d)/,'$1-$2-$3')+'"></div>';
+  h+='<div class="dt"><span>Prévoir une date</span><label class="dp"><span>'+(w?esc(fd(D(w),true)):'Choisir une date')+'</span><input type="date" data-when="'+esc(id)+'" value="'+esc(w)+'" min="'+pd(TODAY).replace(/(\d{4})(\d\d)(\d\d)/,'$1-$2-$3')+'"></label></div>';
   h+='<div class="acts"><button class="btn'+(on?' on':'')+'" data-act="fav" data-id="'+esc(id)+'">'+(on?'Dans mes envies':'Ajouter aux envies')+'</button><button class="btn'+(dd?' on':'')+'" data-act="duo" data-id="'+esc(id)+'">'+(dd?'On y va à deux':'Y aller à deux')+'</button>';
   h+='<a class="btn" target="_blank" rel="noopener" href="'+esc(map)+'">Itinéraire</a><a class="btn" download="exposition.ics" href="'+icsLink(e)+'">Ajouter au calendrier</a>';
   h+='<button class="btn"'+(e.url?'':' style="grid-column:1/3"')+' data-act="share" data-id="'+esc(id)+'">Partager</button>';
