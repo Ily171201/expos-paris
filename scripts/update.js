@@ -82,11 +82,15 @@ async function enrichManual(manual) {
   const items = all.filter((e) => { const k = e.title.toLowerCase() + "|" + e.venue.toLowerCase(); if (seen.has(k)) return false; seen.add(k); return true; });
   if (!items.length) throw new Error("Aucune exposition trouvée : vérifier les champs dans scripts/update.js");
   // coordonnées GPS (pour l'itinéraire Citymapper), gardées en cache dans expos.json
+  const GEO = [[/louvre/i, 48.8606, 2.3376], [/louis vuitton/i, 48.8766, 2.2634], [/mus[ée]e de l.homme/i, 48.8626, 2.2877], [/cit[ée] internationale des arts/i, 48.8545, 2.3578]];
+  const okAddr = (a) => /\d|\b(rue|avenue|place|quai|boulevard|bd|cours|esplanade|parvis|passage|all[ée]e|port)\b/i.test(String(a || "").replace(/75\d{3}/g, ""));
   const prev = {};
-  try { for (const o of JSON.parse(fs.readFileSync("data/expos.json", "utf8")).items) if (o.lat) prev[o.address || o.venue] = [o.lat, o.lng]; } catch (e) {}
+  try { for (const o of JSON.parse(fs.readFileSync("data/expos.json", "utf8")).items) if (o.lat && okAddr(o.address)) prev[o.address] = [o.lat, o.lng]; } catch (e) {}
   for (const e of items) {
-    const key = e.address || e.venue;
-    if (!key) continue;
+    const g = GEO.find((x) => x[0].test(e.venue || ""));
+    if (g) { e.lat = g[1]; e.lng = g[2]; continue; }
+    const key = e.address;
+    if (!key || !okAddr(key)) { delete e.lat; delete e.lng; continue; }
     if (prev[key]) { e.lat = prev[key][0]; e.lng = prev[key][1]; continue; }
     try {
       const q = /paris|75\d{3}/i.test(key) ? key : key + " Paris";
