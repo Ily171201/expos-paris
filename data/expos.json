@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-15T16:34:29.834Z",
+ "updatedAt": "2026-12-15T16:36:20.520Z",
  "items": [
   {
    "id": "126203",
@@ -12,7 +12,9 @@
    "image": "https://cdn.paris.fr/qfapv4/2026/11/05/huge-86117130081391ca8ac093395c6314c6.jpg",
    "price": "",
    "free": true,
-   "url": "https://www.paris.fr/evenements/p-39-de-nina-wakeford-a-la-cite-internationale-des-arts-126203"
+   "url": "https://www.paris.fr/evenements/p-39-de-nina-wakeford-a-la-cite-internationale-des-arts-126203",
+   "lat": 48.8545,
+   "lng": 2.3578
   },
   {
    "id": "128790",
@@ -505,7 +507,9 @@
    "image": "https://cdn.paris.fr/qfapv4/2026/03/11/huge-94aba83d2f0fe787cd042701ec49e98d.png",
    "price": "De 12 à 15 euros.",
    "free": false,
-   "url": "https://www.paris.fr/evenements/les-grands-ages-107533"
+   "url": "https://www.paris.fr/evenements/les-grands-ages-107533",
+   "lat": 48.8626,
+   "lng": 2.2877
   },
   {
    "id": "128732",
@@ -804,8 +808,8 @@
    "price": "",
    "free": false,
    "url": "https://www.louvre.fr/agenda/expositions/zurbaran",
-   "lat": 48.86244,
-   "lng": 2.3362
+   "lat": 48.8606,
+   "lng": 2.3376
   },
   {
    "id": "louvre-sculpter-la-couleur",
@@ -819,8 +823,8 @@
    "price": "",
    "free": false,
    "url": "https://www.louvre.fr/agenda/expositions/sculpter-la-couleur",
-   "lat": 48.86244,
-   "lng": 2.3362
+   "lat": 48.8606,
+   "lng": 2.3376
   },
   {
    "id": "louvre-photo",
@@ -834,8 +838,8 @@
    "price": "",
    "free": false,
    "url": "https://www.louvre.fr/agenda/expositions/louvre-photo",
-   "lat": 48.86244,
-   "lng": 2.3362
+   "lat": 48.8606,
+   "lng": 2.3376
   },
   {
    "id": "louvre-eau-primordiale",
@@ -849,8 +853,8 @@
    "price": "",
    "free": false,
    "url": "https://www.louvre.fr/agenda/expositions/l-eau-primordiale-0",
-   "lat": 48.86244,
-   "lng": 2.3362
+   "lat": 48.8606,
+   "lng": 2.3376
   },
   {
    "id": "louvre-lacoste",
@@ -864,8 +868,8 @@
    "price": "",
    "free": false,
    "url": "https://www.louvre.fr/agenda/expositions/la-donation-michel-lacoste-au-musee-du-louvre",
-   "lat": 48.86244,
-   "lng": 2.3362
+   "lat": 48.8606,
+   "lng": 2.3376
   },
   {
    "id": "rodin-rilke",
@@ -1028,9 +1032,7 @@
    "image": "https://www.centrepompidou.fr/fileadmin/user_upload/Agenda/visuels_Constellation/2026/Paris/Exposition/20260925_exp_vies-minuscules_3_carte.jpg",
    "price": "",
    "free": false,
-   "url": "https://www.centrepompidou.fr/fr/programme/agenda/evenement/zfJ5Enx",
-   "lat": 48.859,
-   "lng": 2.347
+   "url": "https://www.centrepompidou.fr/fr/programme/agenda/evenement/zfJ5Enx"
   },
   {
    "id": "pompidou-duchamp",
@@ -1043,9 +1045,7 @@
    "image": "https://www.centrepompidou.fr/fileadmin/user_upload/Agenda/visuels_Constellation/2026/Paris/Exposition/20261002_exp_prix-marcel-duchamp_carte.jpg",
    "price": "",
    "free": false,
-   "url": "https://www.centrepompidou.fr/fr/programme/agenda/evenement/LlITTOD",
-   "lat": 48.859,
-   "lng": 2.347
+   "url": "https://www.centrepompidou.fr/fr/programme/agenda/evenement/LlITTOD"
   },
   {
    "id": "pompidou-bourgeois",
@@ -1058,9 +1058,7 @@
    "image": "https://www.centrepompidou.fr/fileadmin/user_upload/Agenda/visuels_Constellation/2026/Paris/Exposition/20261020_exp_louise-bourgeois_carte.jpg",
    "price": "",
    "free": false,
-   "url": "https://www.centrepompidou.fr/fr/programme/agenda/evenement/f4odRda",
-   "lat": 48.859,
-   "lng": 2.347
+   "url": "https://www.centrepompidou.fr/fr/programme/agenda/evenement/f4odRda"
   },
   {
    "id": "pompidou-bataille-couleurs",
@@ -1073,9 +1071,7 @@
    "image": "https://www.centrepompidou.fr/fileadmin/user_upload/Agenda/visuels_Constellation/2026/Paris/Exposition/20260213_exp_La-bataille-des-couleurs_carte.jpg",
    "price": "",
    "free": false,
-   "url": "https://www.centrepompidou.fr/fr/programme/agenda/evenement/evqZFlN",
-   "lat": 48.859,
-   "lng": 2.347
+   "url": "https://www.centrepompidou.fr/fr/programme/agenda/evenement/evqZFlN"
   },
   {
    "id": "jacquemart-tintoret",
@@ -1103,7 +1099,9 @@
    "image": "https://flv-prd-oxud8mggj93od145.imgix.net/a3a288a0-f449-41a7-bbcc-fdad7e93aed4/FayetV1.png?auto=compress%2Cformat&fit=min&fm=pjpg&q=80&rect=119%2C0%2C5770%2C2881&w=1920&dpr=1&dpi=72&cs=srgb&s=4d0a4db2e7ecf6c6986978c126497617",
    "price": "",
    "free": false,
-   "url": "https://www.fondationlouisvuitton.fr/fr/evenements/gustave-fayet-collectionneur-createur"
+   "url": "https://www.fondationlouisvuitton.fr/fr/evenements/gustave-fayet-collectionneur-createur",
+   "lat": 48.8766,
+   "lng": 2.2634
   },
   {
    "id": "flv-openspace",
@@ -1116,7 +1114,9 @@
    "image": "https://flv-prd-oxud8mggj93od145.imgix.net/1adb2bfe-8736-4cc9-a8f6-72732fbd52bf/MohammadAlfaraj1.jpg?auto=compress%2Cformat&fit=min&fm=pjpg&q=80&rect=0%2C269%2C3024%2C1514&w=1920&dpr=1&dpi=72&cs=srgb&s=33fab25f7e32142e2f668157066a05ad",
    "price": "",
    "free": false,
-   "url": "https://www.fondationlouisvuitton.fr/fr/evenements/open-space-19-mohammad-alfaraj"
+   "url": "https://www.fondationlouisvuitton.fr/fr/evenements/open-space-19-mohammad-alfaraj",
+   "lat": 48.8766,
+   "lng": 2.2634
   },
   {
    "id": "qb-mivekannin",
