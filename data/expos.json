@@ -1,19 +1,6 @@
 {
- "updatedAt": "2026-12-15T15:36:15.682Z",
+ "updatedAt": "2026-12-15T15:40:05.545Z",
  "items": [
-  {
-   "id": "127950",
-   "title": "Exposition « Remember me » à la Bourse de Commerce",
-   "teaser": "Une grande exposition collective de photos à découvrir à l'occasion du bicentenaire de l'art de la photographie.",
-   "venue": "Bourse de Commerce — Pinault Collection",
-   "address": "2 place de Viarmes 75002 Paris",
-   "start": "2026-12-16T14:15:00.000Z",
-   "end": "2026-12-16T16:15:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/11/20/huge-40e704f174008f618b4fc7af9fb119f6.jpg",
-   "price": "Tarif : 22€",
-   "free": false,
-   "url": "https://www.paris.fr/evenements/exposition-remember-me-a-la-bourse-de-commerce-127950"
-  },
   {
    "id": "126203",
    "title": "« p. 39 » de Nina Wakeford à la Cité internationale des arts",
@@ -65,19 +52,6 @@
    "price": "",
    "free": true,
    "url": "https://www.paris.fr/evenements/exposition-de-tina-barney-early-works-126885"
-  },
-  {
-   "id": "127228",
-   "title": "Musée des égouts : Visites nocturnes à la lampe à carbure.",
-   "teaser": "Dans l’obscurité… à la lueur des lampes à carbure, explorez les égouts du passé.",
-   "venue": "Musée des égouts de Paris",
-   "address": "Pont de l'Alma 75007 Paris",
-   "start": "2026-11-20T19:00:00.000Z",
-   "end": "2026-12-18T21:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/11/06/huge-3108124e842389b357563923a19241e4.jpg",
-   "price": "La tarification correspond au tarif de visite habituel + 5€",
-   "free": false,
-   "url": "https://www.paris.fr/evenements/musee-des-egouts-visites-nocturnes-a-la-lampe-a-carbure-127228"
   },
   {
    "id": "124445",
@@ -184,19 +158,6 @@
    "url": "https://www.paris.fr/evenements/in-imaginable-introduction-au-lowbrow-et-au-pop-surrealisme-117993"
   },
   {
-   "id": "125423",
-   "title": "Mon nécessaire à couture : atelier textile en famille autour de l'exposition « L’étoffe de l’artiste »",
-   "teaser": "Un atelier textile pour coudre vos propres accessoires en famille",
-   "venue": "Musée Bourdelle",
-   "address": "18, rue Antoine Bourdelle 75015 Paris",
-   "start": "2026-10-18T11:30:00.000Z",
-   "end": "2026-12-20T12:30:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/10/05/huge-a736f5c1fba53c7853ba7fdd3be184b9.jpeg",
-   "price": "Achetez vos billets sur la billetterie en ligne de Paris Musées",
-   "free": false,
-   "url": "https://www.paris.fr/evenements/mon-necessaire-a-couture-atelier-textile-en-famille-autour-de-l-exposition-l-etoffe-de-l-artiste-125423"
-  },
-  {
    "id": "128386",
    "title": "La naissance des vagues",
    "teaser": "L’installation des artistes Emilie Faïf et Nicolas André, fragment de poésie suspendu aux voûtes médiévales de la Conciergerie, invite à la contemplation.",
@@ -288,19 +249,6 @@
    "url": "https://www.paris.fr/evenements/la-ou-le-sol-pousse-127520"
   },
   {
-   "id": "125434",
-   "title": "Silhouettes d'artistes : visites guidées de l'exposition « L’étoffe de l’artiste » en famille",
-   "teaser": "Une visite guidée en famille, à la découverte de la nouvelle exposition temporaire du musée Bourdelle",
-   "venue": "Musée Bourdelle",
-   "address": "18, rue Antoine Bourdelle 75015 Paris",
-   "start": "2026-10-14T17:00:00.000Z",
-   "end": "2026-12-24T16:30:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/10/05/huge-9d85269ff0c637768ed6c2e8d06bc731.jpg",
-   "price": "Plein tarif : 7 € + billet de l'exposition Tarif réduit : 5 € + billet de l'exposition",
-   "free": false,
-   "url": "https://www.paris.fr/evenements/silhouettes-d-artistes-visites-guidees-de-l-exposition-l-etoffe-de-l-artiste-en-famille-125434"
-  },
-  {
    "id": "116280",
    "title": "Klodin Erb : première exposition personnelle en France",
    "teaser": "Explorant les émotions, les fantasmes et les grandes questions qui traversent nos existences, Klodin Erb présente sa première exposition personnelle en France. Nourrie par l’histoire de l’art, le théâtre, la mode ou la culture populaire, son oeuvre interroge nos désirs, nos inquiétudes et nos façons d’habiter le monde.",
@@ -338,84 +286,6 @@
    "price": "",
    "free": true,
    "url": "https://www.paris.fr/evenements/chris-lovasoa-kauffmann-mammoth-steps-125776"
-  },
-  {
-   "id": "125424",
-   "title": "Ma toque d'atelier : atelier textile en famille autour de l'exposition « L’étoffe de l’artiste »",
-   "teaser": "Après une découverte de l'exposition « L’étoffe de l’artiste », cousez à la main votre faluche d'artiste !",
-   "venue": "Musée Bourdelle",
-   "address": "18, rue Antoine Bourdelle 75015 Paris",
-   "start": "2026-10-25T10:30:00.000Z",
-   "end": "2026-12-27T12:30:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/10/05/huge-62e265701be6d80925ca04cf77ba5741.jpeg",
-   "price": "Achetez vos billets sur la billetterie en ligne de Paris Musées",
-   "free": false,
-   "url": "https://www.paris.fr/evenements/ma-toque-d-atelier-atelier-textile-en-famille-autour-de-l-exposition-l-etoffe-de-l-artiste-125424"
-  },
-  {
-   "id": "128885",
-   "title": "Visite matinale Penn et Depardon",
-   "teaser": "Avant l’ouverture du musée au public, cette visite matinale invite à parcourir deux univers photographiques singuliers, celui d’Irving Penn, avec « Le monde selon Penn », et de Raymond Depardon, à travers sa série « La France ».",
-   "venue": "Bourse de Commerce — Pinault Collection",
-   "address": "2, rue de Viarmes 75001 Paris",
-   "start": "2026-12-12T10:00:00.000Z",
-   "end": "2026-12-28T11:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/12/07/huge-1675046e37768e3bbc9aeb58684cd9c2.jpg",
-   "price": "Plein tarif 20 € Tarif réduit 17 € Tarif Membership 14 € Tarif adhérent Super Cercle 14 €",
-   "free": false,
-   "url": "https://www.paris.fr/evenements/visite-matinale-penn-et-depardon-128885"
-  },
-  {
-   "id": "125419",
-   "title": "Styliste en herbe : atelier textile en famille autour de l'exposition « L’étoffe de l’artiste »",
-   "teaser": "Après une découverte de l'exposition temporaire « L’étoffe de l’artiste », réalisez la silhouette de votre artiste !",
-   "venue": "Musée Bourdelle",
-   "address": "18, rue Antoine Bourdelle 75015 Paris",
-   "start": "2026-10-11T15:30:00.000Z",
-   "end": "2026-12-29T12:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/10/05/huge-2f93b4bcfff5be9284691315d5e3c834.jpeg",
-   "price": "Achetez vos billets sur la billetterie en ligne de Paris Musées",
-   "free": false,
-   "url": "https://www.paris.fr/evenements/styliste-en-herbe-atelier-textile-en-famille-autour-de-l-exposition-l-etoffe-de-l-artiste-125419"
-  },
-  {
-   "id": "126043",
-   "title": "Vacances de Noel 2026 - ateliers en famille",
-   "teaser": "Profitez des vacances pour découvrir en famille l'étonnante collection de maquettes \"cachée\" au cœur des Invalides !",
-   "venue": "Musée des Plans-Reliefs",
-   "address": "129 rue de Grenelle 75007 Paris",
-   "start": "2026-12-19T11:00:00.000Z",
-   "end": "2026-12-30T12:30:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/11/09/huge-e3889aa1706fd19e2e08068546aef966.jpg",
-   "price": "Réservation par formulaire sur le site internet du musée",
-   "free": false,
-   "url": "https://www.paris.fr/evenements/vacances-de-la-toussaint-2026-ateliers-en-famille-126043"
-  },
-  {
-   "id": "125421",
-   "title": "Broderie simultanée : atelier textile en famille autour de l'exposition « L’étoffe de l’artiste »",
-   "teaser": "Un atelier textile en famille, à la découverte de la technique du \"punch needle\"",
-   "venue": "Musée Bourdelle",
-   "address": "18, rue Antoine Bourdelle 75015 Paris",
-   "start": "2026-10-11T17:00:00.000Z",
-   "end": "2026-12-30T12:30:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/10/05/huge-a9c3234f37cfa0c80edfd1761d64b5b4.jpeg",
-   "price": "Achetez vos billets sur la billetterie en ligne de Paris Musées",
-   "free": false,
-   "url": "https://www.paris.fr/evenements/broderie-simultanee-atelier-textile-en-famille-autour-de-l-exposition-l-etoffe-de-l-artiste-125421"
-  },
-  {
-   "id": "125432",
-   "title": "Visites guidées de l'exposition « L’étoffe de l’artiste »",
-   "teaser": "Une visite à la découverte de l'exposition temporaire « L’étoffe de l’artiste » au musée Bourdelle",
-   "venue": "Musée Bourdelle",
-   "address": "18, rue Antoine Bourdelle 75015 Paris",
-   "start": "2026-10-06T17:00:00.000Z",
-   "end": "2026-12-30T17:30:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/10/05/huge-9c76ad228639e1e619f4c0ee06f777f4.png",
-   "price": "Plein tarif : 7 € + billet de l'exposition Tarif réduit : 5 € + billet de l'exposition",
-   "free": false,
-   "url": "https://www.paris.fr/evenements/visites-guidees-de-l-exposition-l-etoffe-de-l-artiste-125432"
   },
   {
    "id": "126879",
@@ -600,19 +470,6 @@
    "url": "https://www.paris.fr/evenements/florian-krewer-woven-thin-115754"
   },
   {
-   "id": "127331",
-   "title": "Parcours : PABLO PICASSO au prisme de « cahiers d’art »",
-   "teaser": "La revue Cahiers d’Art, fondée en 1926, est étroitement liée à l’œuvre de Pablo Picasso, à laquelle elle consacre, jusqu’à la fin des années 1950, plusieurs dizaines d’articles. Sous l’impulsion de son fondateur, Christian Zervos, Cahiers d’Art joue un rôle crucial dans la diffusion de l’œuvre de l’artiste, qu’elle associe à celle de ses contemporains, à des œuvres archaïques et extra-européennes ou à des vues d’architectures modernes.",
-   "venue": "Musée national Picasso-Paris",
-   "address": "5, rue de Thorigny 75003 Paris",
-   "start": "2026-10-06T10:30:00.000Z",
-   "end": "2027-01-03T18:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/11/09/huge-b169d8e0b8059d9f52029617bf0b2ebe.jpeg",
-   "price": "Entrée gratuite et libre dans la limite des places disponibles. Les 1ers dimanches du mois sont gratuits.",
-   "free": true,
-   "url": "https://www.paris.fr/evenements/parcours-pablo-picasso-au-prisme-de-cahiers-d-art-127331"
-  },
-  {
    "id": "107533",
    "title": "Les grands âges",
    "teaser": "Cette nouvelle exposition à découvrir au Musée de l’Homme est le fruit de la rencontre entre Samuel Pavard, biodémographe et spécialiste du vieillissement au Muséum, et Nikos Aliagas, artiste photographe.",
@@ -717,19 +574,6 @@
    "url": "https://www.paris.fr/evenements/kennedy-yanko-ce-qui-nous-rassemble-127436"
   },
   {
-   "id": "128298",
-   "title": "Exposition « Lumières d'Hiver »",
-   "teaser": "Découvrez la variété des lumières d'hiver, immortalisées par les photographes National Geographic.",
-   "venue": "Parvis de l'Hôtel de Ville",
-   "address": "Place de l'Hôtel de Ville - Esplanade de la Libération 75004 Paris",
-   "start": "2026-12-08T00:00:00.000Z",
-   "end": "2027-01-03T23:59:59.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/11/25/huge-38587fd0b6e8db676e48ae8706b9c5ab.jpg",
-   "price": "",
-   "free": true,
-   "url": "https://www.paris.fr/evenements/exposition-lumieres-d-hiver-128298"
-  },
-  {
    "id": "117997",
    "title": "Tenter l’art pour soigner - À l’hôpital psychiatrique de Blida-Joinville dans les années 1960",
    "teaser": "En 2021, le musée de l’Institut du monde arabe reçoit une généreuse donation : un ensemble d’archives, de céramiques peintes et de nombreuses planches dessinées à la gouache, exécutées à la fin des années 1960 au cours d’ateliers de socialthérapie menés à l’hôpital psychiatrique de Blida-Joinville (HPB), institution algérienne marquée par la figure emblématique de Frantz Fanon. Voici cette donation mise en lumière dans son contexte historique.",
@@ -806,19 +650,6 @@
    "price": "",
    "free": true,
    "url": "https://www.paris.fr/evenements/esmorzar-la-tablee-fantasmagorique-de-sandrine-torredemer-a-la-slow-galerie-127144"
-  },
-  {
-   "id": "125900",
-   "title": "Visite dansée en famille",
-   "teaser": "Les visites dansées en famille offrent une nouvelle expérience de visite pour dialoguer avec les œuvres exposées par le biais de jeux chorégraphiés.",
-   "venue": "Maison Européenne de la Photographie",
-   "address": "5/7 rue de fourcy 75004 Paris",
-   "start": "2027-01-10T10:30:00.000Z",
-   "end": "2027-01-10T12:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/10/12/huge-8741550126d6efa7f17ea88455d1ca53.jpg",
-   "price": "Parents / Enfants À partir de 6 ans Nombre de participant·es : 15 maximum Durée de l’atelier : 1h30 Tarifs : Adulte : 15 € | Enfant : 5 € Réservation obligatoire.",
-   "free": false,
-   "url": "https://www.paris.fr/evenements/visite-dansee-en-famille-125900"
   },
   {
    "id": "127307",
@@ -936,19 +767,6 @@
    "price": "Plein tarif : 13 € Gratuités habituelles applicables",
    "free": true,
    "url": "https://www.paris.fr/evenements/exposition-animalia-bestiaire-de-la-collection-al-thani-114430"
-  },
-  {
-   "id": "127154",
-   "title": "«5e étage», ou les vues de Paris de Paul Duru, à découvrir à la SLOW Galerie",
-   "teaser": "Depuis un cinquième étage, Paris ne se regarde plus tout à fait de la même manière. La ville s’éloigne de son agitation pour devenir un paysage de fenêtres éclairées, de façades nocturnes et de silhouettes saisies dans le rythme du quotidien.",
-   "venue": "SLOW Galerie République",
-   "address": "5 rue Jean-Pierre Timbaud 75011 Paris",
-   "start": "2026-11-19T00:00:00.000Z",
-   "end": "2027-01-13T23:59:59.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/11/05/huge-2df8107989a69274c6cff84214c6b629.jpg",
-   "price": "",
-   "free": true,
-   "url": "https://www.paris.fr/evenements/5e-etage-ou-les-vues-de-paris-de-paul-duru-a-decouvrir-a-la-slow-galerie-127154"
   },
   {
    "id": "louvre-zurbaran",
