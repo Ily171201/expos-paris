@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-15T14:55:46.118Z",
+ "updatedAt": "2026-12-15T15:07:06.009Z",
  "items": [
   {
    "id": "127950",
@@ -958,7 +958,7 @@
    "address": "Rue de Rivoli 75001 Paris",
    "start": "2026-10-07T00:00:00.000Z",
    "end": "2027-01-25T00:00:00.000Z",
-   "image": null,
+   "image": "https://api-www.louvre.fr/sites/default/files/2026-06/sainte-casilda-francisco-de-zurbaran-huile-sur-toile-vers-1635-museo-nacional-thyssen-bornemisza-madrid.jpg",
    "price": "",
    "free": false,
    "url": "https://www.louvre.fr/agenda/expositions/zurbaran"
@@ -971,7 +971,7 @@
    "address": "Rue de Rivoli 75001 Paris",
    "start": "2026-10-07T00:00:00.000Z",
    "end": "2027-01-25T00:00:00.000Z",
-   "image": null,
+   "image": "https://api-www.louvre.fr/sites/default/files/2026-06/V%C3%A9ronique%20HD.jpg",
    "price": "",
    "free": false,
    "url": "https://www.louvre.fr/agenda/expositions/sculpter-la-couleur"
@@ -984,7 +984,7 @@
    "address": "Rue de Rivoli 75001 Paris",
    "start": "2026-11-04T00:00:00.000Z",
    "end": "2027-05-03T00:00:00.000Z",
-   "image": null,
+   "image": "https://api-www.louvre.fr/sites/default/files/2026-06/rene-dagron-grand-ballon-a-vapeur-d-henri-giffard-1878-epreuve-argentique.jpg",
    "price": "",
    "free": false,
    "url": "https://www.louvre.fr/agenda/expositions/louvre-photo"
@@ -997,7 +997,7 @@
    "address": "Rue de Rivoli 75001 Paris",
    "start": "2026-05-20T00:00:00.000Z",
    "end": "2027-03-15T00:00:00.000Z",
-   "image": null,
+   "image": "https://api-www.louvre.fr/sites/default/files/2026-02/gudea-au-vase-jaillissant.JPG",
    "price": "",
    "free": false,
    "url": "https://www.louvre.fr/agenda/expositions/l-eau-primordiale-0"
@@ -1010,7 +1010,7 @@
    "address": "Rue de Rivoli 75001 Paris",
    "start": "2026-06-26T00:00:00.000Z",
    "end": "2027-01-11T00:00:00.000Z",
-   "image": null,
+   "image": "https://api-www.louvre.fr/sites/default/files/2026-04/claude-ii-ballin-1661-1754-bouquet-de-chandelier-a-deux-lumieres-paris-vers-1735-1736-argent-h-155-cm.jpg",
    "price": "",
    "free": false,
    "url": "https://www.louvre.fr/agenda/expositions/la-donation-michel-lacoste-au-musee-du-louvre"
@@ -1023,7 +1023,7 @@
    "address": "Rue de Rivoli 75001 Paris",
    "start": "2026-06-11T00:00:00.000Z",
    "end": "2027-04-18T00:00:00.000Z",
-   "image": null,
+   "image": "https://api-www.louvre.fr/sites/default/files/2026-03/mosaique-de-sol-le-jugement-de-paris.jpg",
    "price": "",
    "free": false,
    "url": "https://www.louvre.fr/agenda/expositions/l-art-romain-du-louvre"
@@ -1036,7 +1036,7 @@
    "address": "Rue de Rivoli 75001 Paris",
    "start": "2026-06-19T00:00:00.000Z",
    "end": "2027-01-24T00:00:00.000Z",
-   "image": null,
+   "image": "https://api-www.louvre.fr/sites/default/files/2026-07/aiguiere-provenant-du-gujarat-1585-1615-departement-des-arts-de-l-islam_1.jpg",
    "price": "",
    "free": false,
    "url": "https://www.louvre.fr/agenda/expositions/crosscurrents"
@@ -1049,7 +1049,7 @@
    "address": "Rue de Rivoli 75001 Paris",
    "start": "2026-09-26T00:00:00.000Z",
    "end": "2027-01-18T00:00:00.000Z",
-   "image": null,
+   "image": "https://api-www.louvre.fr/sites/default/files/2026-08/coupe-aux-oiseaux-et-au-decor-vegetal.jpg",
    "price": "",
    "free": false,
    "url": "https://www.louvre.fr/agenda/expositions/from-the-louvre-masterpieces-of-islamic-art"
@@ -1070,12 +1070,12 @@
   {
    "id": "gp-cezanne",
    "title": "Cézanne et nous",
-   "teaser": "",
+   "teaser": "Une exposition inédite consacrée à Paul Cezanne (1839-1906) et à son héritage artistique. De Paul Gauguin à Henri Matisse, Pablo Picasso, Piet Mondrian, Joan Mitchell, Bridget Riley et Peter Doig, près de 180 œuvres retracent la manière dont son travail a été découvert, interprét",
    "venue": "Grand Palais",
    "address": "3 avenue du Général Eisenhower 75008 Paris",
    "start": "2026-09-23T00:00:00.000Z",
    "end": "2027-01-17T00:00:00.000Z",
-   "image": null,
+   "image": "https://www.grandpalais.fr/sites/default/files/medias/images/2026-05/visuel_oeuvre_cezanne_exposition_grandpalaisrmn_2026.jpg",
    "price": "",
    "free": false,
    "url": "https://www.grandpalais.fr/fr/programme/cezanne-et-nous"
@@ -1083,12 +1083,12 @@
   {
    "id": "gp-ninagawa",
    "title": "Mika Ninagawa with EiM. Alive with Shadows",
-   "teaser": "",
+   "teaser": "Le Grand Palais présente une exposition inédite en Europe de Mika Ninagawa, figure majeure des arts visuels japonais, avec son collectif de créateurs associés EiM. À travers photographies, vidéos et installations, son univers se déploie à grande échelle, invitant le regard à fran",
    "venue": "Grand Palais",
    "address": "3 avenue du Général Eisenhower 75008 Paris",
    "start": "2026-12-16T00:00:00.000Z",
    "end": "2027-03-21T00:00:00.000Z",
-   "image": null,
+   "image": "https://www.grandpalais.fr/sites/default/files/medias/images/2026-08/visuel_fleurs_denses_mika_ninagawa_exposition_grandpalais_2026.jpg",
    "price": "",
    "free": false,
    "url": "https://www.grandpalais.fr/fr/programme/mika-ninagawa-eim-alive-shadows"
@@ -1096,12 +1096,12 @@
   {
    "id": "gp-girls",
    "title": "Girls. Adolescence, mode, rébellion",
-   "teaser": "",
+   "teaser": "Âge des métamorphoses et de toutes les contradictions, l&#039;adolescence continue de nourrir notre imaginaire. Découvrez comment artistes, créateurs et créatrices de mode, photographes et cinéastes explorent et réinventent les représentations de la figure de la jeune fille.",
    "venue": "Grand Palais",
    "address": "3 avenue du Général Eisenhower 75008 Paris",
    "start": "2026-12-09T00:00:00.000Z",
    "end": "2027-03-21T00:00:00.000Z",
-   "image": null,
+   "image": "https://www.grandpalais.fr/sites/default/files/medias/images/2026-06/visuel_expo_girls-c-jim_britt.jpg",
    "price": "",
    "free": false,
    "url": "https://www.grandpalais.fr/fr/programme/girls-adolescence-mode-rebellion"
@@ -1109,12 +1109,12 @@
   {
    "id": "gp-oli",
    "title": "Le Musée Imaginaire d'Oli",
-   "teaser": "",
+   "teaser": "Le Grand Palais accueille Le Musée Imaginaire d’Oli, une exposition conçue par l&#039;artiste et musicien Oli (Bigflo & Oli), avec la complicité de Jérôme Sans. De salle en salle, traversez les états intérieurs qui font naître une œuvre : inspiration, doute, regard des autres, re",
    "venue": "Grand Palais",
    "address": "3 avenue du Général Eisenhower 75008 Paris",
    "start": "2026-12-02T00:00:00.000Z",
    "end": "2027-02-21T00:00:00.000Z",
-   "image": null,
+   "image": "https://www.grandpalais.fr/sites/default/files/medias/images/2026-11/visuel_expo_oli.jpg",
    "price": "",
    "free": false,
    "url": "https://www.grandpalais.fr/fr/programme/le-musee-imaginaire-doli"
@@ -1122,12 +1122,12 @@
   {
    "id": "pp-gonzales",
    "title": "Eva Gonzalès. Parcours d’une artiste libre",
-   "teaser": "",
+   "teaser": "En septembre, le Petit Palais présente une monographie inédite consacrée à la peintre Eva Gonzalès (1847-1883), avant une étape au Van Gogh Museum d’Amsterdam e",
    "venue": "Petit Palais",
    "address": "Avenue Winston Churchill 75008 Paris",
    "start": "2026-09-15T00:00:00.000Z",
    "end": "2027-01-24T00:00:00.000Z",
-   "image": null,
+   "image": "https://www.petitpalais.paris.fr/sites/default/files/styles/metatag/public/images/2026-07/13_Eva_Gonzales_Le_Reveil_1877.jpg.webp?h=6c5afc2f&itok=t7MzmTyH",
    "price": "",
    "free": false,
    "url": "https://www.petitpalais.paris.fr/decouvrir-la-programmation/expositions/eva-gonzales"
@@ -1135,12 +1135,12 @@
   {
    "id": "pp-visionnaires",
    "title": "Visionnaires. Carte blanche à Prune Nourry",
-   "teaser": "",
+   "teaser": "Le Petit Palais invite Prune Nourry à investir l’ensemble du musée pour mettre en lumière, dans son exposition « Visionnaires », des femmes sculptrices méconnue",
    "venue": "Petit Palais",
    "address": "Avenue Winston Churchill 75008 Paris",
    "start": "2026-10-20T00:00:00.000Z",
    "end": "2027-01-24T00:00:00.000Z",
-   "image": null,
+   "image": "https://www.petitpalais.paris.fr/sites/default/files/styles/metatag/public/images/2026-08/Prune%20Nourry%20-%20Jane%20Poupelet%20derni%C3%A8re%20version.png.webp?h=8981e320&itok=P4jsz0Hx",
    "price": "",
    "free": true,
    "url": "https://www.petitpalais.paris.fr/decouvrir-la-programmation/expositions/visionnaires"
@@ -1148,12 +1148,12 @@
   {
    "id": "pp-bruxelles",
    "title": "Bruxelles 1900",
-   "teaser": "",
+   "teaser": "Le Petit Palais présente l’exposition inédite Bruxelles 1900, une plongée dans la scène artistique foisonnante de la capitale belge dont l’influence marquera du",
    "venue": "Petit Palais",
    "address": "Avenue Winston Churchill 75008 Paris",
    "start": "2026-11-10T00:00:00.000Z",
    "end": "2027-04-25T00:00:00.000Z",
-   "image": null,
+   "image": "https://www.petitpalais.paris.fr/sites/default/files/styles/metatag/public/images/2026-08/Format%20paysage%20site%20web%20%282%29.png.webp?h=f995c0c2&itok=pikJIBK-",
    "price": "",
    "free": false,
    "url": "https://www.petitpalais.paris.fr/decouvrir-la-programmation/expositions/bruxelles-1900"
@@ -1161,12 +1161,12 @@
   {
    "id": "marmottan-paysages",
    "title": "Histoires de paysages. De Monet à Hockney (1890-2026)",
-   "teaser": "",
+   "teaser": "Le musée Marmottan Monet et le musée de Grenoble présentent conjointement une exposition exceptionnelle consacrée à l’art du paysage, de 1890 à nos jours. Intitulée « Histoires de paysages (1890-2026) », elle sera présentée à Paris du 24 septembre 2026 au 31 janvier 2027, puis à ",
    "venue": "Musée Marmottan Monet",
    "address": "2 rue Louis Boilly 75016 Paris",
    "start": "2026-09-24T00:00:00.000Z",
    "end": "2027-01-31T00:00:00.000Z",
-   "image": null,
+   "image": "https://www.marmottan.fr/wp-content/uploads/2026/05/AKZ_2529_300dpi-scaled.jpg",
    "price": "",
    "free": false,
    "url": "https://www.marmottan.fr/expositions/histoires-de-paysages/"
@@ -1174,12 +1174,12 @@
   {
    "id": "marmottan-soriano",
    "title": "Monet / Soriano. Cartographie du Mont Kolsås",
-   "teaser": "",
+   "teaser": "À l’occasion du 11e opus des Dialogues inattendus, le musée Marmottan Monet présente, du 24 septembre 2026 au 31 janvier 2027, un dessin mural monumental de l’artiste franco-américain Peter Soriano, conçu spécialement pour le musée. Cette œuvre s’inspire du tableau Le Mont Kolsaa",
    "venue": "Musée Marmottan Monet",
    "address": "2 rue Louis Boilly 75016 Paris",
    "start": "2026-09-24T00:00:00.000Z",
    "end": "2027-01-31T00:00:00.000Z",
-   "image": null,
+   "image": "https://www.marmottan.fr/wp-content/uploads/2026/07/MUR-V-DSC_1105-scaled.jpg",
    "price": "",
    "free": false,
    "url": "https://www.marmottan.fr/expositions/monet-soriano/"
@@ -1187,12 +1187,12 @@
   {
    "id": "pompidou-vies-minuscules",
    "title": "Vies minuscules",
-   "teaser": "",
+   "teaser": "Empruntant son titre au livre de Pierre Michon (1984), qui rassemblait huit portraits d’inconnus à partir desquels il tissait sa propre biographie, l’exposition, conçue en puisant dans la collection du Centre Pompidou, interroge la manière dont l’art a su accueillir les vies relé",
    "venue": "Panthéon",
    "address": "Paris 75005",
    "start": null,
    "end": "2027-01-31T00:00:00.000Z",
-   "image": null,
+   "image": "https://www.centrepompidou.fr/fileadmin/user_upload/Agenda/visuels_Constellation/2026/Paris/Exposition/20260925_exp_vies-minuscules_3_carte.jpg",
    "price": "",
    "free": false,
    "url": "https://www.centrepompidou.fr/fr/programme/agenda/evenement/zfJ5Enx"
@@ -1200,12 +1200,12 @@
   {
    "id": "pompidou-duchamp",
    "title": "Prix Marcel Duchamp 2026",
-   "teaser": "",
+   "teaser": "Grand prix de référence dans le monde de l’art contemporain, le prix Marcel Duchamp est accueilli, pour la deuxième fois, au Musée d’art moderne de Paris. Découvrez les quatre nommé·es pour l’édition 2026 !&nbsp;",
    "venue": "Musée d'Art Moderne de Paris",
    "address": "Paris 75016",
    "start": null,
    "end": "2027-02-07T00:00:00.000Z",
-   "image": null,
+   "image": "https://www.centrepompidou.fr/fileadmin/user_upload/Agenda/visuels_Constellation/2026/Paris/Exposition/20261002_exp_prix-marcel-duchamp_carte.jpg",
    "price": "",
    "free": false,
    "url": "https://www.centrepompidou.fr/fr/programme/agenda/evenement/LlITTOD"
@@ -1213,12 +1213,12 @@
   {
    "id": "pompidou-bourgeois",
    "title": "Louise Bourgeois. Extrême tension",
-   "teaser": "",
+   "teaser": "Figure majeure de l’art contemporain, Louise Bourgeois (1911-2010) a construit son œuvre en marge des grands courants qui marquent le 20e&nbsp;siècle — surréalisme, expressionnisme abstrait, minimalisme… —, développant un langage profondément personnel qui exerce toujours une pro",
    "venue": "BnF Richelieu",
    "address": "Paris 75002",
    "start": null,
    "end": "2027-02-21T00:00:00.000Z",
-   "image": null,
+   "image": "https://www.centrepompidou.fr/fileadmin/user_upload/Agenda/visuels_Constellation/2026/Paris/Exposition/20261020_exp_louise-bourgeois_carte.jpg",
    "price": "",
    "free": false,
    "url": "https://www.centrepompidou.fr/fr/programme/agenda/evenement/f4odRda"
@@ -1226,12 +1226,12 @@
   {
    "id": "pompidou-bataille-couleurs",
    "title": "La Bataille des couleurs",
-   "teaser": "",
+   "teaser": "Avant de prendre ses emblématiques teintes pop, le Centre Pompidou a bien failli être doré et bleu, marron et même… tout jaune&nbsp;! Dans les années 1970, durant le chantier, la palette chromatique du bâtiment conçu par les architectes Renzo Piano et Richard Rogers(avec Gianfran",
    "venue": "Maison Pompidou",
    "address": "Paris",
    "start": null,
    "end": "2027-01-17T00:00:00.000Z",
-   "image": null,
+   "image": "https://www.centrepompidou.fr/fileadmin/user_upload/Agenda/visuels_Constellation/2026/Paris/Exposition/20260213_exp_La-bataille-des-couleurs_carte.jpg",
    "price": "",
    "free": false,
    "url": "https://www.centrepompidou.fr/fr/programme/agenda/evenement/evqZFlN"
@@ -1239,7 +1239,7 @@
   {
    "id": "jacquemart-tintoret",
    "title": "Éternel Tintoret",
-   "teaser": "",
+   "teaser": "Find out all about Timeless Tintoretto at the Musée Jacquemart-André in Paris.",
    "venue": "Musée Jacquemart-André",
    "address": "158 boulevard Haussmann 75008 Paris",
    "start": "2026-09-11T00:00:00.000Z",
