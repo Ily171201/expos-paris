@@ -81,6 +81,24 @@ async function enrichManual(manual) {
   const all = rows.filter(isExpo).map(normalize).filter((e) => e.title && e.end && keepVenue(e.venue) && !EXCLUDE.test(e.title) && !EXCLUDE_ID.has(e.id) && !(e.start && e.start.slice(0, 10) === e.end.slice(0, 10))).concat(manual.filter((e) => e.title && e.end && new Date(e.end) >= new Date(today)));
   const items = all.filter((e) => { const k = e.title.toLowerCase() + "|" + e.venue.toLowerCase(); if (seen.has(k)) return false; seen.add(k); return true; });
   if (!items.length) throw new Error("Aucune exposition trouvée : vérifier les champs dans scripts/update.js");
+  // coordonnées GPS (pour l'itinéraire Citymapper), gardées en cache dans expos.json
+  const prev = {};
+  try { for (const o of JSON.parse(fs.readFileSync("data/expos.json", "utf8")).items) if (o.lat) prev[o.address || o.venue] = [o.lat, o.lng]; } catch (e) {}
+  for (const e of items) {
+    const key = e.address || e.venue;
+    if (!key) continue;
+    if (prev[key]) { e.lat = prev[key][0]; e.lng = prev[key][1]; continue; }
+    try {
+      const q = /paris|75\d{3}/i.test(key) ? key : key + " Paris";
+      const r = await fetch("https://api-adresse.data.gouv.fr/search/?limit=1&q=" + encodeURIComponent(q));
+      const f = r.ok ? ((await r.json()).features || [])[0] : null;
+      if (f && f.properties.score >= 0.6) {
+        const lng = f.geometry.coordinates[0], lat = f.geometry.coordinates[1];
+        if (lat > 48.8 && lat < 48.92 && lng > 2.22 && lng < 2.47) { e.lat = +lat.toFixed(5); e.lng = +lng.toFixed(5); prev[key] = [e.lat, e.lng]; }
+      }
+    } catch (x) {}
+  }
+  console.log(items.filter((e) => e.lat).length + "/" + items.length + " expositions géolocalisées");
   fs.mkdirSync("data", { recursive: true });
   fs.writeFileSync("data/expos.json", JSON.stringify({ updatedAt: new Date().toISOString(), items }, null, 1));
   console.log(items.length + " expositions (" + manual.length + " manuelles)");
