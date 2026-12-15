@@ -218,10 +218,11 @@ function render(){
 }
 function pd(x){return x.getFullYear()+('0'+(x.getMonth()+1)).slice(-2)+('0'+x.getDate()).slice(-2)}
 var TK=[[/^mus[ée]e du louvre/i,'https://ticket.louvre.fr/theme-vision/1359'],[/rodin/i,'https://musee-rodin.tickeasy.com/fr-FR/famille?famillesParentes=2532455069880400041'],[/^mus[ée]e du luxembourg/i,'https://billetterie.museeduluxembourg.fr/andy-warhol-la-ligne-et-l-image-expo-peinture-ile-de-france-css5-rmnluxembourg2-pg1-rg30037.html'],[/petit palais|galliera/i,'https://www.billetterie-parismusees.paris.fr/content'],[/marmottan/i,'https://billetterie.marmottan.fr'],[/jacquemart/i,'https://www.musee-jacquemart-andre.com/fr/tickets/6a280a225308177b77141dd9'],[/louis vuitton/i,'https://billetterie.fondationlouisvuitton.fr/'],[/quai branly/i,'https://billetterie.quaibranly.fr/b2c/ticketSale/families?parent=VVWENTAUD&child=VVWBENTAUD01'],[/bourse de commerce/i,'https://billetterie.pinaultcollection.com/content'],[/monnaie de paris/i,'https://billetterie.monnaiedeparis.fr/selection/timeslotpass?productId=10230046623330'],[/histoire naturelle|jardin des plantes/i,'https://billetterie.jardindesplantesdeparis.fr/content'],[/^fondation cartier/i,'https://billetterie.fondationcartier.com/event/le-temps-des-recoltes-v4l9go'],[/palais de tokyo/i,'https://billetterie-palaisdetokyo.vivaticket.fr/en/Evenement/billets-expos-automne--hiver-2026/EXPOSAUTHIV2026'],[/^panth[ée]on/i,'https://tickets.monuments-nationaux.fr/fr-FR/familles?site=2007056652440400272']];
+function tzc(t){t=String(t||'').trim();if(t.length>=270&&!/[.!?»”]$/.test(t)){var k=t.lastIndexOf(' ');if(k>200)t=t.slice(0,k).replace(/[,;:—–-]$/,'')+'…'}return t}
 function tkUrl(e){for(var i=0;i<TK.length;i++)if(TK[i][0].test(e.venue||''))return TK[i][1];return ''}
 function gcalUrl(e){var pl=when[e.id],a=D(pl||e.end),b=new Date(a.getFullYear(),a.getMonth(),a.getDate()+1),tk=tkUrl(e);
   var L=['🖼️ '+T(e),'','🏛️ '+(e.venue||''),'📍 '+(e.address||'Paris'),'🗓️ '+range(e)+(badge(e)?' · '+badge(e):''),'🎟️ '+(e.free?'Entrée libre':(e.price?e.price:'Tarif sur le site officiel'))];
-  if(e.teaser)L.push('','✨ '+e.teaser);
+  if(e.teaser)L.push('','✨ '+tzc(e.teaser));
   if(tk)L.push('','🎫 Réserver : '+tk);
   if(e.url)L.push('','🔗 '+e.url);
   L.push('','Ajouté depuis Atrium 💌');
@@ -234,7 +235,7 @@ function openSheet(id){
   var map='https://www.google.com/maps/search/?api=1&query='+encodeURIComponent((e.venue||'')+' '+(e.address||'')+' Paris');
   var cm=e.lat?'citymapper://directions'+String.fromCharCode(63)+'endcoord='+e.lat+'%2C'+e.lng+'&endname='+encodeURIComponent(e.venue||T(e))+'&endaddress='+encodeURIComponent(e.address||''):'';
   var h='<button class="x" data-act="close" aria-label="Fermer">×</button>'+cover(e,'s')+'<div class="sb"><div class="rv">'+esc(e.venue)+'</div><div class="sht">'+esc(T(e))+'</div><div class="sd">'+esc(e.address||'')+(e.address?'<br>':'')+esc(range(e))+(badge(e)?' · '+esc(badge(e)):'')+(e.free?' · Gratuit':(e.price?' · '+esc(e.price):''))+'</div>'+bar;
-  if(e.teaser)h+='<p class="tz">'+esc(e.teaser)+'</p>';
+  if(e.teaser)h+='<p class="tz">'+esc(tzc(e.teaser))+'</p>';
   h+='<div class="dt"><span>Prévoir une date</span><label class="dp"><span>'+(w?esc(fd(D(w),true)):'Choisir une date')+'</span><input type="date" data-when="'+esc(id)+'" value="'+esc(w)+'" min="'+pd(TODAY).replace(/(\d{4})(\d\d)(\d\d)/,'$1-$2-$3')+'"></label></div>';
   h+='<div class="acts"><button class="btn'+(on?' on':'')+'" data-act="fav" data-id="'+esc(id)+'">'+(on?'Dans mes envies':'Ajouter aux envies')+'</button><button class="btn'+(dd?' on':'')+'" data-act="duo" data-id="'+esc(id)+'">'+(dd?'On y va à deux':'Y aller à deux')+'</button>';
   h+='<a class="btn"'+(cm?'':' target="_blank" rel="noopener"')+' href="'+esc(cm||map)+'">Itinéraire</a><button class="btn" data-act="cal" data-id="'+esc(id)+'">Ajouter à Google Agenda</button>';
