@@ -1,12 +1,13 @@
 <!doctype html>
 <html lang="fr"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>À l’affiche — Paris</title>
+<title>Atrium — Expositions à Paris</title>
 <meta name="theme-color" content="#FAF7F2">
 <meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Atrium">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon.svg">
-<link rel="apple-touch-icon" href="icon.svg">
+<link rel="apple-touch-icon" href="icon-180.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Jost:wght@400;500&display=swap" rel="stylesheet">
 <style>
@@ -162,7 +163,7 @@ function rail(t,l){return l.length?'<section class="rail"><h2>'+t+'</h2><div cla
 function renderHome(){
   var h=pickHero(),o='';
   var ds=TODAY.toLocaleDateString('fr-FR',{weekday:'long',day:'numeric',month:'long'});
-  o+='<header class="top"><button class="mm" data-act="pick">Mes musées'+(S.sel?' · '+S.sel.length:'')+'</button><div class="kick">Paris · '+esc(ds)+'</div><h1>À l’affiche</h1><p class="sub">Les expositions en cours dans les musées de Paris</p></header>';
+  o+='<header class="top"><button class="mm" data-act="pick">Mes musées'+(S.sel?' · '+S.sel.length:'')+'</button><div class="kick">Paris · '+esc(ds)+'</div><h1>Atrium</h1><p class="sub">Les expositions en cours dans les musées de Paris</p></header>';
   if(S.demo)o+='<div class="demo">Aperçu — données de démonstration</div>';
   if(h)o+='<section class="hero" data-act="open" data-id="'+esc(h.id)+'">'+cover(h,'h')+'<div class="hs"></div><div class="ht"><div class="hk">À ne pas manquer</div><div class="hn">'+esc(T(h))+'</div><div class="hm">'+esc(h.venue)+' · '+esc(range(h))+'</div></div></section>';
   var byEnd=V().slice().sort(function(a,b){return D(a.end)-D(b.end)});
@@ -299,7 +300,7 @@ function load(j){
 fetch('data/expos.json?'+Date.now()).then(function(r){if(!r.ok)throw 0;return r.json()})
 .catch(function(){S.demo=true;return fetch('sample.json').then(function(r){return r.json()})})
 .then(load).catch(function(){$('#main').innerHTML='<div class="empty">Impossible de charger les expositions pour le moment.</div>'});
-try{var cn=document.createElement('canvas');cn.width=cn.height=180;var cx=cn.getContext('2d');cx.fillStyle='#6B1E3A';cx.fillRect(0,0,180,180);cx.fillStyle='#FAF7F2';cx.font='italic 600 120px Georgia,serif';cx.textAlign='center';cx.textBaseline='middle';cx.fillText('P',90,98);document.querySelector('link[rel=apple-touch-icon]').href=cn.toDataURL('image/png')}catch(e){}
+
 if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(function(){});
 if(!ls('hello',0))$('#hello').className='open';
 </script></body></html>
