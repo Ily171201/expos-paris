@@ -27,6 +27,31 @@ function normalize(r) {
     url: r.url || r.access_link || null,
   };
 }
+// Pour les expos suivies à la main : lit la page officielle (image et description de partage)
+// une seule fois, puis réutilise le résultat déjà enregistré.
+async function enrichManual(manual) {
+  let prev = [];
+  try { prev = JSON.parse(fs.readFileSync("data/expos.json", "utf8")).items || []; } catch (e) {}
+  const old = new Map(prev.map((e) => [e.id, e]));
+  for (const e of manual) {
+    const p = old.get(e.id);
+    if (p && p.image && !e.image) e.image = p.image;
+    if (p && p.teaser && !e.teaser) e.teaser = p.teaser;
+    if ((e.image && e.teaser) || !e.url || !/^https:/.test(e.url)) continue;
+    try {
+      const r = await fetch(e.url, { headers: { "user-agent": "Mozilla/5.0 (compatible; expos-perso/1.0)", accept: "text/html" }, redirect: "follow", signal: AbortSignal.timeout(12000) });
+      if (!r.ok) { console.log("HTTP " + r.status + " " + e.url); continue; }
+      const html = (await r.text()).slice(0, 500000);
+      const tags = html.match(/<meta\b[^>]*>/gi) || [];
+      const get = (n) => { for (const t of tags) { if (new RegExp("(property|name)=[\"']" + n + "[\"']", "i").test(t)) { const c = t.match(/content=(["'])([\s\S]*?)\1/i); if (c) return c[2]; } } return ""; };
+      const img = get("og:image") || get("twitter:image");
+      if (img && !e.image) { try { e.image = new URL(img.replace(/&amp;/g, "&"), e.url).href; } catch (x) {} }
+      const desc = clean(get("og:description") || get("description")).replace(/&amp;/g, "&").replace(/&#39;|&rsquo;/g, "’").replace(/&quot;/g, "");
+      if (desc && !e.teaser) e.teaser = desc.slice(0, 280);
+      console.log((e.image ? "img " : "pas d'img ") + e.title);
+    } catch (x) { console.log("échec " + e.url + " : " + x.message); }
+  }
+}
 (async () => {
   const today = new Date().toISOString().slice(0, 10);
   const rows = [];
@@ -40,6 +65,7 @@ function normalize(r) {
   }
   let manual = [];
   try { manual = JSON.parse(fs.readFileSync("data/manual.json", "utf8")).items || []; } catch (e) { console.log("manual.json absent ou illisible"); }
+  await enrichManual(manual);
   const seen = new Set();
   const all = rows.filter(isExpo).map(normalize).filter((e) => e.title && e.end && keepVenue(e.venue)).concat(manual.filter((e) => e.title && e.end && new Date(e.end) >= new Date(today)));
   const items = all.filter((e) => { const k = e.title.toLowerCase() + "|" + e.venue.toLowerCase(); if (seen.has(k)) return false; seen.add(k); return true; });
