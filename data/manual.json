@@ -402,6 +402,31 @@
    "venue": "Muséum national d’Histoire naturelle",
    "start": "2026-09-23T00:00:00.000Z",
    "end": "2027-03-07T00:00:00.000Z"
+  },
+  {
+   "id": "cartier-mahama",
+   "title": "Ibrahim Mahama. Le Temps des récoltes",
+   "venue": "Fondation Cartier pour l’art contemporain",
+   "address": "2 place du Palais-Royal 75001 Paris",
+   "start": "2026-10-22",
+   "end": "2027-02-28",
+   "price": "10 à 15 €",
+   "free": false,
+   "url": "https://www.fondationcartier.com/en/program/exhibition/ibrahim-mahama-the-harvest-season",
+   "image": "https://www.fondationcartier.com/img/cf4746ba-d7bd-44f8-a48c-f607a66b515c/tvoi-261021-fondation-cartier-mahama-554-2.jpg?w=1200",
+   "teaser": "Première grande exposition en France de l’artiste ghanéen Ibrahim Mahama, avec neuf artistes associés et des installations monumentales dont Things Fall Apart."
+  },
+  {
+   "id": "pdt-cherri",
+   "title": "Today Is OK — Ali Cherri",
+   "venue": "Palais de Tokyo",
+   "address": "13 avenue du Président Wilson 75116 Paris",
+   "start": "2026-10-21",
+   "end": "2027-02-14",
+   "free": false,
+   "url": "https://palaisdetokyo.com/en/exposition/today-is-ok/",
+   "image": "https://admin.palaisdetokyo.com/wp-content/uploads/2026/07/PdT-2026-Ali-Cherri-011-1920x1440.jpg",
+   "teaser": "Ali Cherri présente son exposition dans la saison d’automne-hiver du Palais de Tokyo, consacrée à la notion de territoire."
   }
  ]
 }
