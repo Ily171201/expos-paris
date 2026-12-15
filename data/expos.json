@@ -1,9 +1,9 @@
 {
- "updatedAt": "2026-12-15T15:52:11.221Z",
+ "updatedAt": "2026-12-15T16:02:34.651Z",
  "items": [
   {
    "id": "126203",
-   "title": "« p. 39 » de Nina Wakeford à la Cité internationale des arts",
+   "title": "« p. 39 » de Nina Wakeford",
    "teaser": "La Cité internationale des arts présente l'installation « p. 39 » de Nina Wakeford, du 20 octobre au 16 décembre 2026 dans la Vitrine.",
    "venue": "Cité internationale des arts",
    "address": "18, rue de l’Hôtel de Ville 75004 Paris",
@@ -16,7 +16,7 @@
   },
   {
    "id": "128790",
-   "title": "Exposition Lisa Ouakil : « Dans les échelles de la lumière »",
+   "title": "Lisa Ouakil : « Dans les échelles de la lumière »",
    "teaser": "Rejoignez-nous pour « Dans les échelles de la lumière », une résidence-exposition personnelle de l’artiste parisienne Lisa Ouakil. Se déroulant à l’historique Atelier 11 de la Cité Falguière et organisée par L’AiR Arts, l’exposition présente un corpus d’œuvres récentes, en dialogue avec l’histoire du lieu et des artistes qui y ont travaillé.",
    "venue": "Atelier 11",
    "address": "11 cité Falguière 75015 Paris",
@@ -42,7 +42,7 @@
   },
   {
    "id": "126885",
-   "title": "Exposition de Tina Barney, Early Works",
+   "title": "Tina Barney, Early Works",
    "teaser": "Zander Galerie Paris a le plaisir d’annoncer une exposition consacrée aux premières photographies en noir et blanc de Tina Barney. Redécouvertes par l’artiste alors qu’elle se replongeait dans ses archives durant la pandémie, ces images rarement montrées offrent un regard intime sur la société de la côte Est américaine à la fin des années 1970.",
    "venue": "Zander Galerie Paris",
    "address": "6, rue Jacob 75006 Paris",
@@ -68,7 +68,7 @@
   },
   {
    "id": "128582",
-   "title": "Exposition : Carte Blanche à Thibault Le Forestier",
+   "title": "Carte Blanche à Thibault Le Forestier",
    "teaser": "Questions de Lumière. Exposition Collective de : Thomas Cartron, Zélie Doffémont, Morgane Fourey, Marc-Antoine Garnier, Kacha Legrand, Laurent Martin, Rosa Quillien, Christian Tangre, François Trocquet. Sous le patronage de Thibault Le Forestier. « Questions de lumière », une exposition collective à la Galerie du Haut-Pavé qui explore la lumière comme matière artistique, moyen de perception et enjeu symbolique, social et politique.",
    "venue": "Galerie du Haut Pavé",
    "address": "3 quai Montebello 75005 Paris",
@@ -174,7 +174,7 @@
    "id": "106878",
    "title": "« Robert Capa. Photographe de guerre »",
    "teaser": "Robert Capa a inventé un style : le photographe de guerre, l’œil rivé à l’objectif, le scoop toujours à l’esprit. Témoin engagé, son regard a marqué durablement l’histoire du photojournalisme et a façonné la figure nouvelle du photographe de guerre.",
-   "venue": "Musée de la Libération de Paris - Musée du général Leclerc - Musée Jean Moulin",
+   "venue": "Musée de la Libération de Paris",
    "address": "4 avenue du colonel Henri Rol-Tanguy 75014 Paris",
    "start": "2026-02-18T10:00:00.000Z",
    "end": "2026-12-20T18:00:00.000Z",
@@ -224,7 +224,7 @@
   },
   {
    "id": "127234",
-   "title": "Exposition André Dauchez (1870-1948), du fleuve à l'océan",
+   "title": "André Dauchez (1870-1948), du fleuve à l'océan",
    "teaser": "L'exposition « Du fleuve à l'océan » met en lumière le parcours d'André Dauchez, un paysagiste reconnu en France, particulièrement en Bretagne. Son œuvre révèle son attachement au Finistère et à Paris. Ce maître de la peinture était un artiste aux multiples facettes : graveur, illustrateur, photographe et navigateur. Il a su tracer son chemin au cœur d'une époque marquée par une modernité turbulente, trouvant la quiétude dans ses créations.",
    "venue": "galerie Les Montparnos",
    "address": "5 rue Stanislas 75006 Paris",
@@ -301,19 +301,6 @@
    "url": "https://www.paris.fr/evenements/pierre-et-gilles-rose-pour-toi-rose-pour-moi-126879"
   },
   {
-   "id": "109297",
-   "title": "Admirez les tous ! Une exposition hommage à Pokémon",
-   "teaser": "Quel meilleur endroit que le Musée en Herbe — lieu ludique, joyeux et intergénérationnel — pour célébrer les 30 ans de Pokémon ?",
-   "venue": "Musée en herbe",
-   "address": "23, rue de l'Arbre-Sec 75001 Paris",
-   "start": "2026-04-16T11:00:00.000Z",
-   "end": "2026-12-31T19:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/04/14/huge-b833ce2e43a677be04784cd7438b5da2.png",
-   "price": "Tarifs visite libre de l'exposition PLEIN TARIF : 8€ TARIF RÉDUIT : 7€",
-   "free": false,
-   "url": "https://www.paris.fr/evenements/admirez-les-tous-une-exposition-hommage-a-pokemon-109297"
-  },
-  {
    "id": "117725",
    "title": "The History of Tears",
    "teaser": "Pinault Collection présente dans la Rotonde et les vingt-quatre vitrines de la Bourse de Commerce une exposition de l'artiste américaine Barbara Kruger, « The History of Tears ».",
@@ -325,32 +312,6 @@
    "price": "De 10 à 15 euros.",
    "free": false,
    "url": "https://www.paris.fr/evenements/the-history-of-tears-117725"
-  },
-  {
-   "id": "124878",
-   "title": "Mon petit Carnavalet",
-   "teaser": "Une visite pour un premier éveil sensible au musée. pour les 18/36 mois.",
-   "venue": "Musée Carnavalet - Histoire de Paris",
-   "address": "23, rue Madame de Sévigné 75003 Paris",
-   "start": "2026-10-03T00:00:00.000Z",
-   "end": "2026-12-31T23:59:59.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2025/11/18/huge-f558b01e892c167c9132b73448b1a36e.jpg",
-   "price": "5 € par enfant. L'entrée est gratuite pour l'adulte accompagnateur (limité à un seul adulte par enfant pour le confort de la visite).",
-   "free": false,
-   "url": "https://www.paris.fr/evenements/mon-petit-carnavalet-124878"
-  },
-  {
-   "id": "51551",
-   "title": "L'exposition permanente du musée Banksy sur le plus mystérieux des graffeurs",
-   "teaser": "Toute l'année, le musée Banksy vous emmène dans un voyage enchanteur avec Banksy, le maître des rues qui est devenu un artiste de renommée mondiale.",
-   "venue": "Musée Banksy",
-   "address": "44 rue du Faubourg Montmartre 75009 Paris",
-   "start": "2019-06-01T00:00:00.000Z",
-   "end": "2026-12-31T23:59:59.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2023/12/27/huge-3b2e0d4ea892fc01ffc0647a068cf998.jpg",
-   "price": "L'exposition permanente est accessible tous les jours.",
-   "free": false,
-   "url": "https://www.paris.fr/evenements/l-exposition-permanente-du-musee-banksy-sur-le-plus-mysterieux-des-graffeurs-51551"
   },
   {
    "id": "126331",
@@ -367,7 +328,7 @@
   },
   {
    "id": "128817",
-   "title": "Exposition Juanjo Guarnido - « Le Dernier Croque-Mitaine »",
+   "title": "Juanjo Guarnido - « Le Dernier Croque-Mitaine »",
    "teaser": "La Galerie 9e Art expose en cette fin d’année des œuvres (dont certaines font plus d'un mètre) de l’album « Le Dernier Croque-Mitaine », un projet original mêlant narration, illustration et composition musicale.",
    "venue": "Galerie 9e art",
    "address": "4, rue Crétet 75009 Paris",
@@ -380,7 +341,7 @@
   },
   {
    "id": "117757",
-   "title": "Karen Knorr au musée Delacroix",
+   "title": "Karen Knorr",
    "teaser": "En dialogue avec l’accrochage Delacroix, chevaux et autres animaux, le musée expose une sélection de photographies de Karen Knorr autour d’animaux représentés par Eugène Delacroix : fauves, chevaux et paons. Mêlant animaux observés et lieux chargés de mémoire, les œuvres d’Eugène Delacroix et de Karen Knorr proposent de belles rencontres imaginaires.",
    "venue": "Musée national Eugène Delacroix",
    "address": "6, rue de Furstemberg 75006 Paris",
@@ -561,19 +522,6 @@
    "url": "https://www.paris.fr/evenements/ma-kelu-124909"
   },
   {
-   "id": "127436",
-   "title": "Kennedy Yanko. Ce qui nous rassemble",
-   "teaser": "Dans le cadre du programme dédié au dialogue entre l’architecture et l'art contemporain, la Cité de l’architecture et du patrimoine invite Kennedy Yanko, artiste américaine de premier plan, à investir ses espaces. Elle y présente un ensemble inédit de sculptures conçu en résonance avec les moulages de la galerie Carlu, offrant un regard contemporain sur cet espace.",
-   "venue": "Palais de Tokyo",
-   "address": "13 Avenue du Président Wilson 75116 Paris",
-   "start": "2026-10-16T13:00:00.000Z",
-   "end": "2027-01-03T22:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/11/12/huge-db36fafb47c3d649e83d3f85d1e8c23c.jpg",
-   "price": "De 10 à 13 euros.",
-   "free": false,
-   "url": "https://www.paris.fr/evenements/kennedy-yanko-ce-qui-nous-rassemble-127436"
-  },
-  {
    "id": "117997",
    "title": "Tenter l’art pour soigner - À l’hôpital psychiatrique de Blida-Joinville dans les années 1960",
    "teaser": "En 2021, le musée de l’Institut du monde arabe reçoit une généreuse donation : un ensemble d’archives, de céramiques peintes et de nombreuses planches dessinées à la gouache, exécutées à la fin des années 1960 au cours d’ateliers de socialthérapie menés à l’hôpital psychiatrique de Blida-Joinville (HPB), institution algérienne marquée par la figure emblématique de Frantz Fanon. Voici cette donation mise en lumière dans son contexte historique.",
@@ -626,21 +574,8 @@
    "url": "https://www.paris.fr/evenements/charles-freger-silhouettes-127133"
   },
   {
-   "id": "128808",
-   "title": "Et si entrer dans une galerie devenait aussi naturel que dans une boutique ?",
-   "teaser": "Découvrez notre prochaine exposition, où l’art contemporain devient accessible par son emplacement au cœur de Paris et par des prix plus justes, en direct des artistes. Du 24 décembre au 9 janvier 2027.",
-   "venue": "Galerie Etienne de Causans",
-   "address": "25 rue de Seine 75006 Paris",
-   "start": "2026-12-24T14:00:00.000Z",
-   "end": "2027-01-09T19:30:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/12/04/huge-4cb0d0a3540443b35b9604fee06c09ca.jpg",
-   "price": "",
-   "free": true,
-   "url": "https://www.paris.fr/evenements/et-si-pousser-la-porte-d-une-galerie-devenait-aussi-naturel-que-pousser-celle-d-une-boutique-128808"
-  },
-  {
    "id": "127144",
-   "title": "« Esmorzar », la tablée fantasmagorique de Sandrine Torredemer à la SLOW Galerie",
+   "title": "« Esmorzar », la tablée fantasmagorique de Sandrine Torredemer",
    "teaser": "Du 26 novembre 2026 au 9 janvier 2027, la SLOW Galerie Luxembourg présente « Esmorzar », une exposition collective imaginée autour des broderies de Sandrine Torredemer, alias La Filature. Pour fêter les dix ans de son compte Instagram, elle retrouve la galerie qui a accueilli sa première exposition personnelle avec un ensemble de créations inédites.",
    "venue": "SLOW Galerie Luxembourg",
    "address": "60 rue Monsieur le Prince 75006 Paris",
@@ -704,19 +639,6 @@
    "url": "https://www.paris.fr/evenements/stan-douglas-parallax-116713"
   },
   {
-   "id": "124707",
-   "title": "Exposition : Soleil et Lune. Andreas Eriksson en dialogue avec Ivan Aguéli",
-   "teaser": "L’Institut suédois consacre son exposition d’automne à Andreas Eriksson, figure majeure de la scène artistique contemporaine. Son œuvre méditative, aux tons terreux et végétaux, est mise en regard de celle d'Ivan Aguéli, artiste, penseur et grand voyageur disparu au début du siècle dernier.",
-   "venue": "Institut Suédois",
-   "address": "11 rue Payenne 75003 Paris",
-   "start": "2026-10-20T13:00:00.000Z",
-   "end": "2027-01-10T19:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/09/23/huge-5e7ca4c4e43431d39087d35ec16517a1.jpg",
-   "price": "",
-   "free": true,
-   "url": "https://www.paris.fr/evenements/exposition-soleil-et-lune-andreas-eriksson-en-dialogue-avec-ivan-agueli-124707"
-  },
-  {
    "id": "126874",
    "title": "Gerard Malanga",
    "teaser": "Figure emblématique de la Factory d’Andy Warhol, Gerard Malanga fut l’un des témoins privilégiés de la scène artistique new-yorkaise des années 1960/1970, dont il a photographié les figures, les rencontres et les moments de vie. Photographe, poète et cinéaste, il en fut à la fois un acteur et un observateur attentif. À travers une sélection de photographies, la Galerie du Jour agnès b. revient sur cette époque où artistes, musiciens, écrivains, cinéastes, danseurs et poètes se côtoyaient dans une effervescence créative et une liberté qui continuent, aujourd’hui encore, à nous fasciner.",
@@ -757,7 +679,7 @@
   },
   {
    "id": "114430",
-   "title": "Exposition \"Animalia. Bestiaire de la Collection Al Thani\"",
+   "title": "\"Animalia. Bestiaire de la Collection Al Thani\"",
    "teaser": "La Collection Al Thani à l’Hôtel de la Marine propose une exposition qui examine comment, à différentes époques et dans diverses régions du monde, les cultures ont été fascinées par le royaume animal et s’en sont inspirées.",
    "venue": "Hôtel de la Marine",
    "address": "2 place de la Concorde 75008 Paris",
