@@ -42,6 +42,9 @@ h1{font-size:44px;line-height:1.02;font-style:italic;margin-top:4px}
 h2{font-size:28px;padding:0 22px 14px;font-style:italic;display:flex;align-items:baseline;gap:10px}h2 small{font:400 12px Jost,sans-serif;letter-spacing:.08em;color:var(--mute);font-style:normal}
 .rs{display:flex;gap:14px;overflow-x:auto;padding:0 22px 4px;scroll-snap-type:x mandatory;scrollbar-width:none}
 .rs::-webkit-scrollbar{display:none}
+.rc{position:relative}
+.jx{position:absolute;top:9px;left:9px;z-index:3;background:rgba(250,247,242,.95);color:var(--wine);font:600 11px/1 'Jost',sans-serif;font-style:normal;letter-spacing:.08em;padding:6px 10px;border-radius:999px;box-shadow:0 1px 6px rgba(0,0,0,.2)}
+.cat{display:block;margin:0 auto 14px;width:50px;height:50px;opacity:.9}
 .rc{flex:none;width:172px;scroll-snap-align:start;cursor:pointer}
 .rc .rv{margin-top:9px}
 .rv{font-size:10.5px;letter-spacing:.14em;font-weight:500;text-transform:uppercase;color:var(--mute);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
@@ -93,6 +96,9 @@ nav svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.5;st
 #hello .a{font:italic 600 44px/1.1 'Cormorant Garamond',Georgia,serif}
 #hello .b{margin:18px 0 6px;font-size:16px;line-height:1.6;opacity:.92;max-width:320px}
 #hello .c{font:italic 500 22px 'Cormorant Garamond',Georgia,serif;opacity:.9}
+#hello .bk{font:500 11px 'Jost',sans-serif;letter-spacing:.28em;text-transform:uppercase;opacity:.75;margin-bottom:16px}
+#hello .cat{width:46px;height:46px;margin:0 auto 16px;opacity:.92}
+#hello .hd{margin-top:22px;font:italic 500 15px 'Cormorant Garamond',Georgia,serif;opacity:.7}
 #hello button{margin-top:34px;padding:13px 30px;border:1px solid #fff;border-radius:999px;color:#fff;letter-spacing:.06em}
 .top{position:relative}
 .mm{position:absolute;top:calc(env(safe-area-inset-top) + 24px);right:22px;padding:7px 14px;border:1px solid var(--line);border-radius:999px;font-size:12.5px;background:#fff}
@@ -121,7 +127,7 @@ nav button{position:relative}
 <button data-act="nav" data-v="envies" id="n-envies"><svg viewBox="0 0 24 24"><path d="M12 20.5s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.6a4.3 4.3 0 0 1 7.5 2.7c0 5.6-7.5 10.2-7.5 10.2z"/></svg>Envies<i class="dot" id="dot" style="display:none"></i></button>
 </nav>
 <div id="sheet" data-act="close"><div class="sh" id="shc"></div></div>
-<div id="hello"><div class="a">Joyeux anniversaire,<br>Pauline.</div><p class="b">Pour que plus aucune exposition ne te passe sous le nez — et qu’on y aille ensemble.</p><div class="c">— Ilyas</div><button data-act="hello">Découvrir</button></div>
+<div id="hello"><div class="bk">25 ans · 17 décembre 2026</div><svg class="cat" viewBox="0 0 64 64" aria-hidden="true"><path fill="#fff" d="M22 58C14 56 14 40 24 33h16c10 7 10 23 2 25z"/><circle fill="#fff" cx="32" cy="24" r="9"/><path fill="#fff" d="M24 21l1-11 6 6zM40 21l-1-11-6 6z"/><path fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" d="M42 57c11 2 15-9 10-16"/></svg><div class="a">Joyeux anniversaire,<br>Pauline.</div><p class="b">Pour que plus aucune exposition ne te passe sous le nez — et qu’on y aille ensemble.</p><div class="c">— Ilyas</div><div class="hd">Depuis Nice, le 22 juillet 2021</div><button data-act="hello">Découvrir</button></div>
 <div id="pick"><button class="x" data-act="pclose" aria-label="Fermer">×</button><div id="pickb"></div><div class="pf"><button class="btn pri" id="pok" data-act="pok">Valider</button></div></div>
 <script>
 var $=function(s){return document.querySelector(s)};
@@ -140,6 +146,7 @@ var MO=['janvier','février','mars','avril','mai','juin','juillet','août','sept
 function fd(d,y){return d.getDate()+(d.getDate()===1?'er':'')+' '+MO[d.getMonth()]+(y?' '+d.getFullYear():'')}
 function range(e){var s=D(e.start),n=D(e.end);return (s&&s>TODAY?'Du '+fd(s)+' au ':'Jusqu’au ')+fd(n,true)}
 function badge(e){var l=left(e);return l<=0?'Dernier jour':(l<=14?'Plus que '+l+' j':'')}
+var CAT='<svg class="cat" viewBox="0 0 64 64" aria-hidden="true"><path fill="#6B1E3A" d="M22 58C14 56 14 40 24 33h16c10 7 10 23 2 25z"/><circle fill="#6B1E3A" cx="32" cy="24" r="9"/><path fill="#6B1E3A" d="M24 21l1-11 6 6zM40 21l-1-11-6 6z"/><path fill="none" stroke="#6B1E3A" stroke-width="3" stroke-linecap="round" d="M42 57c11 2 15-9 10-16"/></svg>';
 var PAL=['#6B1E3A','#2F4A3F','#3C3F5A','#7A5A3A','#4A2F45','#5A3A32','#27434F','#53422E'];
 function hue(s){var h=0;s=s||'';for(var i=0;i<s.length;i++)h=(h*31+s.charCodeAt(i))>>>0;return PAL[h%PAL.length]}
 function ini(e){var t=String(e.title||'?').replace(/^[^A-Za-zÀ-ÿ0-9]+/,'');return (t.charAt(0)||'?').toUpperCase()}
@@ -157,7 +164,7 @@ function pickHero(){
   if(!c.length)return null;
   return c[Math.floor(TODAY.getTime()/864e5)%c.length];
 }
-function card(e){var b=badge(e);return '<div class="rc" data-act="open" data-id="'+esc(e.id)+'">'+cover(e,'p')+'<div class="rv">'+esc(e.venue)+'</div><div class="rt">'+esc(T(e))+'</div><div class="rd">'+(b?'<b>'+esc(b)+'</b>':esc('Jusqu’au '+fd(D(e.end))))+'</div></div>'}
+function card(e){var b=badge(e);return '<div class="rc" data-act="open" data-id="'+esc(e.id)+'">'+(left(e)<=14?'<i class="jx">'+(left(e)<=0?'Dernier jour':left(e)===1?'Demain':'J-'+left(e))+'</i>':'')+cover(e,'p')+'<div class="rv">'+esc(e.venue)+'</div><div class="rt">'+esc(T(e))+'</div><div class="rd">'+(b?'<b>'+esc(b)+'</b>':esc('Jusqu’au '+fd(D(e.end))))+'</div></div>'}
 function row(e){
   var on=favs.indexOf(e.id)>-1,b=badge(e);
   return '<div class="row" data-act="open" data-id="'+esc(e.id)+'">'+cover(e,'t')+'<div class="rb"><div class="rv">'+esc(e.venue)+'</div><div class="rt">'+esc(T(e))+'</div><div class="rd">'+esc(range(e))+(b?' · <b>'+esc(b)+'</b>':'')+(e.free?'<span class="fr">Gratuit</span>':'')+'</div>'+(when[e.id]?'<div class="pl">Prévu le '+esc(fd(D(when[e.id]),true))+'</div>':'')+'</div><button class="hb'+(on?' on':'')+'" data-act="fav" data-id="'+esc(e.id)+'" aria-label="Ajouter aux envies">'+heart(on)+'</button></div>';
@@ -200,14 +207,14 @@ function fillRes(){
     return true;
   }).sort(function(a,b){return D(a.end)-D(b.end)});
   var r=$('#res');if(!r)return;
-  r.innerHTML='<div class="cnt">'+l.length+' exposition'+(l.length>1?'s':'')+'</div>'+(l.length?l.map(row).join(''):'<div class="empty">Rien ne correspond à cette recherche.</div>');
+  r.innerHTML='<div class="cnt">'+l.length+' exposition'+(l.length>1?'s':'')+'</div>'+(l.length?l.map(row).join(''):'<div class="empty">'+CAT+'Rien ne correspond à cette recherche.</div>');
 }
 function renderEnvies(){
   var ids=S.seg==='duo'?duo:favs;
   var l=ids.map(function(id){return S.by[id]}).filter(Boolean).sort(function(a,b){var x=when[a.id]||'9999',y=when[b.id]||'9999';return x<y?-1:x>y?1:D(a.end)-D(b.end)});
   var o='<header class="top"><div class="kick">Pour ne rien oublier</div><h1>Envies</h1></header>';
   o+='<div class="seg"><button data-act="seg" data-s="favs" class="'+(S.seg==='favs'?'on':'')+'">Mes envies ('+favs.length+')</button><button data-act="seg" data-s="duo" class="'+(S.seg==='duo'?'on':'')+'">À deux ('+duo.length+')</button></div>';
-  o+=l.length?l.map(row).join(''):'<div class="empty">'+(S.seg==='duo'?'Ouvrez une exposition et choisissez « Y aller à deux ».':'Touchez le cœur d’une exposition pour la retrouver ici.')+'</div>';
+  o+=l.length?l.map(row).join(''):'<div class="empty">'+CAT+(S.seg==='duo'?'Ouvrez une exposition et choisissez « Y aller à deux ».':'Touchez le cœur d’une exposition pour la retrouver ici.')+'</div>';
   return o;
 }
 function render(){
@@ -320,5 +327,6 @@ fetch('data/expos.json?'+Date.now()).then(function(r){if(!r.ok)throw 0;return r.
 .then(load).catch(function(){$('#main').innerHTML='<div class="empty">Impossible de charger les expositions pour le moment.</div>'});
 
 if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(function(){});
-if(!ls('hello',0))$('#hello').className='open';
+var BDAY=true;
+if(BDAY&&(!ls('hello',0)||/[?&]hello/.test(location.search)))$('#hello').className='open';
 </script></body></html>
