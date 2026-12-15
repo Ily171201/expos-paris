@@ -90,6 +90,22 @@ nav svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.5;st
 #hello .b{margin:18px 0 6px;font-size:16px;line-height:1.6;opacity:.92;max-width:320px}
 #hello .c{font:italic 500 22px 'Cormorant Garamond',Georgia,serif;opacity:.9}
 #hello button{margin-top:34px;padding:13px 30px;border:1px solid #fff;border-radius:999px;color:#fff;letter-spacing:.06em}
+.top{position:relative}
+.mm{position:absolute;top:calc(env(safe-area-inset-top) + 24px);right:22px;padding:7px 14px;border:1px solid var(--line);border-radius:999px;font-size:12.5px;background:#fff}
+#pick{position:fixed;inset:0;z-index:50;background:var(--bg);overflow-y:auto;display:none;-webkit-overflow-scrolling:touch}
+#pick.open{display:block}
+#pick .x{position:fixed;top:calc(env(safe-area-inset-top) + 12px);right:12px}
+.pt{padding:calc(env(safe-area-inset-top) + 26px) 22px 6px;max-width:640px;margin:0 auto}
+#pickb{max-width:640px;margin:0 auto;padding-bottom:110px}
+.pa{display:flex;gap:10px;margin-top:14px}.pa button{padding:7px 14px;border:1px solid var(--line);border-radius:999px;font-size:13px}
+.ph{padding:20px 22px 6px;font:italic 600 22px 'Cormorant Garamond',Georgia,serif}
+.pr{display:flex;align-items:center;gap:14px;padding:13px 22px;border-top:1px solid var(--line);cursor:pointer}
+.ck{width:22px;height:22px;border:1.5px solid var(--line);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:13px;color:#fff;flex:none}
+.pr.on .ck{background:var(--wine);border-color:var(--wine)}
+.pn{flex:1}.pn em{font-style:normal;font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--wine);margin-left:6px}
+.pc{color:var(--mute);font-size:13px}
+.pf{position:fixed;left:0;right:0;bottom:0;padding:12px 22px calc(env(safe-area-inset-bottom) + 14px);background:linear-gradient(to top,var(--bg) 70%,rgba(250,247,242,0))}
+.pf .btn{max-width:596px;margin:0 auto;width:100%}
 </style></head><body>
 <div class="app" id="main"></div>
 <nav>
@@ -99,13 +115,16 @@ nav svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.5;st
 </nav>
 <div id="sheet" data-act="close"><div class="sh" id="shc"></div></div>
 <div id="hello"><div class="a">Joyeux anniversaire,<br>Pauline.</div><p class="b">Pour que plus aucune exposition ne te passe sous le nez — et qu’on y aille ensemble.</p><div class="c">— Ilyas</div><button data-act="hello">Découvrir</button></div>
+<div id="pick"><button class="x" data-act="pclose" aria-label="Fermer">×</button><div id="pickb"></div><div class="pf"><button class="btn pri" id="pok" data-act="pok">Valider</button></div></div>
 <script>
 var $=function(s){return document.querySelector(s)};
 function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
 var S={items:[],by:{},view:'home',f:'all',q:'',v:'',seg:'favs',demo:false,upd:''};
+function V(){return (S.sel&&!S.all)?S.items.filter(function(e){return S.sel.indexOf(e.venue)>-1}):S.items}
 function ls(k,d){try{var v=JSON.parse(localStorage.getItem(k));return v||d}catch(e){return d}}
 function sv(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
 var favs=ls('favs',[]),duo=ls('duo',[]),when=ls('when',{});
+S.sel=ls('venues',null);if(!Array.isArray(S.sel))S.sel=null;S.all=false;
 if(!Array.isArray(favs))favs=[];if(!Array.isArray(duo))duo=[];if(typeof when!=='object')when={};
 var TODAY=(function(){var d=new Date();return new Date(d.getFullYear(),d.getMonth(),d.getDate())})();
 function D(s){if(!s)return null;var p=String(s).slice(0,10).split('-');return new Date(+p[0],+p[1]-1,+p[2])}
@@ -123,8 +142,8 @@ function heart(on){return '<svg viewBox="0 0 24 24" width="22" height="22"><path
 function norm(s){return String(s||'').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'')}
 var BIG=/louvre|grand palais|petit palais|pompidou|rodin|orsay|louis vuitton|bourse de commerce|marmottan|jacquemart|luxembourg|branly|monnaie|arts décoratifs|cartier/i;
 function pickHero(){
-  var c=S.items.filter(function(e){var l=left(e);return e.image&&l>=4&&l<=75&&BIG.test(e.venue||'')});
-  if(!c.length)c=S.items.filter(function(e){return e.image&&left(e)>=3});
+  var c=V().filter(function(e){var l=left(e);return e.image&&l>=4&&l<=75&&BIG.test(e.venue||'')});
+  if(!c.length)c=V().filter(function(e){return e.image&&left(e)>=3});
   if(!c.length)return null;
   return c[Math.floor(TODAY.getTime()/864e5)%c.length];
 }
@@ -137,30 +156,31 @@ function rail(t,l){return l.length?'<section class="rail"><h2>'+t+'</h2><div cla
 function renderHome(){
   var h=pickHero(),o='';
   var ds=TODAY.toLocaleDateString('fr-FR',{weekday:'long',day:'numeric',month:'long'});
-  o+='<header class="top"><div class="kick">Paris · '+esc(ds)+'</div><h1>À l’affiche</h1><p class="sub">Les expositions en cours dans les musées de Paris</p></header>';
+  o+='<header class="top"><button class="mm" data-act="pick">Mes musées'+(S.sel?' · '+S.sel.length:'')+'</button><div class="kick">Paris · '+esc(ds)+'</div><h1>À l’affiche</h1><p class="sub">Les expositions en cours dans les musées de Paris</p></header>';
   if(S.demo)o+='<div class="demo">Aperçu — données de démonstration</div>';
   if(h)o+='<section class="hero" data-act="open" data-id="'+esc(h.id)+'">'+cover(h,'h')+'<div class="hs"></div><div class="ht"><div class="hk">À ne pas manquer</div><div class="hn">'+esc(T(h))+'</div><div class="hm">'+esc(h.venue)+' · '+esc(range(h))+'</div></div></section>';
-  var byEnd=S.items.slice().sort(function(a,b){return D(a.end)-D(b.end)});
+  var byEnd=V().slice().sort(function(a,b){return D(a.end)-D(b.end)});
   var last=byEnd.filter(function(e){return left(e)<=14}).slice(0,12);
-  var fresh=S.items.filter(function(e){var s=D(e.start);return s&&s<=TODAY&&(TODAY-s)/864e5<=30}).sort(function(a,b){return D(b.start)-D(a.start)}).slice(0,12);
+  var fresh=V().filter(function(e){var s=D(e.start);return s&&s<=TODAY&&(TODAY-s)/864e5<=30}).sort(function(a,b){return D(b.start)-D(a.start)}).slice(0,12);
   o+=rail('Dernière chance',last)+rail('Nouveautés',fresh);
   var rest=byEnd.filter(function(e){return !h||e.id!==h.id}).slice(0,8);
-  o+='<section class="list"><h2>À voir en ce moment</h2>'+rest.map(row).join('')+'<button class="more" data-act="nav" data-v="explore">Tout explorer · '+S.items.length+' expositions</button></section>';
+  o+='<section class="list"><h2>À voir en ce moment</h2>'+rest.map(row).join('')+'<button class="more" data-act="nav" data-v="explore">Tout explorer · '+V().length+' expositions</button></section>';
   if(S.upd){var u=new Date(S.upd);if(!isNaN(u))o+='<div class="upd">Mis à jour le '+esc(fd(u,true))+'</div>'}
   return o;
 }
 function renderExplore(){
-  var vs={};S.items.forEach(function(e){if(e.venue)vs[e.venue]=(vs[e.venue]||0)+1});
+  var vs={};V().forEach(function(e){if(e.venue)vs[e.venue]=(vs[e.venue]||0)+1});
   var names=Object.keys(vs).sort(function(a,b){return a.localeCompare(b,'fr')});
   var o='<header class="top"><div class="kick">Toutes les expositions</div><h1>Explorer</h1></header><div class="fld">';
   o+='<input class="q" id="q" type="search" placeholder="Un artiste, un musée…" value="'+esc(S.q)+'" autocomplete="off">';
   o+='<div class="chips">'+[['all','Tout'],['free','Gratuit'],['soon','Bientôt fini']].map(function(c){return '<button class="chip'+(S.f===c[0]?' on':'')+'" data-act="chip" data-f="'+c[0]+'">'+c[1]+'</button>'}).join('')+'</div>';
+  if(S.sel)o+='<button class="chip'+(S.all?' on':'')+'" style="margin-top:10px" data-act="allv">Tous les musées</button>';
   o+='<select class="q" id="vsel"><option value="">Tous les lieux</option>'+names.map(function(n){return '<option value="'+esc(n)+'"'+(S.v===n?' selected':'')+'>'+esc(n)+' ('+vs[n]+')</option>'}).join('')+'</select></div><div id="res"></div>';
   return o;
 }
 function fillRes(){
   var q=norm(S.q);
-  var l=S.items.filter(function(e){
+  var l=V().filter(function(e){
     if(S.f==='free'&&!e.free)return false;
     if(S.f==='soon'&&left(e)>14)return false;
     if(S.v&&e.venue!==S.v)return false;
@@ -206,6 +226,21 @@ function openSheet(id){
   h+='</div></div>';
   $('#shc').innerHTML=h;$('#sheet').className='open';document.body.style.overflow='hidden';$('#shc').scrollTop=0;
 }
+var P=[];
+function venueList(){var c={};S.items.forEach(function(e){if(e.venue)c[e.venue]=(c[e.venue]||0)+1});return c}
+function drawPick(){
+  var c=venueList(),names=Object.keys(c),known=ls('known',null),y=$('#pick').scrollTop;
+  var srt=function(a,b){return a.localeCompare(b,'fr')};
+  var big=names.filter(function(n){return BIG.test(n)}).sort(srt),oth=names.filter(function(n){return !BIG.test(n)}).sort(srt);
+  function it(n){var on=P.indexOf(n)>-1,nw=known&&known.indexOf(n)<0;return '<div class="pr'+(on?' on':'')+'" data-act="pk" data-n="'+esc(n)+'"><span class="ck">'+(on?'✓':'')+'</span><span class="pn">'+esc(n)+(nw?' <em>Nouveau</em>':'')+'</span><span class="pc">'+c[n]+'</span></div>'}
+  var h='<div class="pt">'+(S.first?'<div class="kick">Bienvenue</div>':'')+'<h1>Tes musées</h1><p class="sub">Choisis les lieux qui t’intéressent : tu ne verras que leurs expositions. Tu pourras changer quand tu veux.</p><div class="pa"><button data-act="pall">Tout sélectionner</button><button data-act="pnone">Tout effacer</button></div></div>';
+  h+='<div class="ph">Les grands musées</div>'+big.map(it).join('')+'<div class="ph">Galeries et autres lieux</div>'+oth.map(it).join('');
+  $('#pickb').innerHTML=h;$('#pick').scrollTop=y;
+  $('#pick .x').style.display=S.first?'none':'block';
+  $('#pok').textContent=P.length?'Valider · '+P.length+' lieu'+(P.length>1?'x':''):'Choisis au moins un lieu';
+}
+function openPick(first){P=(S.sel||[]).slice();S.first=!!first;$('#pick').scrollTop=0;drawPick();$('#pick').className='open';document.body.style.overflow='hidden'}
+function closePick(){$('#pick').className='';document.body.style.overflow=''}
 function closeSheet(){S.open=null;$('#sheet').className='';document.body.style.overflow=''}
 function tog(arr,id){var i=arr.indexOf(id);if(i>-1)arr.splice(i,1);else arr.push(id)}
 function keep(fn){var y=window.scrollY;fn();window.scrollTo(0,y)}
@@ -219,7 +254,14 @@ document.addEventListener('click',function(ev){
   if(a==='nav'){closeSheet();S.view=t.getAttribute('data-v');render();window.scrollTo(0,0);return}
   if(a==='chip'){S.f=t.getAttribute('data-f');keep(render);return}
   if(a==='seg'){S.seg=t.getAttribute('data-s');render();return}
-  if(a==='hello'){$('#hello').className='';sv('hello',1);return}
+  if(a==='hello'){$('#hello').className='';sv('hello',1);if(S.sel===null&&S.items.length)openPick(true);return}
+  if(a==='pick'){openPick(false);return}
+  if(a==='pk'){tog(P,t.getAttribute('data-n'));drawPick();return}
+  if(a==='pall'){P=Object.keys(venueList());drawPick();return}
+  if(a==='pnone'){P=[];drawPick();return}
+  if(a==='pclose'){closePick();return}
+  if(a==='pok'){if(!P.length)return;S.sel=P.slice();S.all=false;S.v='';sv('venues',S.sel);sv('known',Object.keys(venueList()));closePick();render();window.scrollTo(0,0);return}
+  if(a==='allv'){S.all=!S.all;S.v='';render();return}
 });
 document.addEventListener('input',function(ev){
   if(ev.target.id==='q'){S.q=ev.target.value;fillRes()}
@@ -235,9 +277,11 @@ function load(j){
   S.items=a.filter(function(e){return e&&e.id&&e.end&&left(e)>=0});
   S.by={};S.items.forEach(function(e){S.by[e.id]=e});
   render();
+  if(S.sel===null&&!$('#hello').className)openPick(true);
 }
 fetch('data/expos.json?'+Date.now()).then(function(r){if(!r.ok)throw 0;return r.json()})
 .catch(function(){S.demo=true;return fetch('sample.json').then(function(r){return r.json()})})
 .then(load).catch(function(){$('#main').innerHTML='<div class="empty">Impossible de charger les expositions pour le moment.</div>'});
+try{var cn=document.createElement('canvas');cn.width=cn.height=180;var cx=cn.getContext('2d');cx.fillStyle='#6B1E3A';cx.fillRect(0,0,180,180);cx.fillStyle='#FAF7F2';cx.font='italic 600 120px Georgia,serif';cx.textAlign='center';cx.textBaseline='middle';cx.fillText('P',90,98);document.querySelector('link[rel=apple-touch-icon]').href=cn.toDataURL('image/png')}catch(e){}
 if(!ls('hello',0))$('#hello').className='open';
 </script></body></html>
