@@ -4,10 +4,10 @@
 const fs = require("fs");
 const BASE = "https://opendata.paris.fr/api/explore/v2.1/catalog/datasets/que-faire-a-paris-/records";
 const clean = (s) => String(s || "").replace(/<[^>]*>/g, " ").replace(/&nbsp;/g, " ").replace(/\s+/g, " ").trim();
-const NOT_EXPO = /visite guid|visite comment|visite nocturne|visite conf|projection|concert|conf[ée]rence|spectacle|atelier (enfant|famille|d.[ée]criture|de)|march[ée]|rencontre avec|d[ée]dicace|lecture|soir[ée]e|\bbal\b|brunch|stage |cin[ée]ma/i;
+const NOT_EXPO = /visites?\b|ateliers?\b|dans[ée]e\b|^parcours\b|visite guid|visite comment|visite nocturne|visite conf|projection|concert|conf[ée]rence|spectacle|atelier (enfant|famille|d.[ée]criture|de)|march[ée]|rencontre avec|d[ée]dicace|lecture|soir[ée]e|\bbal\b|brunch|stage |cin[ée]ma/i;
 const isExpo = (r) => /expo/.test([r.category, r.qfap_tags, r.tags, r.title].flat().join(" ").toLowerCase()) && !NOT_EXPO.test(String(r.title || ""));
 // Lieux écartés : bibliothèques, mairies, centres d'animation, espaces publics, santé...
-const DROP = /biblioth|m[ée]diath|mairie|ehpad|aphp|h[ôo]pital|paris anim|socioculturel|square|^place |parc |jardin|piscine|canal|fa[çc]ades|[ée]glise|chapelle|temple|[ée]cole|lyc[ée]e|universit|march[ée]|gymnase|conservatoire|^\d+ |^\d+,? |rue |boulevard|blvd/i;
+const DROP = /parvis|biblioth|m[ée]diath|mairie|ehpad|aphp|h[ôo]pital|paris anim|socioculturel|square|^place |parc |jardin|piscine|canal|fa[çc]ades|[ée]glise|chapelle|temple|[ée]cole|lyc[ée]e|universit|march[ée]|gymnase|conservatoire|^\d+ |^\d+,? |rue |boulevard|blvd/i;
 // Lieux gardés : musées, galeries, fondations, centres d'art...
 const KEEP = /mus[ée]e|galerie|gallery|fondation|palais|collection|bourse (de|du) commerce|maison europ|cit[ée] de l|cit[ée] internationale|centre culturel|centre d.art|lafayette|jeu de paume|monnaie|conciergerie|orangerie|pompidou|arts d[ée]coratifs|institut|atelier|fluctuart|korner|cartier|hôtel de|h[ôo]tel de/i;
 const keepVenue = (v) => !!v && !DROP.test(v) && KEEP.test(v);
@@ -67,7 +67,7 @@ async function enrichManual(manual) {
   try { manual = JSON.parse(fs.readFileSync("data/manual.json", "utf8")).items || []; } catch (e) { console.log("manual.json absent ou illisible"); }
   await enrichManual(manual);
   const seen = new Set();
-  const all = rows.filter(isExpo).map(normalize).filter((e) => e.title && e.end && keepVenue(e.venue)).concat(manual.filter((e) => e.title && e.end && new Date(e.end) >= new Date(today)));
+  const all = rows.filter(isExpo).map(normalize).filter((e) => e.title && e.end && keepVenue(e.venue) && !(e.start && e.start.slice(0, 10) === e.end.slice(0, 10))).concat(manual.filter((e) => e.title && e.end && new Date(e.end) >= new Date(today)));
   const items = all.filter((e) => { const k = e.title.toLowerCase() + "|" + e.venue.toLowerCase(); if (seen.has(k)) return false; seen.add(k); return true; });
   if (!items.length) throw new Error("Aucune exposition trouvée : vérifier les champs dans scripts/update.js");
   fs.mkdirSync("data", { recursive: true });
