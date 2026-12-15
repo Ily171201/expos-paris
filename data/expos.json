@@ -1,63 +1,11 @@
 {
- "updatedAt": "2026-12-15T14:30:49.827Z",
+ "updatedAt": "2026-12-15T14:43:34.486Z",
  "items": [
-  {
-   "id": "127483",
-   "title": "Plongez-vous dans une collection majeure d’iconographie médiévale et de topographie",
-   "teaser": "Dans le cadre de son année thématique consacrée aux dons, la bibliothèque Sainte‑Geneviève présente des ouvrages issus du don du spécialiste d’iconographie religieuse, Louis-Jean Guénebault.",
-   "venue": "Bibliothèque Sainte-Geneviève",
-   "address": "10 place du Panthéon 75005 Paris",
-   "start": "2026-09-18T15:00:00.000Z",
-   "end": "2026-12-15T18:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/11/13/huge-d6b594619e5ffeba989f835a2fb94192.jpg",
-   "price": "",
-   "free": true,
-   "url": "https://www.paris.fr/evenements/plongez-vous-dans-une-collection-majeure-d-iconographie-medievale-et-de-topographie-127483"
-  },
-  {
-   "id": "123284",
-   "title": "Exposition « La fabrique des collections » : les dons à la bibliothèque Sainte-Geneviève",
-   "teaser": "Retrouvez dans le hall de la bibliothèque Sainte-Geneviève cette nouvelle exposition qui dévoile, à travers une centaine d’ouvrages et d'archives, l’histoire des dons et du précieux enrichissement de ses collections encyclopédiques par ses lecteurs et mécènes.",
-   "venue": "Bibliothèque Sainte-Geneviève",
-   "address": "10, place du Panthéon 75005 Paris",
-   "start": "2026-09-18T11:30:00.000Z",
-   "end": "2026-12-15T21:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/09/08/huge-a4ce2acf02ea6e023e531af6d79e5f6c.jpg",
-   "price": "",
-   "free": true,
-   "url": "https://www.paris.fr/evenements/exposition-le-graveur-et-les-sortileges-plongez-vous-dans-l-oeuvre-de-lars-bo-123284"
-  },
-  {
-   "id": "125824",
-   "title": "Exposition « Día de Muertos : une célébration de la vie »",
-   "teaser": "Découvrez le Día de Muertos, une célébration mexicaine qui célèbre la vie et la mémoire.",
-   "venue": "Place Roger Madec, à l’entrée principale du parc des Buttes-Chaumont",
-   "address": "5 Place Roger Madec, 75019 Paris 75019 Paris",
-   "start": "2026-10-28T00:00:00.000Z",
-   "end": "2026-12-15T23:59:59.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/10/12/huge-2265c9b415cf3898860ada15cb99ec89.png",
-   "price": "",
-   "free": true,
-   "url": "https://www.paris.fr/evenements/exposition-dia-de-muertos-une-celebration-de-la-vie-125824"
-  },
-  {
-   "id": "126499",
-   "title": "Exposition « 1910… Et soudain, Paris fut sous l'eau »",
-   "teaser": "A l'occasion du Bicentenaire de la photographie, la Ville de Paris fait découvrir aux Parisiennes et aux Parisiens des clichés inédits du quotidien lors de la crue exceptionnelle de la Seine de 1910.",
-   "venue": "",
-   "address": "75004",
-   "start": "2026-11-03T00:00:00.000Z",
-   "end": "2026-12-15T23:59:59.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/10/23/huge-029ad5adacea611a892bf7989fbcdcf9.png",
-   "price": "",
-   "free": true,
-   "url": "https://www.paris.fr/evenements/exposition-1910-et-soudain-paris-fut-sous-l-eau-126499"
-  },
   {
    "id": "127950",
    "title": "Exposition « Remember me » à la Bourse de Commerce",
    "teaser": "Une grande exposition collective de photos à découvrir à l'occasion du bicentenaire de l'art de la photographie.",
-   "venue": "Bourse du commerce",
+   "venue": "Bourse de Commerce — Pinault Collection",
    "address": "2 place de Viarmes 75002 Paris",
    "start": "2026-12-16T14:15:00.000Z",
    "end": "2026-12-16T16:15:00.000Z",
@@ -78,32 +26,6 @@
    "price": "",
    "free": true,
    "url": "https://www.paris.fr/evenements/p-39-de-nina-wakeford-a-la-cite-internationale-des-arts-126203"
-  },
-  {
-   "id": "128638",
-   "title": "Un marché de Noël artistique à la piscine Thérèse et Jeanne Brûlé",
-   "teaser": "Le mercredi 16 décembre 2026, de 13h30 à 20h, la piscine Thérèse et Jeanne Brûlé vous invite à découvrir son marché de Noël. Une occasion originale de dénicher des cadeaux uniques, de découvrir des créations artistiques et de partager un moment convivial à l’approche des fêtes.",
-   "venue": "Piscine Thérèse et Jeanne Brulé",
-   "address": "1, place Edith Thomas 75014 Paris",
-   "start": "2026-12-16T13:30:00.000Z",
-   "end": "2026-12-16T20:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/12/01/huge-79ad09332d8693eca7d50cb793d8b2ed.png",
-   "price": "",
-   "free": true,
-   "url": "https://www.paris.fr/evenements/un-marche-de-noel-artistique-a-la-piscine-therese-et-jeanne-brule-128638"
-  },
-  {
-   "id": "126426",
-   "title": "\"Totalement composite\", une exposition de Sara Domenach et l'Association Parcours",
-   "teaser": "Du 16 novembre au 15 décembre, la Ville de Paris, l'association Parcours et l'artiste Sara Domenach souhaitent inviter les Parisiennes et Parisiens à découvrir une société française contemporaine, diverse et plurielle, et à ouvrir un dialogue entre patrimoine, institutions et société multiculturelle.",
-   "venue": "Sur les façades de la Caserne Napoléon",
-   "address": "4, rue de Lobau 75004 Paris",
-   "start": "2026-11-16T00:00:00.000Z",
-   "end": "2026-12-16T23:59:59.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/10/22/huge-40c3af9cc522149ae913c7f6ad3217f3.jpg",
-   "price": "",
-   "free": true,
-   "url": "https://www.paris.fr/evenements/totalement-composite-une-exposition-de-sara-domenach-et-l-association-parcours-126426"
   },
   {
    "id": "128790",
@@ -145,32 +67,6 @@
    "url": "https://www.paris.fr/evenements/projection-du-film-funny-face-de-stanley-donen-en-vostfr-128923"
   },
   {
-   "id": "117592",
-   "title": "Conférence autour de l'exposition \"Andy Warhol. La ligne et l'image\" LSF/FR.",
-   "teaser": "Présentation de l'exposition du Musée du Luxembourg \"Andy Warhol. La ligne et l'image\" par Emilie Baracco, guide conférencière du musée.",
-   "venue": "Bibliothèque André Malraux",
-   "address": "112 rue de Rennes 75006 Paris",
-   "start": "2026-12-17T19:00:00.000Z",
-   "end": "2026-12-17T21:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/09/02/huge-2aee5244f4a26d92c8a5f17f5534e6ad.jpg",
-   "price": "Réservation au 01 45 44 53 85 ou bibliotheque.andre-malraux@paris.fr",
-   "free": true,
-   "url": "https://www.paris.fr/evenements/conference-autour-de-l-exposition-leonora-carrington-en-partenariat-avec-le-musee-du-luxembourg-117592"
-  },
-  {
-   "id": "124973",
-   "title": "Exposition en plein air « Les krâneuses qui tétonnent »",
-   "teaser": "Une autre réalité du cancer du sein, celle de la féminité, du rapport au corps, de l’intimité, de la maternité et de la vie après la maladie.",
-   "venue": "Square Paul Robin",
-   "address": "10 place Hebert 75018 Paris",
-   "start": "2026-10-15T00:00:00.000Z",
-   "end": "2026-12-17T23:59:59.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/09/28/huge-367d66e26c6e79cdda214435ed0cddba.png",
-   "price": "",
-   "free": true,
-   "url": "https://www.paris.fr/evenements/exposition-en-plein-air-les-kraneuses-qui-tetonnent-124973"
-  },
-  {
    "id": "128835",
    "title": "Noir Vivant",
    "teaser": "une exploration dense et plurielle de la couleur noire.",
@@ -210,32 +106,6 @@
    "url": "https://www.paris.fr/evenements/musee-des-egouts-visites-nocturnes-a-la-lampe-a-carbure-127228"
   },
   {
-   "id": "127636",
-   "title": "Réalisation d'une exposition sur les victimes collatérales des violences conjugales",
-   "teaser": "Dans le cadre de la semaine de lutte contre les violences faites aux femmes, un groupe de mères va créer une exposition sur les victimes collatérales des violences conjugales.",
-   "venue": "Centre socioculturel Maurice Noguès",
-   "address": "1/7 avenue de la Porte de Vanves Centre socioculturel Maurice Noguès 75014 Paris",
-   "start": "2026-11-27T00:00:00.000Z",
-   "end": "2026-12-18T23:59:59.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/10/28/huge-17e435074753d62e8baa26635b6adb91.jpg",
-   "price": "",
-   "free": true,
-   "url": "https://www.paris.fr/evenements/realisation-d-une-exposition-sur-les-victimes-collaterales-des-violences-conjugales-127636"
-  },
-  {
-   "id": "123111",
-   "title": "« Cabaret(s) - Histoire d'une transmission vivante », une exposition photo sur les grilles du square du Temple Elie-Wiesel",
-   "teaser": "L’exposition « Cabaret(s) – Histoire d’une transmission vivante » a pour objectifs de valoriser le cabaret sous toutes ses formes, de démontrer sa capacité à traverser les époques, à transmettre ses savoir-faire, ses imaginaires et ses espaces de liberté, tout en se réinventant sans cesse.",
-   "venue": "Square du Temple - Elie Wiesel",
-   "address": "64, rue de Bretagne 75003 Paris",
-   "start": "2026-09-22T00:00:00.000Z",
-   "end": "2026-12-18T23:59:59.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/09/03/huge-79efb5c1687df0ef38610507b3bac7a9.jpg",
-   "price": "Entrée libre",
-   "free": true,
-   "url": "https://www.paris.fr/evenements/cabaret-s-histoire-d-une-transmission-vivante-exposition-photo-sur-les-grilles-du-square-du-temple-elie-wiese-123111"
-  },
-  {
    "id": "124445",
    "title": "U2 : Une histoire irlandaise",
    "teaser": "À l’occasion du 50e anniversaire du légendaire groupe, le CCI est heureux d’accueillir dans sa cour l'exposition de photographies U2 : Une histoire irlandaise, organisée conjointement par Tourisme Irlandais et Paris Match.",
@@ -273,45 +143,6 @@
    "price": "Achetez vos billets sur la billetterie en ligne de Paris Musées",
    "free": false,
    "url": "https://www.paris.fr/evenements/a-chacun-son-style-atelier-de-modelage-en-famille-autour-de-l-exposition-l-etoffe-de-l-artiste-125438"
-  },
-  {
-   "id": "125496",
-   "title": "200 LUX EXPO",
-   "teaser": "Après une première exposition en 2024, le Réseau LUX propose pour la deuxième fois, à l'occasion du Bicentenaire de la Photographie une exposition collective réunissant ses 33 festivals et foires de photographie membres.",
-   "venue": "Maison des Arts, scène nationnale de Créteil",
-   "address": "1 place Salvador Allende 94000 Créteil",
-   "start": "2026-09-19T12:00:00.000Z",
-   "end": "2026-12-19T18:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/10/06/huge-c5e070c78734bbf760bddcedd2c22b75.jpg",
-   "price": "La visite de l'exposition est en accès libre. Des visites guidées sont organisées le samedi, sur réservation gratuite.",
-   "free": true,
-   "url": "https://www.paris.fr/evenements/200-lux-expo-125496"
-  },
-  {
-   "id": "127333",
-   "title": "EXPOSITION : Grand Shanghai / Grand Paris : deux métropoles fluviales",
-   "teaser": "À l’ENSA Paris-Belleville, une exposition gratuite met en miroir Paris et Shanghai pour explorer les liens entre fleuves, nature et ville dense, du 3 au 19 décembre 2026.",
-   "venue": "École Nationale Supérieure d'Architecture de Paris-Belleville",
-   "address": "60 Boulevard de la Villette 75019 Paris",
-   "start": "2026-12-03T08:30:00.000Z",
-   "end": "2026-12-19T18:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/11/09/huge-c3d3615763807b451d91d79914d94339.jpg",
-   "price": "Entrée libre, sans réservation. Dernier accès à 21h30 du lundi au vendredi et à 17h le samedi. Vernissage le jeudi 3 décembre à 18h30.",
-   "free": true,
-   "url": "https://www.paris.fr/evenements/exposition-grand-shanghai-grand-paris-deux-metropoles-fluviales-127333"
-  },
-  {
-   "id": "128661",
-   "title": "Fenua, rêveries polynésiennes",
-   "teaser": "Dans l'Éphémère Galerie de Comptoir des Voyages, rue Saint-Victor à Paris, l’artiste Anne Steinlein expose Fenua, rêveries polynésiennes. En tahitien, le fenua désigne la terre, le pays auquel on appartient et que les Polynésiens portent profondément en eux. Un lien intime que la peintre voyageuse a, elle aussi, tissé avec la Polynésie, en s’imprégnant de ses paysages et de ses couleurs au fil de ses voyages d’île en île. En attendant de naviguer à nouveau entre motus et lagons, elle nous livre une ode à la beauté des lieux et à ces terres qui font battre son cœur.",
-   "venue": "",
-   "address": "",
-   "start": "2026-12-09T18:00:00.000Z",
-   "end": "2026-12-19T18:30:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/12/02/huge-4e6044968f40cd9d5e8d7f1a2d7e7fe1.jpg",
-   "price": "",
-   "free": true,
-   "url": "https://www.paris.fr/evenements/fenua-reveries-polynesiennes-128661"
   },
   {
    "id": "128582",
@@ -392,32 +223,6 @@
    "url": "https://www.paris.fr/evenements/legacy-exposition-photographique-internationale-128544"
   },
   {
-   "id": "114754",
-   "title": "Exposition les imprimés du cinéma - Vidocq, Fantômas, James Bond et autres univers transmédiatiques",
-   "teaser": "La BiLiPo expose une partie de ses collections autour des imprimés du cinéma : affiches, ciné-romans, fascicules…",
-   "venue": "Bibliothèque des littératures policières (BiLiPo)",
-   "address": "48 rue Cardinal Lemoine 75005 Paris",
-   "start": "2026-09-19T00:00:00.000Z",
-   "end": "2026-12-19T23:59:59.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/06/20/huge-a65a4e74b75fa0c8a4990929dadd2b70.png",
-   "price": "",
-   "free": true,
-   "url": "https://www.paris.fr/evenements/exposition-les-imprimes-du-cinema-vidocq-fantomas-james-bond-et-autres-univers-transmediatiques-114754"
-  },
-  {
-   "id": "128237",
-   "title": "ALAN - « Espaces imaginaires »",
-   "teaser": "Le STUDIO 53 présente « Espaces imaginaires », une exposition d’ALAN.",
-   "venue": "STUDIO 53",
-   "address": "53 rue Sadi Carnot 92170 Vanves",
-   "start": "2026-12-04T00:00:00.000Z",
-   "end": "2026-12-19T23:59:59.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/11/25/huge-04a440c2e581859fa576fdda4392e91e.png",
-   "price": "",
-   "free": true,
-   "url": "https://www.paris.fr/evenements/alan-espaces-imaginaires-128237"
-  },
-  {
    "id": "117993",
    "title": "[In]imaginable, Introduction au Lowbrow et au Pop Surréalisme",
    "teaser": "Avec [IN]IMAGINABLE, Fluctuart propose une immersion dans les imaginaires issus du lowbrow et du pop surréalisme. Pensée comme une introduction accessible à ces mouvements artistiques, l’exposition retrace leurs origines, leurs influences et leurs prolongements contemporains à travers une sélection d’œuvres, d’objets cultes et d’installations in situ.",
@@ -470,32 +275,6 @@
    "url": "https://www.paris.fr/evenements/robert-capa-photographe-de-guerre-106878"
   },
   {
-   "id": "127147",
-   "title": "Lubaina Himid et Magda Stawarska, Attendre ensemble",
-   "teaser": "Exposition monumentale de Lubaina Himid avec Magda Stawarska à la Chapelle Saint-Louis de la Salpêtrière.",
-   "venue": "APHP Sorbonne Université Chapelle Saint-Louis Hôpital Pitié-Salpêtrière",
-   "address": "47-83 Boulevard de l'hôpital 75013 Paris",
-   "start": "2026-11-06T13:00:00.000Z",
-   "end": "2026-12-20T19:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/11/05/huge-ae2feebe09f148a453f1503f8a9c9dab.jpg",
-   "price": "",
-   "free": true,
-   "url": "https://www.paris.fr/evenements/lubaina-himid-et-magda-stawarska-attendre-ensemble-127147"
-  },
-  {
-   "id": "127146",
-   "title": "Festival d'Automne : 55 ans d’affiches",
-   "teaser": "Rétrospective de 55 ans d'affiches du Festival d'Automne par les artistes visuels invités.",
-   "venue": "APHP Sorbonne Université Chapelle Saint-Louis Hôpital Pitié-Salpêtrière",
-   "address": "47-83 Boulevard de l'hôpital 75013 Paris",
-   "start": "2026-11-06T13:00:00.000Z",
-   "end": "2026-12-20T19:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/11/09/huge-86e4af6112f8bc8e96ad12f18cb6fdff.jpg",
-   "price": "Accès à la Chapelle par le square Marie-Curie au 45 boulevard de l’Hôpital, entrée piétons secteur Salpêtrière.",
-   "free": true,
-   "url": "https://www.paris.fr/evenements/festival-d-automne-55-ans-d-affiches-127146"
-  },
-  {
    "id": "128862",
    "title": "Expo de Noël, galerie paul*13 : 13 artistes et créateurs",
    "teaser": "Peinture, céramique, bijoux, cartes pop-up, photo, papeterie, sérigraphie…",
@@ -522,19 +301,6 @@
    "url": "https://www.paris.fr/evenements/comme-des-singes-128917"
   },
   {
-   "id": "126878",
-   "title": "Teenage Dream",
-   "teaser": "Présentée du 16 octobre au 20 décembre à Quai de la Photo, l’exposition Teenage Dream rassemble une sélection de photographies anonymes exposées dans l’ensemble du centre d’art sous de multiples formats.",
-   "venue": "Quai de la Photo",
-   "address": "9 port de la Gare 75013 Paris",
-   "start": "2026-10-16T13:00:00.000Z",
-   "end": "2026-12-21T02:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/10/30/huge-38088363ba637cb0a0451972993e2223.jpg",
-   "price": "",
-   "free": true,
-   "url": "https://www.paris.fr/evenements/teenage-dream-126878"
-  },
-  {
    "id": "126918",
    "title": "Un été sans fin — Exposition de Matthieu Bourgade",
    "teaser": "L’Atelier Severo présente « Un été sans fin », une exposition de peinture figurative de l'artiste peintre contemporain Matthieu Bourgade : des paysages peints en plein air, face au motif, ces deux dernières années.",
@@ -546,32 +312,6 @@
    "price": "",
    "free": true,
    "url": "https://www.paris.fr/evenements/un-ete-sans-fin-exposition-de-matthieu-bourgade-126918"
-  },
-  {
-   "id": "112764",
-   "title": "« LANCEL, Toujours », 150 ANS D'HISTOIRE À PORTÉ DE MAIN",
-   "teaser": "« LANCEL, Toujours » - 150 ANS D'HISTOIRE À PORTÉ DE MAIN. Une exposition anniversaire, comme un voyage dans le temps.",
-   "venue": "LANCEL",
-   "address": "8, place de l'Opéra 75009 Paris",
-   "start": "2026-06-04T11:00:00.000Z",
-   "end": "2026-12-23T17:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/05/29/huge-25ef782e6e7b9cc959d848e5c65af58d.jpg",
-   "price": "",
-   "free": true,
-   "url": "https://www.paris.fr/evenements/lancel-toujours-150-ans-d-histoire-a-porte-de-main-une-exposition-anniversaire-comme-un-voyage-dans-le-temps-112764"
-  },
-  {
-   "id": "123185",
-   "title": "Des photographies aux Archives : pour quoi faire ?",
-   "teaser": "Exposition gratuite présentée aux Archives de Paris dans le cadre du bicentenaire de la photographie",
-   "venue": "Hall des Archives de Paris",
-   "address": "18 boulevard Sérurier 75019 Paris",
-   "start": "2026-09-17T14:30:00.000Z",
-   "end": "2026-12-23T17:30:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/09/04/huge-1ee51e45dedf509c40002aa20de36484.jpg",
-   "price": "",
-   "free": true,
-   "url": "https://www.paris.fr/evenements/des-photographies-aux-archives-pour-quoi-faire-123185"
   },
   {
    "id": "127234",
@@ -590,7 +330,7 @@
    "id": "127520",
    "title": "Là où le sol pousse",
    "teaser": "Une exploration artistique et sensorielle du monde des sols par Anaïs Tondeur et ses invités.",
-   "venue": "261 blvd Raspail - Ancienne fondation Cartier",
+   "venue": "Ancienne Fondation Cartier",
    "address": "261 boulevard Raspail 75014 Paris",
    "start": "2026-11-25T11:00:00.000Z",
    "end": "2026-12-23T19:00:00.000Z",
@@ -598,19 +338,6 @@
    "price": "Tarifs Tarif normal : 9,50 € Tarif réduit : 5 euros Moins de 12 ans : Gratuit",
    "free": false,
    "url": "https://www.paris.fr/evenements/la-ou-le-sol-pousse-127520"
-  },
-  {
-   "id": "128356",
-   "title": "Hokkaido à Paris : œuvres et collection d'hiver d'ARC+",
-   "teaser": "Le collectif associatif ARC+ présente des œuvres et une collection d'hiver nées d'un voyage à Hokkaido, au nord du Japon.",
-   "venue": "118 Rue de Turenne",
-   "address": "118 Rue de Turenne 75003 Paris",
-   "start": "2026-12-21T10:00:00.000Z",
-   "end": "2026-12-23T20:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/11/26/huge-e39b1de1e830456e1e9c28178a1d8a87.jpg",
-   "price": "",
-   "free": true,
-   "url": "https://www.paris.fr/evenements/hokkaido-a-paris-oeuvres-et-collection-d-hiver-d-arc-128356"
   },
   {
    "id": "125434",
@@ -665,19 +392,6 @@
    "url": "https://www.paris.fr/evenements/chris-lovasoa-kauffmann-mammoth-steps-125776"
   },
   {
-   "id": "86111",
-   "title": "(Re)découvrez les musées de la Ville de Paris en famille !",
-   "teaser": "Rendez-vous chaque mois dans un des musées de la Ville de Paris pour un week-end festif et gratuit spécialement dédié au public familial.",
-   "venue": "",
-   "address": "",
-   "start": "2026-01-24T00:00:00.000Z",
-   "end": "2026-12-25T23:59:59.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2025/12/01/huge-ae28802342fa5e76516f023c01128ec3.png",
-   "price": "Modalités de réservations détaillées en fonction des lieux.",
-   "free": true,
-   "url": "https://www.paris.fr/evenements/re-decouvrez-les-musees-de-la-ville-de-paris-en-famille-86111"
-  },
-  {
    "id": "125424",
    "title": "Ma toque d'atelier : atelier textile en famille autour de l'exposition « L’étoffe de l’artiste »",
    "teaser": "Après une découverte de l'exposition « L’étoffe de l’artiste », cousez à la main votre faluche d'artiste !",
@@ -691,36 +405,10 @@
    "url": "https://www.paris.fr/evenements/ma-toque-d-atelier-atelier-textile-en-famille-autour-de-l-exposition-l-etoffe-de-l-artiste-125424"
   },
   {
-   "id": "124520",
-   "title": "Marché de Noël Notre Dame",
-   "teaser": "Marché de Noël traditionnel avec exposants et artisans français.",
-   "venue": "Square René Viviani",
-   "address": "2 rue du Fouarre 75005 Paris",
-   "start": "2026-11-26T10:00:00.000Z",
-   "end": "2026-12-27T20:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/09/21/huge-cf86740db8790a32ac3c23a3dcf10fe5.jpeg",
-   "price": "",
-   "free": true,
-   "url": "https://www.paris.fr/evenements/marche-de-noel-notre-dame-124520"
-  },
-  {
-   "id": "123252",
-   "title": "Quinzaine de l'accessibilité et de l'inclusion : exposition \"ce corps qui échappe\" de Hélène Mastrandréas",
-   "teaser": "L'exposition « Ce corps qui échappe » présente une série photographique qui montre le handicap invisible.",
-   "venue": "Mairie de Paris Centre",
-   "address": "2 rue Eugene Spuller 75003 Paris",
-   "start": "2026-09-16T01:00:00.000Z",
-   "end": "2026-12-27T23:59:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/09/07/huge-982546b83f722a2682ae0fedf7e2bf4c.jpg",
-   "price": "7J/7 24H/24",
-   "free": true,
-   "url": "https://www.paris.fr/evenements/quinzaine-de-l-accessibilite-et-de-l-inclusion-exposition-ce-corps-qui-echappe-de-helene-mastrandreas-123252"
-  },
-  {
    "id": "128885",
    "title": "Visite matinale Penn et Depardon",
    "teaser": "Avant l’ouverture du musée au public, cette visite matinale invite à parcourir deux univers photographiques singuliers, celui d’Irving Penn, avec « Le monde selon Penn », et de Raymond Depardon, à travers sa série « La France ».",
-   "venue": "Bourse de commerce - Pinault Collection",
+   "venue": "Bourse de Commerce — Pinault Collection",
    "address": "2, rue de Viarmes 75001 Paris",
    "start": "2026-12-12T10:00:00.000Z",
    "end": "2026-12-28T11:00:00.000Z",
@@ -769,19 +457,6 @@
    "url": "https://www.paris.fr/evenements/broderie-simultanee-atelier-textile-en-famille-autour-de-l-exposition-l-etoffe-de-l-artiste-125421"
   },
   {
-   "id": "124102",
-   "title": "Expo Photos : La fièvre du samedi soir à la MDPH de Paris",
-   "teaser": "Et si la fête était aussi un espace de liberté et de rencontres pour les jeunes adultes handicapés ? Jusqu’à fin octobre, les photographies de Patricia Lecomte s'exposent sur les murs de la MDPH de Paris pour témoigner de l’énergie et de la convivialité des soirées organisées par l’association HandinamiK.",
-   "venue": "MDPH",
-   "address": "69 rue de la Victoire 75009 Paris",
-   "start": "2026-09-01T10:00:00.000Z",
-   "end": "2026-12-30T16:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/09/18/huge-d5eef8583b9c4bb91a93a622306acc10.jpg",
-   "price": "",
-   "free": true,
-   "url": "https://www.paris.fr/evenements/expo-photos-la-fievre-du-samedi-soir-a-la-mdph-de-paris-124102"
-  },
-  {
    "id": "125432",
    "title": "Visites guidées de l'exposition « L’étoffe de l’artiste »",
    "teaser": "Une visite à la découverte de l'exposition temporaire « L’étoffe de l’artiste » au musée Bourdelle",
@@ -808,32 +483,6 @@
    "url": "https://www.paris.fr/evenements/pierre-et-gilles-rose-pour-toi-rose-pour-moi-126879"
   },
   {
-   "id": "99418",
-   "title": "Exposition : Les comédiennes des passerelles",
-   "teaser": "Le Comité d’histoire de la Ville de Paris et la mairie du 10e arrondissement mettent à l’honneur les neuf célèbres femmes qui ont récemment donné leurs noms aux passerelles du canal Saint-Martin. Venez à leur rencontre !",
-   "venue": "Canal Saint-Martin",
-   "address": "Quai de Valmy au niveau de la rue de Lancry 75010 Paris",
-   "start": "2025-10-28T00:00:00.000Z",
-   "end": "2026-12-30T23:59:59.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2025/10/16/huge-3ce8e8437a5e1b73b95afea107e0b17d.jpg",
-   "price": "",
-   "free": true,
-   "url": "https://www.paris.fr/evenements/exposition-les-comediennes-des-passerelles-99418"
-  },
-  {
-   "id": "128304",
-   "title": "Exposition des illustrations du conte «six et léo, une amitié incorrigible»",
-   "teaser": "Venez découvrir un conte créé et illustré par les résidents de l'EHPAD Grenelle !",
-   "venue": "Ehpad Grenelle",
-   "address": "57 Rue Violet 75015 Paris",
-   "start": "2026-11-03T11:00:00.000Z",
-   "end": "2026-12-31T18:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/11/25/huge-c97fd76c11168db40faa66962d2d329c.png",
-   "price": "",
-   "free": true,
-   "url": "https://www.paris.fr/evenements/exposition-des-illustrations-du-conte-six-et-leo-une-amitie-incorrigible-128304"
-  },
-  {
    "id": "109297",
    "title": "Admirez les tous ! Une exposition hommage à Pokémon",
    "teaser": "Quel meilleur endroit que le Musée en Herbe — lieu ludique, joyeux et intergénérationnel — pour célébrer les 30 ans de Pokémon ?",
@@ -850,7 +499,7 @@
    "id": "117725",
    "title": "The History of Tears",
    "teaser": "Pinault Collection présente dans la Rotonde et les vingt-quatre vitrines de la Bourse de Commerce une exposition de l'artiste américaine Barbara Kruger, « The History of Tears ».",
-   "venue": "Bourse de commerce - Pinault Collection",
+   "venue": "Bourse de Commerce — Pinault Collection",
    "address": "2, rue de Viarmes 75001 Paris",
    "start": "2026-10-07T12:00:00.000Z",
    "end": "2026-12-31T19:00:00.000Z",
@@ -858,84 +507,6 @@
    "price": "De 10 à 15 euros.",
    "free": false,
    "url": "https://www.paris.fr/evenements/the-history-of-tears-117725"
-  },
-  {
-   "id": "128314",
-   "title": "Exposition Vanecha Roudbaraki",
-   "teaser": "En quête de lumière - un voyage intérieur.",
-   "venue": "Librairie Perse en Poche (Naakojaa Utopiran)",
-   "address": "11 Rue Edmond Roger, 75015 Paris 75015 Paris",
-   "start": "2026-11-27T09:30:00.000Z",
-   "end": "2026-12-31T19:30:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/11/25/huge-f6db5efc4d7a006cc01d196d29e8d02d.jpg",
-   "price": "",
-   "free": true,
-   "url": "https://www.paris.fr/evenements/exposition-vanecha-roudbaraki-128314"
-  },
-  {
-   "id": "128086",
-   "title": "Exposition «Voyage en pays inconnu» de Francis Lacombe au Centre Paris Anim' Maurice Ravel",
-   "teaser": "Du 30 novembre au 31 décembre, la galerie du CPA Maurice Ravel accueille l'exposition Voyage en pays inconnu de Francis Lacombe. Une invitation à ralentir et à explorer le merveilleux.",
-   "venue": "Centre Paris Anim' Maurice Ravel",
-   "address": "6 avenue Maurice Ravel 75012 Paris",
-   "start": "2026-11-30T09:00:00.000Z",
-   "end": "2026-12-31T21:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/11/24/huge-14551f100d6bfe6bb1beafaa5e6228f6.jpg",
-   "price": "",
-   "free": true,
-   "url": "https://www.paris.fr/evenements/exposition-voyage-en-pays-inconnu-de-francis-lacombe-au-centre-paris-anim-maurice-ravel-128086"
-  },
-  {
-   "id": "109911",
-   "title": "Le premier génocide du XXe siècle : Herero et Nama dans le Sud-Ouest africain allemand, 1904-1908",
-   "teaser": "Une expo à découvrir au Mémorial de la Shoah.",
-   "venue": "Mémorial de la Shoah",
-   "address": "17 rue Geoffroy l'Asnier 75004 Paris",
-   "start": "2026-04-29T00:00:00.000Z",
-   "end": "2026-12-31T23:59:59.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/04/14/huge-e2551a2c0010cae3a223b93cd16ed3f7.png",
-   "price": "",
-   "free": true,
-   "url": "https://www.paris.fr/evenements/le-premier-genocide-du-xxe-siecle-herero-et-nama-dans-le-sud-ouest-africain-allemand-1904-1908-109911"
-  },
-  {
-   "id": "124394",
-   "title": "L'exposition Crottes de bêtes !",
-   "teaser": "Venez découvrir le travail d'Emilie Vanvolsem, illustratrice aux éditions du Ricochet",
-   "venue": "Bibliothèque Drouot",
-   "address": "11 rue Drouot 75009 Paris",
-   "start": "2026-12-01T00:00:00.000Z",
-   "end": "2026-12-31T23:59:59.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/09/19/huge-ec5219012037c3286c69c7645a6b4442.jpg",
-   "price": "",
-   "free": true,
-   "url": "https://www.paris.fr/evenements/l-exposition-crottes-de-betes-124394"
-  },
-  {
-   "id": "117593",
-   "title": "\"Bon appétit les animaux !\" un album des éditions du Ricochet",
-   "teaser": "une exposition de planches de l'album de Capucine Mazille dans le cadre du temps fort \"Manger, être mangé\"",
-   "venue": "Bibliothèque André Malraux",
-   "address": "112 rue de Rennes 75006 Paris",
-   "start": "2026-11-04T00:00:00.000Z",
-   "end": "2026-12-31T23:59:59.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/09/01/huge-fd228822bcabddbae26241e0ec07924e.jpg",
-   "price": "Tout public à partir de 4 ans. Entrée libre. 3 ème étage.",
-   "free": true,
-   "url": "https://www.paris.fr/evenements/exposition-les-vetements-d-armand-et-de-la-princesse-coquette-117593"
-  },
-  {
-   "id": "128098",
-   "title": "Partout et nulle part : exposition photographique",
-   "teaser": "Dans le cadre de la Journée internationale pour l’élimination des violences faites aux femmes et jusqu'à la fin de l'année, l'Agence MYOP et la Mairie du 18ème investissent le pont Marcadet et proposent une exposition de Zen Lefort sur les lieux de féminicides.",
-   "venue": "Pont Marcadet",
-   "address": "22 Rue Ordener 75018 Paris",
-   "start": "2026-11-25T00:00:00.000Z",
-   "end": "2026-12-31T23:59:59.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/11/24/huge-22ff19bbb12b8b7f72252d0ee41393a6.png",
-   "price": "",
-   "free": true,
-   "url": "https://www.paris.fr/evenements/partout-et-nulle-part-exposition-photographique-128098"
   },
   {
    "id": "124878",
@@ -951,19 +522,6 @@
    "url": "https://www.paris.fr/evenements/mon-petit-carnavalet-124878"
   },
   {
-   "id": "126117",
-   "title": "Original du mois | Exposition : Le petit chaperon rouge",
-   "teaser": "Dans le cadre du temps fort des bibliothèques de la ville de Paris \"Manger, être mangé\", découvrez des illustrations originales de Gerda Muller et une sélection de livres issus des collections du fonds patrimonial Heure Joyeuse de la médiathèque Françoise Sagan.",
-   "venue": "Bibliothèque L'Heure joyeuse",
-   "address": "6-12 rue des Prêtres Saint-Séverin 75005 Paris",
-   "start": "2026-11-17T00:00:00.000Z",
-   "end": "2026-12-31T23:59:59.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/10/14/huge-3a7bd42502bd95656a17e8142c15c02c.png",
-   "price": "",
-   "free": true,
-   "url": "https://www.paris.fr/evenements/original-du-mois-exposition-le-petit-chaperon-rouge-126117"
-  },
-  {
    "id": "51551",
    "title": "L'exposition permanente du musée Banksy sur le plus mystérieux des graffeurs",
    "teaser": "Toute l'année, le musée Banksy vous emmène dans un voyage enchanteur avec Banksy, le maître des rues qui est devenu un artiste de renommée mondiale.",
@@ -975,45 +533,6 @@
    "price": "L'exposition permanente est accessible tous les jours.",
    "free": false,
    "url": "https://www.paris.fr/evenements/l-exposition-permanente-du-musee-banksy-sur-le-plus-mysterieux-des-graffeurs-51551"
-  },
-  {
-   "id": "104239",
-   "title": "Paris-Roma : et si on célébrait les 70 ans du jumelage ?",
-   "teaser": "Le feu d'artifice du 31 décembre 2025, sur l'Arc de Triomphe l'avait dévoilé… En 2026, Paris et Rome souffleront les 70 bougies de leur jumelage unique au monde. Zoom sur les temps forts programmés.",
-   "venue": "",
-   "address": "",
-   "start": "2026-01-29T00:00:00.000Z",
-   "end": "2026-12-31T23:59:59.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/01/19/huge-55df6de10816e6c3cf6eb711500ae4e9.jpg",
-   "price": "",
-   "free": true,
-   "url": "https://www.paris.fr/evenements/paris-rome-et-si-on-celebrait-les-70-ans-du-jumelage-104239"
-  },
-  {
-   "id": "126437",
-   "title": "André Malraux : le programme à l'occasion du cinquantenaire de sa disparition",
-   "teaser": "Exposition, conférences, spectacle de danse : Paris rend hommage à André Malraux (1901-1976), à l’occasion du cinquantenaire de sa disparition.",
-   "venue": "",
-   "address": "",
-   "start": "2026-10-01T00:00:00.000Z",
-   "end": "2026-12-31T23:59:59.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/10/22/huge-cb4e10497b59f50e827ebef77ec22368.jpg",
-   "price": "Découvrez les modalités d'accès de chaque événement en cliquant dessus.",
-   "free": true,
-   "url": "https://www.paris.fr/evenements/andre-malraux-le-programme-a-l-occasion-du-cinquantenaire-de-sa-disparition-126437"
-  },
-  {
-   "id": "127173",
-   "title": "Avec une légère intimité : Madeleine Malraux, pianiste",
-   "teaser": "Une exposition à partir du livre éponyme de Céline Malraux. Visite commentée samedi 14 novembre à 14h30, sur inscription.",
-   "venue": "Bibliothèque André Malraux",
-   "address": "112 rue de Rennes 75006 Paris",
-   "start": "2026-10-01T00:00:00.000Z",
-   "end": "2026-12-31T23:59:59.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/06/27/huge-f6e027218a41f5e54f1e4a1855feabf2.jpg",
-   "price": "Entrée libre. 4 e étage. Visite commentée, sur inscription.",
-   "free": true,
-   "url": "https://www.paris.fr/evenements/avec-une-legere-intimite-madeleine-malraux-pianiste-127173"
   },
   {
    "id": "124565",
@@ -1029,19 +548,6 @@
    "url": "https://www.paris.fr/evenements/planete-ocean-immersion-vers-les-profondeurs-a-l-atelier-des-lumieres-124565"
   },
   {
-   "id": "125521",
-   "title": "En compagnie de Senghor",
-   "teaser": "Exposition autour de Léopold Sédar Senghor - du 13 octobre au 31 décembre dans l'espace adulte de la bibliothèque accès libre",
-   "venue": "Bibliothèque des Batignolles",
-   "address": "18, rue des Batignolles 75017 Paris",
-   "start": "2026-10-13T00:00:00.000Z",
-   "end": "2026-12-31T23:59:59.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/10/06/huge-5136a6ec8404164e0e0f1cf4605b3ab5.png",
-   "price": "",
-   "free": true,
-   "url": "https://www.paris.fr/evenements/en-compagnie-de-senghor-125521"
-  },
-  {
    "id": "126331",
    "title": "Balade en mer",
    "teaser": "Laissez-vous guider jusqu'au bord de mer, en compagnie d'un·e médiateur·trice !",
@@ -1055,32 +561,6 @@
    "url": "https://www.paris.fr/evenements/balade-en-mer-126331"
   },
   {
-   "id": "126213",
-   "title": "Toits émois : exposition de Patricia Béglet",
-   "teaser": "\"La fenêtre est au cœur de ma peinture, seuil fragile entre mon monde intérieur et l’agitation de la ville. Elle est à la fois ouverture et frontière, lieu d’observation et espace de rêverie….",
-   "venue": "Bibliothèque Louise Walser-Gaillard",
-   "address": "26, rue Chaptal 75009 Paris",
-   "start": "2026-11-10T13:00:00.000Z",
-   "end": "2027-01-02T18:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/10/16/huge-f5fca12f00ea9aa9cc8114c0d884efc4.jpg",
-   "price": "",
-   "free": true,
-   "url": "https://www.paris.fr/evenements/toits-emois-exposition-126213"
-  },
-  {
-   "id": "128005",
-   "title": "Expo : Crèches du monde",
-   "teaser": "Les Missions Etrangères de Paris exposent plus de 75 crèches.",
-   "venue": "M128 - Missions Etrangères de Paris",
-   "address": "128 rue du Bac 75007 Paris",
-   "start": "2026-12-01T10:00:00.000Z",
-   "end": "2027-01-02T18:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/11/23/huge-63b6bcff25f3f37d5bffef774c245f05.jpg",
-   "price": "",
-   "free": true,
-   "url": "https://www.paris.fr/evenements/expo-creches-du-monde-128005"
-  },
-  {
    "id": "128817",
    "title": "Exposition Juanjo Guarnido - « Le Dernier Croque-Mitaine »",
    "teaser": "La Galerie 9e Art expose en cette fin d’année des œuvres (dont certaines font plus d'un mètre) de l’album « Le Dernier Croque-Mitaine », un projet original mêlant narration, illustration et composition musicale.",
@@ -1092,32 +572,6 @@
    "price": "",
    "free": true,
    "url": "https://www.paris.fr/evenements/exposition-juanjo-guarnido-le-dernier-croque-mitaine-128817"
-  },
-  {
-   "id": "127961",
-   "title": "Manger, être mangé – Exposition jeunesse à la bibliothèque Hergé",
-   "teaser": "À travers une sélection d'affiches, de dessins, d'illustrations et de livres issus des collections patrimoniales de l'Heure Joyeuse, l'exposition propose un parcours surprenant au cœur des histoires qui nourrissent l'imaginaire des petits et des grands.",
-   "venue": "Bibliothèque Hergé",
-   "address": "2 rue du Département 75019 Paris",
-   "start": "2026-11-28T00:00:00.000Z",
-   "end": "2027-01-02T23:59:59.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/11/25/huge-389b9e3830e02d433e926676e386506e.png",
-   "price": "",
-   "free": true,
-   "url": "https://www.paris.fr/evenements/manger-etre-mange-exposition-jeunesse-a-la-bibliotheque-herge-127961"
-  },
-  {
-   "id": "124263",
-   "title": "Festival Close-up : exposition La beauté mortelle des cinémas / Indian Travellings",
-   "teaser": "Simon Edelstein est photographe, il parcourt le monde depuis 2006 à la recherche des cinémas anciens. Quelque 150 000 images témoignent de cette (en)quête insatiable et amoureuse, entre ravissement et nostalgie.",
-   "venue": "Médiathèque Marguerite Duras",
-   "address": "115, rue de Bagnolet 75020 Paris",
-   "start": "2026-10-10T00:00:00.000Z",
-   "end": "2027-01-02T23:59:59.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/09/30/huge-958f5badc05442d365c2b1966114185f.png",
-   "price": "",
-   "free": true,
-   "url": "https://www.paris.fr/evenements/festival-close-up-exposition-la-beaute-mortelle-des-cinemas-indian-travellings-124263"
   },
   {
    "id": "117757",
@@ -1354,19 +808,6 @@
    "url": "https://www.paris.fr/evenements/tenter-l-art-pour-soigner-a-l-hopital-psychiatrique-de-blida-joinville-dans-les-annees-1960-117997"
   },
   {
-   "id": "113112",
-   "title": "L'Espace entre nous",
-   "teaser": "À l’occasion du Bicentenaire de la naissance de la photographie, LE BAL consacre pour la première fois une exposition à une collection : celle du Wilson Centre for Photography, constituée par Michael et Jane Wilson. À travers cet ensemble rare de 120 tirages, pour la plupart d’époque, l’exposition explore le lien parfois trouble, parfois lumineux, toujours instable, qui unit celui qui photographie à celui qui est photographié.",
-   "venue": "Le BAL",
-   "address": "6, impasse de la Défense 75018 Paris",
-   "start": "2026-06-19T00:00:00.000Z",
-   "end": "2027-01-03T23:59:59.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/06/04/huge-fce3c9cbd25dd5778c8e3383865c0d0c.jpg",
-   "price": "De 0 à 10 euros.",
-   "free": false,
-   "url": "https://www.paris.fr/evenements/l-espace-entre-nous-113112"
-  },
-  {
    "id": "117962",
    "title": "Le savoir en trompe-l’œil. Corée, 18e-20e siècle",
    "teaser": "Une plongée fascinante à la découverte d'un art du trompe-l'oeil en Corée, entre bibliothèques savantes et mondes oniriques !",
@@ -1393,45 +834,6 @@
    "url": "https://www.paris.fr/evenements/portraits-de-famille-117973"
   },
   {
-   "id": "114989",
-   "title": "Lévitation. Mathieu Forget, 10 ans de photographies",
-   "teaser": "Depuis plus d’une décennie, Mathieu Forget poursuit une même recherche : capturer cet instant précis où le corps quitte le sol. Danseur, photographe et directeur artistique, il est à la fois derrière l’objectif et devant lui. Chaque image est le résultat d’une performance réelle. Aucun montage. Aucun trucage. Seulement une fraction de seconde durant laquelle le corps semble suspendu entre chute et élévation.",
-   "venue": "Sur les grilles de la Tour Saint-Jacques",
-   "address": "Face au 88, rue de Rivoli 75004 Paris",
-   "start": "2026-11-16T00:00:00.000Z",
-   "end": "2027-01-04T23:59:59.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/06/26/huge-1d0eda576cd11e970d26bae1398cc395.png",
-   "price": "",
-   "free": true,
-   "url": "https://www.paris.fr/evenements/levitation-mathieu-forget-10-ans-de-photographies-114989"
-  },
-  {
-   "id": "105454",
-   "title": "Exposition « Paris - Rome » à Espace Musées",
-   "teaser": "Exposition mettant en lumière l’histoire du jumelage Paris–Rome à travers les collections du Musée Carnavalet - Histoire de Paris.",
-   "venue": "",
-   "address": "",
-   "start": "2026-06-18T00:00:00.000Z",
-   "end": "2027-01-05T23:59:59.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/01/29/huge-feb1963d77bb73a2d5287e7877c824a1.jpg",
-   "price": "",
-   "free": true,
-   "url": "https://www.paris.fr/evenements/exposition-paris-rome-espace-musees-a-l-aeroport-roissy-charles-de-gaulle-105454"
-  },
-  {
-   "id": "116193",
-   "title": "Exposition : Agatha Christie et le voyage",
-   "teaser": "Pour commémorer les 50 ans de la mort d'Agatha Christie, nous vous proposons une exposition sous le biais du voyage, en collaboration avec les bibliothèques spécialisées de la Ville de Paris.",
-   "venue": "Médiathèque Marguerite Yourcenar",
-   "address": "41, rue d'Alleray 75015 Paris",
-   "start": "2026-11-24T00:00:00.000Z",
-   "end": "2027-01-06T23:59:59.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/10/10/huge-c91629e8c5592dfd0eb380481bdbef8b.jpg",
-   "price": "",
-   "free": true,
-   "url": "https://www.paris.fr/evenements/exposition-agatha-christie-et-le-voyage-116193"
-  },
-  {
    "id": "128930",
    "title": "Le temps d’une image - Rencontre avec Lorraine de Sagazan, autrice et metteuse en scène",
    "teaser": "La MEP poursuit son nouveau cycle de rencontres « Le temps d’une image », proposé chaque premier jeudi du mois. Animé par le journaliste Arnaud Laporte, ce rendez-vous invite une personnalité à choisir une image qui l’accompagne, la trouble ou nourrit son imaginaire, et à en déplier les multiples résonances au cours d’une conversation de quarante-cinq minutes.",
@@ -1443,32 +845,6 @@
    "price": "De 0 à 14 €. La billetterie ouvrira le 14 septembre.",
    "free": false,
    "url": "https://www.paris.fr/evenements/copie-de-le-temps-d-une-image-rencontre-avec-phil-casoar-journaliste-et-auteur-128930"
-  },
-  {
-   "id": "128191",
-   "title": "Exposition \"Manger et être mangé\"",
-   "teaser": "Exposition \"Manger et être mangé\". Accessible aux horaires d'ouverture de la bibliothèque.",
-   "venue": "Bibliothèque Jacqueline Dreyfus-Weill",
-   "address": "6 rue Fessart 75019 Paris",
-   "start": "2026-12-02T00:00:00.000Z",
-   "end": "2027-01-07T23:59:59.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/11/24/huge-f428eeef414e1eb471c1f6c815868233.jpg",
-   "price": "",
-   "free": true,
-   "url": "https://www.paris.fr/evenements/exposition-manger-et-etre-mange-128191"
-  },
-  {
-   "id": "98772",
-   "title": "Aux frontières de l'Imaginaire, exposition collective au Pavillon Vendôme",
-   "teaser": "L’exposition collective Aux frontières de l’Imaginaire réunit sept artistes contemporains autour d’un même thème : la faune et la flore. Sous le commissariat de Marie Deparis-Yafil, installations, photographies, dessins, fresque, sculptures et peintures composent un parcours où la nature se fait onirique et fantastique.",
-   "venue": "Pavillon Vendôme",
-   "address": "2 rue du guichet 92110 Clichy",
-   "start": "2025-10-14T10:00:00.000Z",
-   "end": "2027-01-09T18:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/10/08/huge-39e1c157f23da532dffeeb78786c04ab.jpg",
-   "price": "Réservation obligatoire sur Weezevent https://my.weezevent.com/aux-frontieres-de-limaginaire",
-   "free": true,
-   "url": "https://www.paris.fr/evenements/exposition-l-odyssee-de-lea-de-junior-fritz-jacquet-au-pavillon-vendome-98772"
   },
   {
    "id": "127133",
@@ -1497,19 +873,6 @@
    "url": "https://www.paris.fr/evenements/payram-que-vos-pas-soient-legers-car-vous-marchez-sur-mes-reves-126884"
   },
   {
-   "id": "125975",
-   "title": "Archives des invisibles",
-   "teaser": "KADIST présente Archives des invisibles, un projet de Joana Hadjithomas et Khalil Joreige. Réunissant des cinéastes et des artistes principalement issu·es du pourtour méditerranéen (Maroc, Algérie, Tunisie, Égypte, Liban, Palestine) et de France, ce premier volet, réalisé à l’occasion de la Saison Méditerranée 2026, prend la forme d’une exposition présentée à KADIST Paris du 10 octobre 2026 au 9 janvier 2027, accompagnée d’une programmation de rencontres, de projections et de visites.",
-   "venue": "KADIST",
-   "address": "21, rue des Trois Frères 75018 Paris",
-   "start": "2026-10-10T16:00:00.000Z",
-   "end": "2027-01-09T19:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/10/13/huge-55ae62ebbf223ebead4723f8aad36e54.jpg",
-   "price": "Chaque samedi, KADIST invite le public à (re)découvrir l’exposition Archives des invisibles lors d’une visite guidée menée par l’équipe de médiation.",
-   "free": true,
-   "url": "https://www.paris.fr/evenements/archives-des-invisibles-125975"
-  },
-  {
    "id": "128808",
    "title": "Et si entrer dans une galerie devenait aussi naturel que dans une boutique ?",
    "teaser": "Découvrez notre prochaine exposition, où l’art contemporain devient accessible par son emplacement au cœur de Paris et par des prix plus justes, en direct des artistes. Du 24 décembre au 9 janvier 2027.",
@@ -1523,71 +886,6 @@
    "url": "https://www.paris.fr/evenements/et-si-pousser-la-porte-d-une-galerie-devenait-aussi-naturel-que-pousser-celle-d-une-boutique-128808"
   },
   {
-   "id": "127460",
-   "title": "Exposition «Déchets D'oeuvres 2» du collectif Frères d'ART",
-   "teaser": "Déchets D’oeuvres 2 : L’art de donner une seconde vie aux matières ! Et si nos déchets avaient encore de belles choses à raconter ? Avec Déchets d’œuvres 2, le collectif Frères d’art nous invite à poser un autre regard sur la matière, les objets et ce que nous considérons habituellement comme des rebuts.",
-   "venue": "13 Korner",
-   "address": "25 quai d'ivry 75013 Paris",
-   "start": "2026-11-21T14:00:00.000Z",
-   "end": "2027-01-09T20:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/11/12/huge-6a73789042f9f07698e521fa98ad6bee.png",
-   "price": "",
-   "free": true,
-   "url": "https://www.paris.fr/evenements/exposition-dechets-d-oeuvres-2-du-collectif-freres-d-art-127460"
-  },
-  {
-   "id": "127792",
-   "title": "Exposition Prix Photo Sociale 2026 - Mairie du 10e",
-   "teaser": "Du 27 novembre 2026 au 9 janvier 2027, la Mairie du 10ème arrondissement accueille les photographies des trois lauréats du Prix Photo Sociale 2026. Une exposition qui invite à porter un autre regard sur la précarité, l’exclusion et les parcours de vie fragilisés.",
-   "venue": "Mairie du 10e arrondissement",
-   "address": "72 Rue du Faubourg Saint-Martin 75010 Paris",
-   "start": "2026-11-27T00:00:00.000Z",
-   "end": "2027-01-09T23:59:59.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/11/18/huge-42528760cce2c152b93237f2a638ff68.png",
-   "price": "",
-   "free": true,
-   "url": "https://www.paris.fr/evenements/exposition-prix-photo-sociale-2026-mairie-du-10e-127792"
-  },
-  {
-   "id": "123388",
-   "title": "Cric, Crac, Croc … Corentin ! Une exposition hommage à Philippe Corentin",
-   "teaser": "Une exposition hommage à Philippe Corentin, auteur et illustrateur Jeunesse du 03.11.2026 au 09.01.2027",
-   "venue": "Bibliothèque Germaine Tillion",
-   "address": "6 rue du Commandant Schlœsing 75016 Paris",
-   "start": "2026-11-03T00:00:00.000Z",
-   "end": "2027-01-09T23:59:59.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/09/16/huge-f50a24ec9dd25220653c4ad9d32023d6.jpg",
-   "price": "",
-   "free": true,
-   "url": "https://www.paris.fr/evenements/cric-crac-croc-corentin-une-exposition-hommage-a-philippe-corentin-123388"
-  },
-  {
-   "id": "125575",
-   "title": "Musée national du Patriarcat : la troisième édition de retour à Paris !",
-   "teaser": "Imaginez : nous sommes en 2135, et le patriarcat appartient au passé. Une époque révolue, mais pas effacée, dont nous conservons les traces dans un lieu commémoratif : le Musée National du Patriarcat (MNP), un musée fictif porté par En avant toute(s) et l'agence Artefact 3000.",
-   "venue": "La Roche",
-   "address": "15 Avenue du Général Leclerc 75014 Paris",
-   "start": "2026-11-26T00:00:00.000Z",
-   "end": "2027-01-09T23:59:59.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/10/07/huge-8fa9700fa7e68cac71ca2a7045613290.jpg",
-   "price": "L'entrée du musée est à prix libre.",
-   "free": true,
-   "url": "https://www.paris.fr/evenements/musee-national-du-patriarcat-la-troisieme-edition-de-retour-a-paris-125575"
-  },
-  {
-   "id": "127688",
-   "title": "Journée de lutte contre les violences faites aux femmes : programme dans le 14e",
-   "teaser": "La Journée internationale de lutte contre les violences faites aux femmes se tient chaque année le 25 novembre. En marge de cette journée, plusieurs rendez-vous sont programmés le 14e.",
-   "venue": "",
-   "address": "",
-   "start": "2026-11-20T00:00:00.000Z",
-   "end": "2027-01-09T23:59:59.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/11/17/huge-e597bb513702986648bbf8b76866a8a6.jpg",
-   "price": "",
-   "free": true,
-   "url": "https://www.paris.fr/evenements/journee-de-lutte-contre-les-violences-faites-aux-femmes-programme-dans-le-14e-127688"
-  },
-  {
    "id": "127144",
    "title": "« Esmorzar », la tablée fantasmagorique de Sandrine Torredemer à la SLOW Galerie",
    "teaser": "Du 26 novembre 2026 au 9 janvier 2027, la SLOW Galerie Luxembourg présente « Esmorzar », une exposition collective imaginée autour des broderies de Sandrine Torredemer, alias La Filature. Pour fêter les dix ans de son compte Instagram, elle retrouve la galerie qui a accueilli sa première exposition personnelle avec un ensemble de créations inédites.",
@@ -1599,19 +897,6 @@
    "price": "",
    "free": true,
    "url": "https://www.paris.fr/evenements/esmorzar-la-tablee-fantasmagorique-de-sandrine-torredemer-a-la-slow-galerie-127144"
-  },
-  {
-   "id": "124894",
-   "title": "Exposition Théophile de Viau à la Bibliothèque Mazarine",
-   "teaser": "À l’occasion du quatrième centenaire de la mort de Théophile de Viau, l’exposition invite à redécouvrir un moment fécondant de la vie littéraire française. Fantôme d’une époque où l’on pouvait mourir pour des vers, Théophile de Viau participe à l’émergence de la figure de l’écrivain dans la société et interroge la possibilité de penser en poésie, du Grand Siècle à aujourd’hui.",
-   "venue": "Bibliothèque Mazarine",
-   "address": "23 Quai de Conti 75006 Paris",
-   "start": "2026-10-09T00:00:00.000Z",
-   "end": "2027-01-09T23:59:59.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/09/25/huge-1b8578302b4759b491467e5c324e0e98.jpg",
-   "price": "Présentation d'une pièce d'identité.",
-   "free": true,
-   "url": "https://www.paris.fr/evenements/exposition-theophile-de-viau-a-la-bibliotheque-mazarine-124894"
   },
   {
    "id": "125900",
@@ -1721,7 +1006,7 @@
    "id": "117724",
    "title": "Le monde selon Penn",
    "teaser": "Des années 1940 au début des années 2000, « Le monde selon Penn » retrace dans la Galerie 2 le parcours d’Irving Penn grâce à un ensemble exceptionnel de photographies issues de la Collection Pinault.",
-   "venue": "Bourse de commerce - Pinault Collection",
+   "venue": "Bourse de Commerce — Pinault Collection",
    "address": "2, rue de Viarmes 75001 Paris",
    "start": "2026-09-16T12:00:00.000Z",
    "end": "2027-01-10T19:00:00.000Z",
@@ -1729,19 +1014,6 @@
    "price": "De 7 à 9 euros.",
    "free": false,
    "url": "https://www.paris.fr/evenements/le-monde-selon-penn-117724"
-  },
-  {
-   "id": "126112",
-   "title": "PARIS TATTOO DAYS : Les 8,9 et 10 JANVIER 2027 à PARIS EXPO PORTE DE VERSAILLES",
-   "teaser": "PARIS TATTOO DAYS : LE NOUVEAU RENDEZ-VOUS PARISIEN POUR CÉLÉBRER L’ART DU TATOUAGE les 8,9 et 10 JANVIER 2027 à PARIS EXPO PORTE DE VERSAILLES (Hall 5.1)",
-   "venue": "Paris Expo Porte de Versailles",
-   "address": "1 Pl. de la Prte de Versailles 75015 Paris",
-   "start": "2027-01-08T00:00:00.000Z",
-   "end": "2027-01-10T23:59:59.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/10/15/huge-26f1cafff1068b9114e6a82bf0dfa823.png",
-   "price": "Infos et billetterie disponible sur notre site. À partir de 14€.",
-   "free": false,
-   "url": "https://www.paris.fr/evenements/paris-tattoo-days-les-8-9-et-10-janvier-2027-a-paris-expo-porte-de-versailles-126112"
   },
   {
    "id": "114430",
@@ -1757,19 +1029,6 @@
    "url": "https://www.paris.fr/evenements/exposition-animalia-bestiaire-de-la-collection-al-thani-114430"
   },
   {
-   "id": "128704",
-   "title": "Exposition «Habiter - Hier, aujourd'hui, demain» au Château de Vincennes",
-   "teaser": "En partenariat avec l'association Aurore, nous avons le plaisir de vous convier à l'exposition «Habiter - Hier, aujourd'hui, demain» au donjon du château de Vincennes à partir du samedi 5 décembre à partir de 17h.",
-   "venue": "Château de Vincennes - Chambre du Roi (Dans le Donjon)",
-   "address": "Av. de Paris 94300 Vincennes",
-   "start": "2026-12-05T10:00:00.000Z",
-   "end": "2027-01-13T17:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/12/02/huge-dce9d0a1a9263114539de80d073f6678.jpg",
-   "price": "Le château de Vincennes étant un site militaire, l'inscription est obligatoire pour le vernissage. Attention, l'entrée sera uniquement possible jusqu'à 18h.",
-   "free": true,
-   "url": "https://www.paris.fr/evenements/exposition-habiter-hier-aujourd-hui-demain-au-chateau-de-vincennes-128704"
-  },
-  {
    "id": "127154",
    "title": "«5e étage», ou les vues de Paris de Paul Duru, à découvrir à la SLOW Galerie",
    "teaser": "Depuis un cinquième étage, Paris ne se regarde plus tout à fait de la même manière. La ville s’éloigne de son agitation pour devenir un paysage de fenêtres éclairées, de façades nocturnes et de silhouettes saisies dans le rythme du quotidien.",
@@ -1781,6 +1040,188 @@
    "price": "",
    "free": true,
    "url": "https://www.paris.fr/evenements/5e-etage-ou-les-vues-de-paris-de-paul-duru-a-decouvrir-a-la-slow-galerie-127154"
+  },
+  {
+   "id": "louvre-zurbaran",
+   "title": "Zurbarán",
+   "teaser": "",
+   "venue": "Musée du Louvre",
+   "address": "Rue de Rivoli 75001 Paris",
+   "start": "2026-10-07T00:00:00.000Z",
+   "end": "2027-01-25T00:00:00.000Z",
+   "image": null,
+   "price": "",
+   "free": false,
+   "url": "https://www.louvre.fr/agenda/expositions/zurbaran"
+  },
+  {
+   "id": "louvre-sculpter-la-couleur",
+   "title": "Sculpter la couleur",
+   "teaser": "",
+   "venue": "Musée du Louvre",
+   "address": "Rue de Rivoli 75001 Paris",
+   "start": "2026-10-07T00:00:00.000Z",
+   "end": "2027-01-25T00:00:00.000Z",
+   "image": null,
+   "price": "",
+   "free": false,
+   "url": "https://www.louvre.fr/agenda/expositions/sculpter-la-couleur"
+  },
+  {
+   "id": "louvre-photo",
+   "title": "Louvre Photo",
+   "teaser": "",
+   "venue": "Musée du Louvre",
+   "address": "Rue de Rivoli 75001 Paris",
+   "start": "2026-11-04T00:00:00.000Z",
+   "end": "2027-05-03T00:00:00.000Z",
+   "image": null,
+   "price": "",
+   "free": false,
+   "url": "https://www.louvre.fr/agenda/expositions/louvre-photo"
+  },
+  {
+   "id": "louvre-eau-primordiale",
+   "title": "L'Eau primordiale",
+   "teaser": "",
+   "venue": "Musée du Louvre",
+   "address": "Rue de Rivoli 75001 Paris",
+   "start": "2026-05-20T00:00:00.000Z",
+   "end": "2027-03-15T00:00:00.000Z",
+   "image": null,
+   "price": "",
+   "free": false,
+   "url": "https://www.louvre.fr/agenda/expositions/l-eau-primordiale-0"
+  },
+  {
+   "id": "louvre-lacoste",
+   "title": "La donation Michel Lacoste au musée du Louvre",
+   "teaser": "",
+   "venue": "Musée du Louvre",
+   "address": "Rue de Rivoli 75001 Paris",
+   "start": "2026-06-26T00:00:00.000Z",
+   "end": "2027-01-11T00:00:00.000Z",
+   "image": null,
+   "price": "",
+   "free": false,
+   "url": "https://www.louvre.fr/agenda/expositions/la-donation-michel-lacoste-au-musee-du-louvre"
+  },
+  {
+   "id": "louvre-art-romain",
+   "title": "L'art romain du Louvre",
+   "teaser": "",
+   "venue": "Musée du Louvre",
+   "address": "Rue de Rivoli 75001 Paris",
+   "start": "2026-06-11T00:00:00.000Z",
+   "end": "2027-04-18T00:00:00.000Z",
+   "image": null,
+   "price": "",
+   "free": false,
+   "url": "https://www.louvre.fr/agenda/expositions/l-art-romain-du-louvre"
+  },
+  {
+   "id": "louvre-crosscurrents",
+   "title": "Crosscurrents",
+   "teaser": "",
+   "venue": "Musée du Louvre",
+   "address": "Rue de Rivoli 75001 Paris",
+   "start": "2026-06-19T00:00:00.000Z",
+   "end": "2027-01-24T00:00:00.000Z",
+   "image": null,
+   "price": "",
+   "free": false,
+   "url": "https://www.louvre.fr/agenda/expositions/crosscurrents"
+  },
+  {
+   "id": "louvre-islamic-art",
+   "title": "From the Louvre: Masterpieces of Islamic Art",
+   "teaser": "",
+   "venue": "Musée du Louvre",
+   "address": "Rue de Rivoli 75001 Paris",
+   "start": "2026-09-26T00:00:00.000Z",
+   "end": "2027-01-18T00:00:00.000Z",
+   "image": null,
+   "price": "",
+   "free": false,
+   "url": "https://www.louvre.fr/agenda/expositions/from-the-louvre-masterpieces-of-islamic-art"
+  },
+  {
+   "id": "rodin-rilke",
+   "title": "Rodin selon Rilke",
+   "teaser": "",
+   "venue": "Musée Rodin",
+   "address": "77 rue de Varenne 75007 Paris",
+   "start": "2026-12-15T00:00:00.000Z",
+   "end": "2027-04-18T00:00:00.000Z",
+   "image": null,
+   "price": "",
+   "free": false,
+   "url": "https://www.musee-rodin.fr/musee/expositions/rodin-selon-rilke"
+  },
+  {
+   "id": "pompidou-cezanne",
+   "title": "Cézanne et nous",
+   "teaser": "",
+   "venue": "Grand Palais",
+   "address": "Paris 75008",
+   "start": null,
+   "end": "2027-01-17T00:00:00.000Z",
+   "image": null,
+   "price": "",
+   "free": false,
+   "url": "https://www.centrepompidou.fr/fr/programme/agenda/evenement/2s1FNB8"
+  },
+  {
+   "id": "pompidou-vies-minuscules",
+   "title": "Vies minuscules",
+   "teaser": "",
+   "venue": "Panthéon",
+   "address": "Paris 75005",
+   "start": null,
+   "end": "2027-01-31T00:00:00.000Z",
+   "image": null,
+   "price": "",
+   "free": false,
+   "url": "https://www.centrepompidou.fr/fr/programme/agenda/evenement/zfJ5Enx"
+  },
+  {
+   "id": "pompidou-duchamp",
+   "title": "Prix Marcel Duchamp 2026",
+   "teaser": "",
+   "venue": "Musée d'Art Moderne de Paris",
+   "address": "Paris 75016",
+   "start": null,
+   "end": "2027-02-07T00:00:00.000Z",
+   "image": null,
+   "price": "",
+   "free": false,
+   "url": "https://www.centrepompidou.fr/fr/programme/agenda/evenement/LlITTOD"
+  },
+  {
+   "id": "pompidou-bourgeois",
+   "title": "Louise Bourgeois. Extrême tension",
+   "teaser": "",
+   "venue": "BnF Richelieu",
+   "address": "Paris 75002",
+   "start": null,
+   "end": "2027-02-21T00:00:00.000Z",
+   "image": null,
+   "price": "",
+   "free": false,
+   "url": "https://www.centrepompidou.fr/fr/programme/agenda/evenement/f4odRda"
+  },
+  {
+   "id": "pompidou-bataille-couleurs",
+   "title": "La Bataille des couleurs",
+   "teaser": "",
+   "venue": "Maison Pompidou",
+   "address": "Paris",
+   "start": null,
+   "end": "2027-01-17T00:00:00.000Z",
+   "image": null,
+   "price": "",
+   "free": false,
+   "url": "https://www.centrepompidou.fr/fr/programme/agenda/evenement/evqZFlN"
   }
  ]
 }
