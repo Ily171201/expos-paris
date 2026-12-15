@@ -120,12 +120,12 @@ nav svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.5;st
 var $=function(s){return document.querySelector(s)};
 function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
 var S={items:[],by:{},view:'home',f:'all',q:'',v:'',seg:'favs',demo:false,upd:''};
-function V(){return (S.sel&&!S.all)?S.items.filter(function(e){return S.sel.indexOf(e.venue)>-1}):S.items}
 function ls(k,d){try{var v=JSON.parse(localStorage.getItem(k));return v||d}catch(e){return d}}
 function sv(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
 var favs=ls('favs',[]),duo=ls('duo',[]),when=ls('when',{});
 S.sel=ls('venues',null);if(!Array.isArray(S.sel))S.sel=null;S.all=false;
 if(!Array.isArray(favs))favs=[];if(!Array.isArray(duo))duo=[];if(typeof when!=='object')when={};
+function V(){return (S.sel&&!S.all)?S.items.filter(function(e){return S.sel.indexOf(e.venue)>-1}):S.items}
 var TODAY=(function(){var d=new Date();return new Date(d.getFullYear(),d.getMonth(),d.getDate())})();
 function D(s){if(!s)return null;var p=String(s).slice(0,10).split('-');return new Date(+p[0],+p[1]-1,+p[2])}
 function left(e){return Math.round((D(e.end)-TODAY)/864e5)}
