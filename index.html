@@ -58,7 +58,7 @@ h2{font-size:28px;padding:0 22px 14px;font-style:italic;display:flex;align-items
 .hb{width:40px;height:40px;display:flex;align-items:center;justify-content:center;color:var(--mute);flex:none}
 .hb.on{color:var(--wine)}
 .more{display:block;margin:18px 22px 0;width:calc(100% - 44px);padding:14px;border:1px solid var(--ink);border-radius:999px;text-align:center;font-size:14px;letter-spacing:.04em}
-.upd{text-align:center;font-size:11.5px;color:var(--mute);margin-top:26px}
+.upd{text-align:center;font-size:11.5px;color:var(--mute);margin-top:26px}.upd a{color:var(--mute);text-decoration:underline;text-underline-offset:3px;cursor:pointer}.ip{margin-top:18px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.ip div{display:flex;gap:14px;padding:11px 0;font-size:14px;line-height:1.5}.ip div+div{border-top:1px solid var(--line)}.ip b{flex:0 0 74px;font-weight:500;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--mute);padding-top:2px}.ab h3{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:30px;margin:6px 0 14px}.ab p{font-size:14.5px;line-height:1.65;margin:0 0 12px}.ab .btn{margin-top:10px}
 .fld{padding:0 22px}
 .q{width:100%;padding:13px 16px;border:1px solid var(--line);border-radius:999px;background:#fff;font:inherit;outline:0}
 .q:focus{border-color:var(--wine)}
@@ -188,7 +188,7 @@ function renderHome(){
   o+=rail('Dernière chance',last)+rail('Nouveautés',fresh);
   var rest=byEnd.filter(function(e){return !h||e.id!==h.id}).slice(0,8);
   o+='<section class="list"><h2>À voir en ce moment <small>'+V().length+' expositions</small></h2>'+rest.map(row).join('')+'<button class="more" data-act="nav" data-v="explore">Tout explorer · '+V().length+' expositions</button></section>';
-  if(S.upd){var u=new Date(S.upd);if(!isNaN(u))o+='<div class="upd">Mis à jour le '+esc(fd(u,true))+'</div>'}
+  var ut='';if(S.upd){var u=new Date(S.upd);if(!isNaN(u))ut='Mis à jour le '+esc(fd(u,true))+' · '}o+='<div class="upd">'+ut+'<a data-act="about">À propos et sources</a></div>';
   return o;
 }
 function renderExplore(){
@@ -253,6 +253,7 @@ function openSheet(id){
   var cm=e.lat?'citymapper://directions'+String.fromCharCode(63)+'endcoord='+e.lat+'%2C'+e.lng+'&endname='+encodeURIComponent(e.venue||T(e))+'&endaddress='+encodeURIComponent(e.address||''):'';
   var h='<button class="x" data-act="close" aria-label="Fermer">×</button>'+cover(e,'s')+'<div class="sb"><div class="rv">'+esc(e.venue)+'</div><div class="sht">'+esc(T(e))+'</div><div class="sd">'+esc(e.address||'')+(e.address?'<br>':'')+esc(range(e))+(badge(e)?' · '+esc(badge(e)):'')+(e.free?' · Gratuit':(e.price?' · '+esc(e.price):''))+'</div>'+bar;
   if(e.teaser)h+='<p class="tz">'+esc(tzc(e.teaser))+'</p>';
+  var ipv=e.pp||(e.free?'Gratuit':(e.price||'').replace(/^Tarifs?\s*/,''));if(e.hrs||ipv||e.nt)h+='<div class="ip">'+(e.hrs?'<div><b>Horaires</b><span>'+esc(e.hrs)+'</span></div>':'')+(ipv?'<div><b>Tarif</b><span>'+esc(ipv)+'</span></div>':'')+(e.nt?'<div><b>À savoir</b><span>'+esc(e.nt)+'</span></div>':'')+'</div>';
   h+='<div class="dt"><span>Prévoir une date</span><label class="dp"><span>'+(w?esc(fd(D(w),true)):'Choisir une date')+'</span><input type="date" data-when="'+esc(id)+'" value="'+esc(w)+'" min="'+pd(TODAY).replace(/(\d{4})(\d\d)(\d\d)/,'$1-$2-$3')+'"></label></div>';
   var tk0=tkUrl(e),rq0=(!e.free&&(tk0||e.url))?(tk0||e.url):'';h+='<div class="qa">'+(rq0?'<a class="btn pri" target="_blank" rel="noopener" href="'+esc(rq0)+'"><svg viewBox="0 0 24 24"><path d="M3.5 7h17v3a2 2 0 0 0 0 4v3h-17v-3a2 2 0 0 0 0-4z"/></svg>'+(tk0?'Réserver':'Billets')+'</a>':'')+'<a class="btn" href="'+esc(gcalUrl(e))+'"><svg viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/></svg>Agenda</a><a class="btn"'+(cm?'':' target="_blank" rel="noopener"')+' href="'+esc(cm||map)+'"><svg viewBox="0 0 24 24"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/></svg>Itinéraire</a></div>';
   h+='<div class="acts"><button class="btn'+(on?' on':'')+'" data-act="fav" data-id="'+esc(id)+'">'+(on?'Dans mes envies':'Ajouter aux envies')+'</button><button class="btn'+(dd?' on':'')+'" data-act="duo" data-id="'+esc(id)+'">'+(dd?'On y va à deux':'Y aller à deux')+'</button>';
@@ -296,6 +297,8 @@ document.addEventListener('click',function(ev){
   var a=t.getAttribute('data-act'),id=t.getAttribute('data-id');
   if(a==='close'){if(t.id==='sheet'&&ev.target!==t)return;closeSheet();return}
   if(a==='open'){openSheet(id);return}
+  if(a==='about'){$('#shc').innerHTML='<button class="x" data-act="close" aria-label="Fermer">×</button><div class="sb ab"><div class="rv">Atrium</div><h3>À propos et sources</h3><p>Atrium rassemble les expositions en cours dans les musées et galeries de Paris. La liste se met à jour automatiquement.</p><p>Sources : Paris Data (Ville de Paris), paris.fr et les sites officiels de chaque musée, qui fournissent aussi les photos. Dates, horaires et tarifs ont été contrôlés le 15 décembre 2026. Les musées peuvent les modifier : le site officiel fait foi.</p><p>Jours fériés : beaucoup de lieux ferment le 25 décembre et le 1er janvier, et certains plus tôt les 24 et 31.</p><button class="btn" data-act="reset">Réinitialiser mes envies</button></div>';$('#sheet').className='open';document.body.style.overflow='hidden';$('#shc').scrollTop=0;return}
+  if(a==='reset'){if(confirm('Effacer tes envies, tes sorties à deux et tes dates prévues ?')){favs=[];duo=[];when={};sv('favs',favs);sv('duo',duo);sv('when',when);closeSheet();render()}return}
   if(a==='share'){var se=S.by[id];if(!se)return;var tx=T(se)+' — '+se.venue+' ('+range(se)+')';var su=se.url||location.href.split('?')[0];
     if(navigator.share){navigator.share({title:T(se),text:tx,url:su}).catch(function(){})}
     else if(navigator.clipboard){navigator.clipboard.writeText(tx+' '+su).then(function(){t.textContent='Copié ✓'})}
@@ -325,8 +328,9 @@ document.addEventListener('change',function(ev){
   if(t.hasAttribute&&t.hasAttribute('data-when')){var id=t.getAttribute('data-when');if(t.value)when[id]=t.value;else delete when[id];sv('when',when);openSheet(id);keep(render)}
 });
 document.addEventListener('keydown',function(ev){if(ev.key==='Escape')closeSheet()});
+var DT={};
 function load(j){
-  var a=Array.isArray(j)?j:(j.items||[]);S.upd=Array.isArray(j)?'':(j.updatedAt||'');
+  var a=Array.isArray(j)?j:(j.items||[]);var dt=(DT&&DT.items)||{};a=a.concat((DT&&DT.add)||[]);a=a.filter(function(e){return !(e&&dt[e.id]&&dt[e.id].x)});a.forEach(function(e){var d=e&&dt[e.id];if(!d)return;if(d.s)e.start=d.s;if(d.e)e.end=d.e;if(d.free!==undefined)e.free=d.free;if(d.p!==undefined)e.pp=d.p;if(d.h)e.hrs=d.h;if(d.n)e.nt=d.n});S.upd=Array.isArray(j)?'':(j.updatedAt||'');
   a.forEach(function(e){if(!e)return;for(var k in e)if(typeof e[k]==='string'&&e[k].indexOf('&')>-1){var x=document.createElement('textarea');x.innerHTML=e[k];e[k]=x.value.replace(/\u00a0/g,' ')}});S.items=a.filter(function(e){return e&&e.id&&e.end&&left(e)>=0});
   S.by={};S.items.forEach(function(e){S.by[e.id]=e});
   render();
@@ -334,7 +338,7 @@ function load(j){
 }
 fetch('data/expos.json?'+Date.now()).then(function(r){if(!r.ok)throw 0;return r.json()})
 .catch(function(){S.demo=true;return fetch('sample.json').then(function(r){return r.json()})})
-.then(load).catch(function(){$('#main').innerHTML='<div class="empty">Impossible de charger les expositions pour le moment.</div>'});
+.then(function(j){return fetch('data/details.json?'+Date.now()).then(function(r){return r.ok?r.json():{}}).catch(function(){return {}}).then(function(d){DT=d||{};load(j)})}).catch(function(){$('#main').innerHTML='<div class="empty">Impossible de charger les expositions pour le moment.</div>'});
 
 if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(function(){});
 var BDAY=true;
