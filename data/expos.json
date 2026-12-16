@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-16T00:51:34.843Z",
+ "updatedAt": "2026-12-16T06:34:14.592Z",
  "items": [
   {
    "id": "126203",
@@ -92,6 +92,21 @@
    "lng": 2.34995
   },
   {
+   "id": "128803",
+   "title": "Supplément d’âme",
+   "teaser": "Un dialogue sensible s’instaure entre les figures modelées d’Éric Vanel, explorant avec la force et l’intensité du vivant, les dessins de Mathilde du Mesnildot, où circule l’énergie entre les êtres, et la peinture de Jan K., instinctive et pleine de liberté.",
+   "venue": "Fondation Taylor",
+   "address": "1, rue la Bruyère 75009 Paris",
+   "start": "2026-11-26T13:00:00.000Z",
+   "end": "2026-12-19T19:00:00.000Z",
+   "image": "https://cdn.paris.fr/qfapv4/2026/12/03/huge-a0445fc458fb524f93033ec7b205f5b1.jpg",
+   "price": "",
+   "free": true,
+   "url": "https://www.paris.fr/evenements/supplement-d-ame-128803",
+   "lat": 48.87882,
+   "lng": 2.33687
+  },
+  {
    "id": "126876",
    "title": "À L'instant T. Serge Najjar",
    "teaser": "La Galerie Lahumière présente pour la première fois le travail d’un photographe et elle a choisi Serge Najjar, dont les images géométriques, saisies dans le monde réel, composent des espaces qui semblent pourtant presque irréels.",
@@ -107,17 +122,17 @@
    "lng": 2.36743
   },
   {
-   "id": "128803",
-   "title": "Supplément d’âme",
-   "teaser": "Un dialogue sensible s’instaure entre les figures modelées d’Éric Vanel, explorant avec la force et l’intensité du vivant, les dessins de Mathilde du Mesnildot, où circule l’énergie entre les êtres, et la peinture de Jan K., instinctive et pleine de liberté.",
+   "id": "128804",
+   "title": "Explorations",
+   "teaser": "Pour cette exposition intitulée « Explorations », l’accent est mis sur les volumes. Chaque participant.e est invité à présenter une oeuvre en trois dimensions.",
    "venue": "Fondation Taylor",
-   "address": "1, rue la Bruyère 75009 Paris",
+   "address": "1, ruye la Bruyère 75009 Paris",
    "start": "2026-11-26T13:00:00.000Z",
    "end": "2026-12-19T19:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/12/03/huge-a0445fc458fb524f93033ec7b205f5b1.jpg",
+   "image": "https://cdn.paris.fr/qfapv4/2026/12/03/huge-313f5e5996d810b6eecaf63c45882ba0.jpg",
    "price": "",
    "free": true,
-   "url": "https://www.paris.fr/evenements/supplement-d-ame-128803",
+   "url": "https://www.paris.fr/evenements/explorations-128804",
    "lat": 48.87882,
    "lng": 2.33687
   },
@@ -135,21 +150,6 @@
    "url": "https://www.paris.fr/evenements/sanle-sory-jour-et-nuit-127580",
    "lat": 48.86581,
    "lng": 2.29911
-  },
-  {
-   "id": "128804",
-   "title": "Explorations",
-   "teaser": "Pour cette exposition intitulée « Explorations », l’accent est mis sur les volumes. Chaque participant.e est invité à présenter une oeuvre en trois dimensions.",
-   "venue": "Fondation Taylor",
-   "address": "1, ruye la Bruyère 75009 Paris",
-   "start": "2026-11-26T13:00:00.000Z",
-   "end": "2026-12-19T19:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/12/03/huge-313f5e5996d810b6eecaf63c45882ba0.jpg",
-   "price": "",
-   "free": true,
-   "url": "https://www.paris.fr/evenements/explorations-128804",
-   "lat": 48.87882,
-   "lng": 2.33687
   },
   {
    "id": "128544",
@@ -287,21 +287,6 @@
    "lng": 2.33152
   },
   {
-   "id": "116280",
-   "title": "Klodin Erb : première exposition personnelle en France",
-   "teaser": "Explorant les émotions, les fantasmes et les grandes questions qui traversent nos existences, Klodin Erb présente sa première exposition personnelle en France. Nourrie par l’histoire de l’art, le théâtre, la mode ou la culture populaire, son oeuvre interroge nos désirs, nos inquiétudes et nos façons d’habiter le monde.",
-   "venue": "Centre culturel suisse Paris",
-   "address": "32 rue des Francs-Bourgeois 75003 Paris",
-   "start": "2026-09-19T13:00:00.000Z",
-   "end": "2026-12-24T19:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/07/15/huge-41172293ff748f95b818c775a96a189b.jpg",
-   "price": "",
-   "free": true,
-   "url": "https://www.paris.fr/evenements/klodin-erb-premiere-exposition-personnelle-en-france-116280",
-   "lat": 48.85827,
-   "lng": 2.3597
-  },
-  {
    "id": "126829",
    "title": "PM GALLERY - « Les Monstres tendres »",
    "teaser": "Du 5 novembre au 24 décembre 2026, PM GALLERY présente « Les Monstres tendres », une exposition collective réunissant Salvador Dalí, Max Ernst, Georges Spiro, Jean Marais, Niki de Saint Phalle, Catherine Gran et Ilya Fedotov-Fedorov. Entre surréalisme et création contemporaine, l’exposition explore la métamorphose, l’étrange et les frontières entre l’humain, l’animal et l’objet.",
@@ -315,6 +300,21 @@
    "url": "https://www.paris.fr/evenements/pm-gallery-les-monstres-tendres-du-6-11-au-24-12-126829",
    "lat": 48.85504,
    "lng": 2.3367
+  },
+  {
+   "id": "116280",
+   "title": "Klodin Erb : première exposition personnelle en France",
+   "teaser": "Explorant les émotions, les fantasmes et les grandes questions qui traversent nos existences, Klodin Erb présente sa première exposition personnelle en France. Nourrie par l’histoire de l’art, le théâtre, la mode ou la culture populaire, son oeuvre interroge nos désirs, nos inquiétudes et nos façons d’habiter le monde.",
+   "venue": "Centre culturel suisse Paris",
+   "address": "32 rue des Francs-Bourgeois 75003 Paris",
+   "start": "2026-09-19T13:00:00.000Z",
+   "end": "2026-12-24T19:00:00.000Z",
+   "image": "https://cdn.paris.fr/qfapv4/2026/07/15/huge-41172293ff748f95b818c775a96a189b.jpg",
+   "price": "",
+   "free": true,
+   "url": "https://www.paris.fr/evenements/klodin-erb-premiere-exposition-personnelle-en-france-116280",
+   "lat": 48.85827,
+   "lng": 2.3597
   },
   {
    "id": "125776",
@@ -437,17 +437,17 @@
    "lng": 2.29353
   },
   {
-   "id": "117738",
-   "title": "Stéphane Bordarier",
-   "teaser": "Depuis le milieu des années 1980, Stéphane Bordarier (né en 1953) développe une œuvre s’inscrivant dans cette mouvance historique qui voit la peinture devenir son propre sujet. Singulière dans le paysage de l’art contemporain, sa pratique, attentive à ce qu’il nomme la « qualité de surface », repose sur un équilibre entre contraintes imposées et liberté du geste.",
+   "id": "117740",
+   "title": "Jean-François Bauret",
+   "teaser": "Jean-François Bauret (1932-2014) est l’un des photographes français les plus connus de sa génération. Il est principalement passé à la postérité pour ses nus et son travail pour la publicité. Dans ses réponses à des commandes comme dans ses recherches personnelles, il met en œuvre des compositions dépouillées, montrant les corps de manière directe et jouant sur les contrastes du noir et blanc. Il est notamment l’auteur d’un nu masculin ainsi que de clichés de femmes enceintes jugés provocateurs à l'époque.",
    "venue": "Musée d'Art Moderne de Paris",
    "address": "11, avenue du Président Wilson 75016 Paris",
    "start": "2026-07-21T11:00:00.000Z",
    "end": "2027-01-03T18:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/08/18/huge-c72d69ce23b0a9471a8d38053fd6df57.jpg",
+   "image": "https://cdn.paris.fr/qfapv4/2026/08/18/huge-86785cce8237dfc519919332f05e79ff.png",
    "price": "",
    "free": true,
-   "url": "https://www.paris.fr/evenements/stephane-bordarier-117738",
+   "url": "https://www.paris.fr/evenements/jean-francois-bauret-117740",
    "lat": 48.86438,
    "lng": 2.29353
   },
@@ -467,21 +467,6 @@
    "lng": 2.29353
   },
   {
-   "id": "117740",
-   "title": "Jean-François Bauret",
-   "teaser": "Jean-François Bauret (1932-2014) est l’un des photographes français les plus connus de sa génération. Il est principalement passé à la postérité pour ses nus et son travail pour la publicité. Dans ses réponses à des commandes comme dans ses recherches personnelles, il met en œuvre des compositions dépouillées, montrant les corps de manière directe et jouant sur les contrastes du noir et blanc. Il est notamment l’auteur d’un nu masculin ainsi que de clichés de femmes enceintes jugés provocateurs à l'époque.",
-   "venue": "Musée d'Art Moderne de Paris",
-   "address": "11, avenue du Président Wilson 75016 Paris",
-   "start": "2026-07-21T11:00:00.000Z",
-   "end": "2027-01-03T18:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/08/18/huge-86785cce8237dfc519919332f05e79ff.png",
-   "price": "",
-   "free": true,
-   "url": "https://www.paris.fr/evenements/jean-francois-bauret-117740",
-   "lat": 48.86438,
-   "lng": 2.29353
-  },
-  {
    "id": "115754",
    "title": "Florian Krewer woven thin*",
    "teaser": "Le Musée d’Art Moderne de Paris présente Florian Krewer : woven thin* , première exposition personnelle de l’artiste en France. Organisée suite au don de plusieurs œuvres de l'artiste au musée, cette exposition, au cœur du parcours des collections, se veut une plongée dans l'univers pictural de l'artiste allemand basé depuis 2020 à New York.",
@@ -495,6 +480,36 @@
    "url": "https://www.paris.fr/evenements/florian-krewer-woven-thin-115754",
    "lat": 48.86438,
    "lng": 2.29353
+  },
+  {
+   "id": "117738",
+   "title": "Stéphane Bordarier",
+   "teaser": "Depuis le milieu des années 1980, Stéphane Bordarier (né en 1953) développe une œuvre s’inscrivant dans cette mouvance historique qui voit la peinture devenir son propre sujet. Singulière dans le paysage de l’art contemporain, sa pratique, attentive à ce qu’il nomme la « qualité de surface », repose sur un équilibre entre contraintes imposées et liberté du geste.",
+   "venue": "Musée d'Art Moderne de Paris",
+   "address": "11, avenue du Président Wilson 75016 Paris",
+   "start": "2026-07-21T11:00:00.000Z",
+   "end": "2027-01-03T18:00:00.000Z",
+   "image": "https://cdn.paris.fr/qfapv4/2026/08/18/huge-c72d69ce23b0a9471a8d38053fd6df57.jpg",
+   "price": "",
+   "free": true,
+   "url": "https://www.paris.fr/evenements/stephane-bordarier-117738",
+   "lat": 48.86438,
+   "lng": 2.29353
+  },
+  {
+   "id": "108233",
+   "title": "Patrimoines en résistance, de Tombouctou à Odessa",
+   "teaser": "L’exposition réunit un ensemble exceptionnel de documents graphiques, d'oeuvres d’art contemporain et de répliques numériques des sites perdus. À la manière d’un grand reportage, l’ensemble tisse un récit documenté, visuel et sensible, où se croisent les regards des acteurs et témoins, des architectes et des artistes.",
+   "venue": "Cité de l'architecture et du patrimoine",
+   "address": "1 , place du Trocadéro et du 11 Novembre 75016 Paris",
+   "start": "2026-05-20T12:00:00.000Z",
+   "end": "2027-01-03T19:00:00.000Z",
+   "image": "https://cdn.paris.fr/qfapv4/2026/03/18/huge-6d63cf82f75ca8c41bb9208a7d584ad9.png",
+   "price": "De 10 à 13 euros.",
+   "free": false,
+   "url": "https://www.paris.fr/evenements/patrimoines-en-resistance-de-tombouctou-a-odessa-108233",
+   "lat": 48.8629,
+   "lng": 2.28834
   },
   {
    "id": "107533",
@@ -512,6 +527,21 @@
    "lng": 2.2877
   },
   {
+   "id": "124908",
+   "title": "Kennedy Yanko. Ce qui nous rassemble",
+   "teaser": "Artiste américaine de renom, Kennedy Yanko présente un ensemble inédit d’œuvres en regard des moulages de la Cité.",
+   "venue": "Cité de l'architecture et du patrimoine",
+   "address": "1, place du Trocadéro et du 11 Novembre 75016 Paris",
+   "start": "2026-10-16T12:00:00.000Z",
+   "end": "2027-01-03T19:00:00.000Z",
+   "image": "https://cdn.paris.fr/qfapv4/2026/11/12/huge-db36fafb47c3d649e83d3f85d1e8c23c.jpg",
+   "price": "De 0 à 13 euros.",
+   "free": false,
+   "url": "https://www.paris.fr/evenements/kennedy-yanco-124908",
+   "lat": 48.8629,
+   "lng": 2.28834
+  },
+  {
    "id": "128732",
    "title": "Benoit Marini. Turbulence / Empreintes invisibles",
    "teaser": "Dans le cadre du programme dédié au dialogue entre l’architecture et l'art contemporain, la Cité de l’architecture et du patrimoine invite Benoit Marini au sein de la salle Montoire / Galerie des peintures murales. Il y présente deux oeuvres, Turbulence (2025) et Empreintes invisibles (2026).",
@@ -523,21 +553,6 @@
    "price": "De 10 à 13 euros.",
    "free": false,
    "url": "https://www.paris.fr/evenements/benoit-marini-turbulence-empreintes-invisibles-128732",
-   "lat": 48.8629,
-   "lng": 2.28834
-  },
-  {
-   "id": "117959",
-   "title": "François Morellet, traits d'esprit",
-   "teaser": "À l’occasion du centenaire de la naissance de François Morellet, la Cité de l’architecture et du patrimoine, en partenariat avec le Centre Pompidou et le CNAP, propose une exposition unique qui révèle comment l’artiste a transformé l’espace architectural en terrain de jeu pour l’art contemporain.",
-   "venue": "Cité de l'architecture et du patrimoine",
-   "address": "1 , place du Trocadéro et du 11 Novembre 75016 Paris",
-   "start": "2026-10-16T12:00:00.000Z",
-   "end": "2027-01-03T19:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/08/24/huge-aaf8e0c1109688a2041e39f91a94e187.jpg",
-   "price": "De 10 à 13 euros.",
-   "free": false,
-   "url": "https://www.paris.fr/evenements/francois-morellet-traits-d-esprit-117959",
    "lat": 48.8629,
    "lng": 2.28834
   },
@@ -557,32 +572,17 @@
    "lng": 2.35484
   },
   {
-   "id": "108233",
-   "title": "Patrimoines en résistance, de Tombouctou à Odessa",
-   "teaser": "L’exposition réunit un ensemble exceptionnel de documents graphiques, d'oeuvres d’art contemporain et de répliques numériques des sites perdus. À la manière d’un grand reportage, l’ensemble tisse un récit documenté, visuel et sensible, où se croisent les regards des acteurs et témoins, des architectes et des artistes.",
+   "id": "117959",
+   "title": "François Morellet, traits d'esprit",
+   "teaser": "À l’occasion du centenaire de la naissance de François Morellet, la Cité de l’architecture et du patrimoine, en partenariat avec le Centre Pompidou et le CNAP, propose une exposition unique qui révèle comment l’artiste a transformé l’espace architectural en terrain de jeu pour l’art contemporain.",
    "venue": "Cité de l'architecture et du patrimoine",
    "address": "1 , place du Trocadéro et du 11 Novembre 75016 Paris",
-   "start": "2026-05-20T12:00:00.000Z",
-   "end": "2027-01-03T19:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/03/18/huge-6d63cf82f75ca8c41bb9208a7d584ad9.png",
-   "price": "De 10 à 13 euros.",
-   "free": false,
-   "url": "https://www.paris.fr/evenements/patrimoines-en-resistance-de-tombouctou-a-odessa-108233",
-   "lat": 48.8629,
-   "lng": 2.28834
-  },
-  {
-   "id": "124908",
-   "title": "Kennedy Yanko. Ce qui nous rassemble",
-   "teaser": "Artiste américaine de renom, Kennedy Yanko présente un ensemble inédit d’œuvres en regard des moulages de la Cité.",
-   "venue": "Cité de l'architecture et du patrimoine",
-   "address": "1, place du Trocadéro et du 11 Novembre 75016 Paris",
    "start": "2026-10-16T12:00:00.000Z",
    "end": "2027-01-03T19:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/11/12/huge-db36fafb47c3d649e83d3f85d1e8c23c.jpg",
-   "price": "De 0 à 13 euros.",
+   "image": "https://cdn.paris.fr/qfapv4/2026/08/24/huge-aaf8e0c1109688a2041e39f91a94e187.jpg",
+   "price": "De 10 à 13 euros.",
    "free": false,
-   "url": "https://www.paris.fr/evenements/kennedy-yanco-124908",
+   "url": "https://www.paris.fr/evenements/francois-morellet-traits-d-esprit-117959",
    "lat": 48.8629,
    "lng": 2.28834
   },
@@ -617,21 +617,6 @@
    "lng": 2.35621
   },
   {
-   "id": "117962",
-   "title": "Le savoir en trompe-l’œil. Corée, 18e-20e siècle",
-   "teaser": "Une plongée fascinante à la découverte d'un art du trompe-l'oeil en Corée, entre bibliothèques savantes et mondes oniriques !",
-   "venue": "Musée Guimet",
-   "address": "6, place d'Iéna 75016 Paris",
-   "start": "2026-09-16T11:00:00.000Z",
-   "end": "2027-01-04T18:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/08/24/huge-ef246ec713240d5335a4e3bc5fcf7d96.jpg",
-   "price": "De 0 à 13 euros.",
-   "free": false,
-   "url": "https://www.paris.fr/evenements/le-savoir-en-trompe-l-oeil-coree-18e-20e-siecle-117962",
-   "lat": 48.86502,
-   "lng": 2.2937
-  },
-  {
    "id": "117973",
    "title": "Portraits de famille",
    "teaser": "La famille de Jean-Jacques Henner occupe une place essentielle dans son œuvre. Après la mort de son père, Georges Guillaume Henner, ses proches lui témoignent un soutien indéfectible et l’accompagnent tout au long de sa carrière.",
@@ -645,6 +630,21 @@
    "url": "https://www.paris.fr/evenements/portraits-de-famille-117973",
    "lat": 48.88304,
    "lng": 2.30771
+  },
+  {
+   "id": "117962",
+   "title": "Le savoir en trompe-l’œil. Corée, 18e-20e siècle",
+   "teaser": "Une plongée fascinante à la découverte d'un art du trompe-l'oeil en Corée, entre bibliothèques savantes et mondes oniriques !",
+   "venue": "Musée Guimet",
+   "address": "6, place d'Iéna 75016 Paris",
+   "start": "2026-09-16T11:00:00.000Z",
+   "end": "2027-01-04T18:00:00.000Z",
+   "image": "https://cdn.paris.fr/qfapv4/2026/08/24/huge-ef246ec713240d5335a4e3bc5fcf7d96.jpg",
+   "price": "De 0 à 13 euros.",
+   "free": false,
+   "url": "https://www.paris.fr/evenements/le-savoir-en-trompe-l-oeil-coree-18e-20e-siecle-117962",
+   "lat": 48.86502,
+   "lng": 2.2937
   },
   {
    "id": "127133",
@@ -722,36 +722,6 @@
    "lng": 2.3623
   },
   {
-   "id": "116713",
-   "title": "Stan Douglas. Parallax",
-   "teaser": "Depuis la fin des années 1980, Stan Douglas développe une œuvre ambitieuse qui interroge la manière dont l’histoire se construit, se représente et se transmet. À travers des dispositifs narratifs complexes, il met en lumière les mécanismes par lesquels les images façonnent notre perception du réel et révèlent les tensions sociales, politiques et culturelles propres à chaque époque.",
-   "venue": "Jeu de Paume",
-   "address": "1, place de la Concorde 75001 Paris",
-   "start": "2026-10-20T12:00:00.000Z",
-   "end": "2027-01-10T19:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/07/20/huge-ed62c58fbbd75241e247eb4753d2bce7.jpg",
-   "price": "De 0 à 14 euros.",
-   "free": false,
-   "url": "https://www.paris.fr/evenements/stan-douglas-parallax-116713",
-   "lat": 48.86599,
-   "lng": 2.3232
-  },
-  {
-   "id": "126874",
-   "title": "Gerard Malanga",
-   "teaser": "Figure emblématique de la Factory d’Andy Warhol, Gerard Malanga fut l’un des témoins privilégiés de la scène artistique new-yorkaise des années 1960/1970, dont il a photographié les figures, les rencontres et les moments de vie. Photographe, poète et cinéaste, il en fut à la fois un acteur et un observateur attentif. À travers une sélection de photographies, la Galerie du Jour agnès b. revient sur cette époque où artistes, musiciens, écrivains, cinéastes, danseurs et poètes se côtoyaient dans une effervescence créative et une liberté qui continuent, aujourd’hui encore, à nous fasciner.",
-   "venue": "Galerie du Jour agnès b.",
-   "address": "Place Jean-Michel Basquiat 75013 Paris",
-   "start": "2026-11-04T11:00:00.000Z",
-   "end": "2027-01-10T19:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/10/30/huge-647e880a9d46013b2988ad428eead9f2.jpg",
-   "price": "",
-   "free": true,
-   "url": "https://www.paris.fr/evenements/gerard-malanga-126874",
-   "lat": 48.83131,
-   "lng": 2.37504
-  },
-  {
    "id": "117923",
    "title": "Andy Warhol. La ligne et l’image",
    "teaser": "Si le nom d’Andy Warhol évoque immédiatement les sérigraphies et les portraits de célébrités, son œuvre dessinée occupe une place essentielle dans sa pratique artistique. L’exposition « Andy Warhol. La ligne et l’image » révèle combien ce médium, loin d’être accessoire, accompagne l’ensemble de sa carrière.",
@@ -780,6 +750,36 @@
    "url": "https://www.paris.fr/evenements/le-monde-selon-penn-117724",
    "lat": 48.86295,
    "lng": 2.3424
+  },
+  {
+   "id": "116713",
+   "title": "Stan Douglas. Parallax",
+   "teaser": "Depuis la fin des années 1980, Stan Douglas développe une œuvre ambitieuse qui interroge la manière dont l’histoire se construit, se représente et se transmet. À travers des dispositifs narratifs complexes, il met en lumière les mécanismes par lesquels les images façonnent notre perception du réel et révèlent les tensions sociales, politiques et culturelles propres à chaque époque.",
+   "venue": "Jeu de Paume",
+   "address": "1, place de la Concorde 75001 Paris",
+   "start": "2026-10-20T12:00:00.000Z",
+   "end": "2027-01-10T19:00:00.000Z",
+   "image": "https://cdn.paris.fr/qfapv4/2026/07/20/huge-ed62c58fbbd75241e247eb4753d2bce7.jpg",
+   "price": "De 0 à 14 euros.",
+   "free": false,
+   "url": "https://www.paris.fr/evenements/stan-douglas-parallax-116713",
+   "lat": 48.86599,
+   "lng": 2.3232
+  },
+  {
+   "id": "126874",
+   "title": "Gerard Malanga",
+   "teaser": "Figure emblématique de la Factory d’Andy Warhol, Gerard Malanga fut l’un des témoins privilégiés de la scène artistique new-yorkaise des années 1960/1970, dont il a photographié les figures, les rencontres et les moments de vie. Photographe, poète et cinéaste, il en fut à la fois un acteur et un observateur attentif. À travers une sélection de photographies, la Galerie du Jour agnès b. revient sur cette époque où artistes, musiciens, écrivains, cinéastes, danseurs et poètes se côtoyaient dans une effervescence créative et une liberté qui continuent, aujourd’hui encore, à nous fasciner.",
+   "venue": "Galerie du Jour agnès b.",
+   "address": "Place Jean-Michel Basquiat 75013 Paris",
+   "start": "2026-11-04T11:00:00.000Z",
+   "end": "2027-01-10T19:00:00.000Z",
+   "image": "https://cdn.paris.fr/qfapv4/2026/10/30/huge-647e880a9d46013b2988ad428eead9f2.jpg",
+   "price": "",
+   "free": true,
+   "url": "https://www.paris.fr/evenements/gerard-malanga-126874",
+   "lat": 48.83131,
+   "lng": 2.37504
   },
   {
    "id": "114430",
