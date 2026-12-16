@@ -74,6 +74,9 @@
    "p": "Gratuit",
    "free": true
   },
+  "117997": {
+   "h": "Mar–ven 10h–18h · sam–dim 10h–19h · fermé lun"
+  },
   "124445": {
    "p": "Gratuit",
    "free": true,
@@ -264,10 +267,12 @@
   },
   "qb-premieres-nations": {
    "s": "2026-09-29T00:00:00.000Z",
-   "e": "2027-01-17T12:00:00.000Z"
+   "e": "2027-01-17T12:00:00.000Z",
+   "h": "Mar–dim 10h30–19h · nocturne jeu · fermé lun"
   },
   "qb-echoes-tides": {
-   "x": 1
+   "x": 1,
+   "h": "Mar–dim 10h30–19h · nocturne jeu · fermé lun"
   },
   "mnhn-artistes": {
    "h": "Tous les jours sauf le mardi",
@@ -288,6 +293,20 @@
    "h": "Mar–dim 10h–18h · lun 12h–18h",
    "p": "16 € · réduit 13 €",
    "s": "2026-09-24T00:00:00.000Z"
+  },
+  "qb-mivekannin": {
+   "h": "Mar–dim 10h30–19h · nocturne jeu · fermé lun"
+  },
+  "galliera-en-volume": {
+   "h": "Mar–dim 10h–18h · ven 21h · fermé lun",
+   "p": "14 € · réduit 12 €"
+  },
+  "galliera-vestiaire": {
+   "h": "Mar–dim 10h–18h · ven 21h · fermé lun",
+   "p": "14 € · réduit 12 €"
+  },
+  "pdt-cherri": {
+   "h": "12h–22h · fermé mar"
   }
  },
  "add": [
