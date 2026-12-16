@@ -70,7 +70,7 @@ function build(){
     var both=me.filter(function(x){return H2[x.id]});
     sl.push({bg:BG[2],h:both.length?'<div class="w2k">À deux</div><div class="w2n" data-count="'+both.length+'">0</div><div class="w2h" style="font-size:30px">'+(both.length>1?'expositions vues ensemble':'exposition vue ensemble')+'</div><div class="w2t">'+both.slice(0,3).map(function(x){return E(x.t)}).join('<br>')+'</div>':'<div class="w2k">Côté '+E(pn)+'</div><div class="w2n" data-count="'+Object.keys(H2).length+'">0</div><div class="w2h" style="font-size:30px">'+(Object.keys(H2).length>1?'expositions vues':'exposition vue')+'</div><div class="w2t">Pas encore de visite en commun cette année : ça se prépare.</div>'});
   }
-  sl.push({bg:BG[0],ph:imgOf(best),last:true,share:true,sum:{n:n,hrs:hrs(n),v:tv,p:pr[0],img:imgOf(best),yr:yr},h:'<div class="w2k">Atrium · '+yr+'</div><div class="w2h" style="font-size:40px">Merci pour<br>cette année</div><div class="w2t">'+V().pl(n,'exposition','expositions')+' · '+V().pl(vn.length,'lieu','lieux')+' · environ '+hrs(n)+' h<br>'+E(pr[0])+'</div><button class="w2btn f" data-w2="s">Enregistrer ma carte</button><button class="w2btn" data-w2="x">Fermer</button>'});
+  sl.push({bg:BG[0],ph:imgOf(best),last:true,share:true,sum:{n:n,hrs:hrs(n),nv:vn.length,v:tv,p:pr[0],img:imgOf(best),yr:yr,bt:best.t,bv:best.v,br:best.r,top:top3.map(function(x){return{t:x.t,v:x.v}})},h:'<div class="w2k">Atrium · '+yr+'</div><div class="w2h" style="font-size:40px">Merci pour<br>cette année</div><div class="w2t">'+V().pl(n,'exposition','expositions')+' · '+V().pl(vn.length,'lieu','lieux')+' · environ '+hrs(n)+' h<br>'+E(pr[0])+'</div><button class="w2btn f" data-w2="s">Enregistrer ma carte</button><button class="w2btn" data-w2="x">Fermer</button>'});
   return sl;
 }
 
@@ -90,24 +90,40 @@ function close(){el.className='';el.innerHTML='';live=false;document.body.style.
 function rr(c,x,y,w,h,r){c.beginPath();c.moveTo(x+r,y);c.arcTo(x+w,y,x+w,y+h,r);c.arcTo(x+w,y+h,x,y+h,r);c.arcTo(x,y+h,x,y,r);c.arcTo(x,y,x+w,y,r);c.closePath()}
 function prep(s){
   shareBlob=null;
-  var go2=function(img){
-    var cv=document.createElement('canvas');cv.width=1080;cv.height=1920;var c=cv.getContext('2d');
-    var g=c.createLinearGradient(0,0,0,1920);g.addColorStop(0,'#6B1E3A');g.addColorStop(1,'#1C1A19');c.fillStyle=g;c.fillRect(0,0,1080,1920);
-    c.textAlign='center';c.fillStyle='rgba(255,255,255,.75)';c.font='500 34px Jost,sans-serif';
-    c.fillText('A T R I U M   ·   '+s.yr,540,150);
-    if(img){c.save();rr(c,200,230,680,880,28);c.clip();var r=Math.max(680/img.width,880/img.height),w=img.width*r,h=img.height*r;c.drawImage(img,200+(680-w)/2,230+(880-h)/2,w,h);c.restore()}
-    var y=img?1290:640;
-    c.fillStyle='#E4CC96';c.font='600 230px "Cormorant Garamond",Georgia,serif';c.fillText(String(s.n),540,y+80);
-    c.fillStyle='#fff';c.font='600 62px "Cormorant Garamond",Georgia,serif';c.fillText(s.n>1?'expositions vues':'exposition vue',540,y+160);
-    c.font='400 40px Jost,sans-serif';c.fillStyle='rgba(255,255,255,.88)';c.fillText('environ '+s.hrs+' h · '+s.v,540,y+235);
-    c.fillStyle='#E4CC96';c.font='italic 600 64px "Cormorant Garamond",Georgia,serif';c.fillText(s.p,540,y+340);
+  var QM=String.fromCharCode(63);
+  var load=function(u){return new Promise(function(res){if(!u){res(null);return}var im=new Image(),d=false,fin=function(v){if(!d){d=true;res(v)}};im.crossOrigin='anonymous';im.onload=function(){fin(im)};im.onerror=function(){fin(null)};setTimeout(function(){fin(null)},6000);im.src='https://images.weserv.nl/'+QM+'url='+encodeURIComponent(String(u).replace(/^https?:\/\//,''))+'&w=1000&output=jpg'})};
+  var fitT=function(c,txt,font,w){var z=parseInt(font,10),f;do{f=font.replace(/\d+px/,z+'px');c.font=f;z-=2}while(c.measureText(txt).width>w&&z>20);return txt};
+  var cut=function(c,txt,w){if(c.measureText(txt).width<=w)return txt;while(txt.length>3&&c.measureText(txt+'…').width>w)txt=txt.slice(0,-1);return txt+'…'};
+  Promise.all([load(s.img),(document.fonts&&document.fonts.ready)||Promise.resolve()]).then(function(r){
+    var img=r[0],cv=document.createElement('canvas');cv.width=1080;cv.height=1920;var c=cv.getContext('2d');
+    c.fillStyle='#1C1A19';c.fillRect(0,0,1080,1920);
+    if(img){var sm=document.createElement('canvas');sm.width=27;sm.height=48;var sc=sm.getContext('2d');var q=Math.max(27/img.width,48/img.height);sc.drawImage(img,(27-img.width*q)/2,(48-img.height*q)/2,img.width*q,img.height*q);c.imageSmoothingEnabled=true;c.imageSmoothingQuality='high';c.drawImage(sm,0,0,1080,1920)}
+    var g=c.createLinearGradient(0,0,0,1920);g.addColorStop(0,img?'rgba(107,30,58,.78)':'#6B1E3A');g.addColorStop(.55,img?'rgba(28,26,25,.72)':'#2a1620');g.addColorStop(1,img?'rgba(28,26,25,.95)':'#1C1A19');c.fillStyle=g;c.fillRect(0,0,1080,1920);
+    c.textAlign='center';c.fillStyle='rgba(255,255,255,.8)';c.font='500 32px Jost,sans-serif';c.fillText('A T R I U M    ·    '+s.yr,540,130);
+    c.strokeStyle='rgba(228,204,150,.55)';c.lineWidth=2;c.beginPath();c.moveTo(440,170);c.lineTo(640,170);c.stroke();
+    c.fillStyle='#E4CC96';c.font='600 300px "Cormorant Garamond",Georgia,serif';c.fillText(String(s.n),540,470);
+    c.fillStyle='#fff';c.font='600 64px "Cormorant Garamond",Georgia,serif';c.fillText(s.n>1?'expositions vues':'exposition vue',540,560);
+    c.fillStyle='rgba(255,255,255,.82)';c.font='400 36px Jost,sans-serif';c.fillText(s.n+' · '+s.hrs+' h environ · '+s.nv+(s.nv>1?' lieux':' lieu'),540,625);
+    c.fillText('',540,0);
+    var top=s.top||[];
+    if(img){
+      var pw=500,ph=640,px=290,py=700;
+      c.save();c.shadowColor='rgba(0,0,0,.55)';c.shadowBlur=60;c.shadowOffsetY=24;c.fillStyle='#000';rr(c,px,py,pw,ph,22);c.fill();c.restore();
+      c.save();rr(c,px,py,pw,ph,22);c.clip();var k=Math.max(pw/img.width,ph/img.height);c.drawImage(img,px+(pw-img.width*k)/2,py+(ph-img.height*k)/2,img.width*k,img.height*k);c.restore();
+      c.fillStyle='#E4CC96';c.font='500 26px Jost,sans-serif';c.fillText('M O N   C O U P   D E   C Œ U R',540,py+ph+62);
+      c.fillStyle='#fff';fitT(c,'',' 600 54px "Cormorant Garamond",Georgia,serif'.trim(),900);var tt=cut(c,s.bt||'',900);c.fillText(tt,540,py+ph+128);
+      c.fillStyle='rgba(255,255,255,.75)';c.font='400 32px Jost,sans-serif';c.fillText(cut(c,s.bv||'',900),540,py+ph+180);
+      if(s.br){c.fillStyle='#E4CC96';c.font='400 44px Jost,sans-serif';c.fillText('★★★★★'.slice(0,s.br)+'☆☆☆☆☆'.slice(0,5-s.br),540,py+ph+244)}
+      var by=py+ph+330;
+    }else{
+      c.fillStyle='#E4CC96';c.font='500 26px Jost,sans-serif';c.fillText('M O N   T O P',540,760);
+      c.textAlign='left';top.slice(0,3).forEach(function(x,i){var y=860+i*190;c.fillStyle='#E4CC96';c.font='600 110px "Cormorant Garamond",Georgia,serif';c.fillText(String(i+1),130,y+40);c.fillStyle='#fff';c.font='600 50px "Cormorant Garamond",Georgia,serif';c.fillText(cut(c,x.t||'',740),260,y);c.fillStyle='rgba(255,255,255,.72)';c.font='400 30px Jost,sans-serif';c.fillText(cut(c,x.v||'',740),260,y+50)});c.textAlign='center';
+      var by=1520;
+    }
+    c.fillStyle='#E4CC96';c.font='italic 600 78px "Cormorant Garamond",Georgia,serif';c.fillText(s.p,540,Math.max(by,1600));
+    c.fillStyle='rgba(255,255,255,.55)';c.font='400 28px Jost,sans-serif';c.fillText('Mon année au musée',540,1850);
     try{cv.toBlob(function(b){shareBlob=b},'image/png')}catch(e){shareBlob=null}
-  };
-  var fin=function(img){(document.fonts&&document.fonts.ready?document.fonts.ready:Promise.resolve()).then(function(){go2(img)})};
-  if(!s.img){fin(null);return}
-  var im=new Image(),done=false;im.crossOrigin='anonymous';
-  im.onload=function(){if(!done){done=true;fin(im)}};im.onerror=function(){if(!done){done=true;fin(null)}};
-  setTimeout(function(){if(!done){done=true;fin(null)}},4000);im.src=s.img;
+  });
 }
 function save(btn){
   if(!shareBlob){btn.textContent='Un instant…';setTimeout(function(){btn.textContent='Enregistrer ma carte'},1200);return}
