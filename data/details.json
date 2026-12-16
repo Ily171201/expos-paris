@@ -21,6 +21,9 @@
   "115754": {
    "h": "Mar–dim 10h–18h · fermé le lundi"
   },
+  "116280": {
+   "h": "Mar–dim 14h–19h"
+  },
   "116713": {
    "h": "Mar 11h–21h · mer–dim 11h–19h · fermé le lundi"
   },
@@ -28,7 +31,9 @@
    "h": "Mar, mer, ven–dim 12h–19h · jeu 12h–21h · fermé le lundi"
   },
   "116992": {
-   "h": "Mer–dim 11h–19h"
+   "h": "Mer–dim 11h–19h",
+   "p": "Gratuit",
+   "free": true
   },
   "117724": {
    "h": "Tous les jours 11h–19h sauf le mardi · nocturne ven. jusqu’à 21h"
@@ -65,7 +70,9 @@
    "h": "Lun, mer–dim 11h–18h · fermé le mardi"
   },
   "117993": {
-   "h": "Lun–mer et dim 12h–minuit · jeu–sam 12h–2h"
+   "h": "Lun–mer et dim 12h–minuit · jeu–sam 12h–2h",
+   "p": "Gratuit",
+   "free": true
   },
   "124445": {
    "p": "Gratuit",
@@ -78,17 +85,24 @@
   "124909": {
    "h": "Lun, mer, ven–dim 11h–19h · jeu 11h–21h · fermé le mardi"
   },
+  "125776": {
+   "h": "Mar–dim 14h–19h"
+  },
   "126203": {
    "h": "Lun–sam 10h–19h"
   },
   "126331": {
    "h": "Jeu–sam 17h–17h45",
-   "n": "Uniquement sur réservation."
+   "n": "Uniquement sur réservation.",
+   "p": "Gratuit",
+   "free": true
   },
   "126332": {
    "h": "Sam–dim 17h–17h45",
    "n": "Uniquement sur réservation.",
-   "s": "2026-10-24T12:00:00.000Z"
+   "s": "2026-10-24T12:00:00.000Z",
+   "p": "Gratuit",
+   "free": true
   },
   "126829": {
    "h": "Mar–sam 12h–19h"
@@ -135,10 +149,14 @@
    "n": "Ouverte seulement ces deux jours ; réservation conseillée."
   },
   "128803": {
-   "h": "Mar–sam 13h–19h"
+   "h": "Mar–sam 13h–19h",
+   "p": "Gratuit",
+   "free": true
   },
   "128804": {
-   "h": "Mar–sam 13h–19h"
+   "h": "Mar–sam 13h–19h",
+   "p": "Gratuit",
+   "free": true
   },
   "128817": {
    "h": "Mer–sam 11h–13h et 14h–19h"
