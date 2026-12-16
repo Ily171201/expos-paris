@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-16T06:34:14.592Z",
+ "updatedAt": "2026-12-16T12:35:17.774Z",
  "items": [
   {
    "id": "126203",
@@ -707,21 +707,6 @@
    "lng": 2.35542
   },
   {
-   "id": "116800",
-   "title": "Soleil et Lune. Andreas Eriksson en dialogue avec Ivan Aguéli",
-   "teaser": "L’Institut suédois consacre son exposition d’automne à Andreas Eriksson (né en 1975), figure majeure de la scène artistique contemporaine. Son œuvre méditative, aux tons terreux et végétaux, est mise en regard de celle d'Ivan Aguéli (1869 – 1917), artiste, penseur et grand voyageur.",
-   "venue": "Institut suédois",
-   "address": "11, rue Payenne 75003 Paris",
-   "start": "2026-10-20T13:00:00.000Z",
-   "end": "2027-01-10T19:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/07/21/huge-757686f419a37ae26c7ff42acf018c6a.jpg",
-   "price": "",
-   "free": true,
-   "url": "https://www.paris.fr/evenements/soleil-et-lune-andreas-eriksson-en-dialogue-avec-ivan-agueli-116800",
-   "lat": 48.85811,
-   "lng": 2.3623
-  },
-  {
    "id": "117923",
    "title": "Andy Warhol. La ligne et l’image",
    "teaser": "Si le nom d’Andy Warhol évoque immédiatement les sérigraphies et les portraits de célébrités, son œuvre dessinée occupe une place essentielle dans sa pratique artistique. L’exposition « Andy Warhol. La ligne et l’image » révèle combien ce médium, loin d’être accessoire, accompagne l’ensemble de sa carrière.",
@@ -735,6 +720,21 @@
    "url": "https://www.paris.fr/evenements/andy-warhol-la-ligne-et-l-image-117923",
    "lat": 48.84889,
    "lng": 2.33407
+  },
+  {
+   "id": "116800",
+   "title": "Soleil et Lune. Andreas Eriksson en dialogue avec Ivan Aguéli",
+   "teaser": "L’Institut suédois consacre son exposition d’automne à Andreas Eriksson (né en 1975), figure majeure de la scène artistique contemporaine. Son œuvre méditative, aux tons terreux et végétaux, est mise en regard de celle d'Ivan Aguéli (1869 – 1917), artiste, penseur et grand voyageur.",
+   "venue": "Institut suédois",
+   "address": "11, rue Payenne 75003 Paris",
+   "start": "2026-10-20T13:00:00.000Z",
+   "end": "2027-01-10T19:00:00.000Z",
+   "image": "https://cdn.paris.fr/qfapv4/2026/07/21/huge-757686f419a37ae26c7ff42acf018c6a.jpg",
+   "price": "",
+   "free": true,
+   "url": "https://www.paris.fr/evenements/soleil-et-lune-andreas-eriksson-en-dialogue-avec-ivan-agueli-116800",
+   "lat": 48.85811,
+   "lng": 2.3623
   },
   {
    "id": "117724",
