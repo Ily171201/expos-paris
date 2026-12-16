@@ -70,7 +70,7 @@ function build(){
     var both=me.filter(function(x){return H2[x.id]});
     sl.push({bg:BG[2],h:both.length?'<div class="w2k">À deux</div><div class="w2n" data-count="'+both.length+'">0</div><div class="w2h" style="font-size:30px">'+(both.length>1?'expositions vues ensemble':'exposition vue ensemble')+'</div><div class="w2t">'+both.slice(0,3).map(function(x){return E(x.t)}).join('<br>')+'</div>':'<div class="w2k">Côté '+E(pn)+'</div><div class="w2n" data-count="'+Object.keys(H2).length+'">0</div><div class="w2h" style="font-size:30px">'+(Object.keys(H2).length>1?'expositions vues':'exposition vue')+'</div><div class="w2t">Pas encore de visite en commun cette année : ça se prépare.</div>'});
   }
-  sl.push({bg:BG[0],ph:imgOf(best),last:true,share:true,sum:{n:n,hrs:hrs(n),v:tv,p:pr[0],img:imgOf(best),yr:yr},h:'<div class="w2k">Atrium · '+yr+'</div><div class="w2h" style="font-size:40px">Merci pour<br>cette année</div><div class="w2t">'+n+' · '+V().pl(vn.length,'lieu','lieux')+' · environ '+hrs(n)+' h<br>'+E(pr[0])+'</div><button class="w2btn f" data-w2="s">Enregistrer ma carte</button><button class="w2btn" data-w2="x">Fermer</button>'});
+  sl.push({bg:BG[0],ph:imgOf(best),last:true,share:true,sum:{n:n,hrs:hrs(n),v:tv,p:pr[0],img:imgOf(best),yr:yr},h:'<div class="w2k">Atrium · '+yr+'</div><div class="w2h" style="font-size:40px">Merci pour<br>cette année</div><div class="w2t">'+V().pl(n,'exposition','expositions')+' · '+V().pl(vn.length,'lieu','lieux')+' · environ '+hrs(n)+' h<br>'+E(pr[0])+'</div><button class="w2btn f" data-w2="s">Enregistrer ma carte</button><button class="w2btn" data-w2="x">Fermer</button>'});
   return sl;
 }
 
