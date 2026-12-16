@@ -167,7 +167,7 @@ document.addEventListener('click',function(ev){
   if(a==='vunsee'){if(confirm('Retirer cette exposition de ton carnet ?')){delete seen[id];save();reopen(id);keep(render)}return}
   if(a==='vstar'){var v=seen[id];if(!v)return;var r=+t.getAttribute('data-v');v.r=(v.r===r?0:r);save();var bs=document.querySelectorAll('#shc [data-st="'+id+'"] button');[].forEach.call(bs,function(b,i){b.textContent=i<v.r?'★':'☆'});return}
   if(a==='vcar'){cur='car';drawCar();$('#sheet').className='open';document.body.style.overflow='hidden';$('#shc').scrollTop=0;return}
-  if(a==='vwrap'){closeSheet();cur='';openWrap();return}
+  if(a==='vwrap'){closeSheet();cur='';if(!(window.openWrapped&&window.openWrapped()))openWrap();return}
 });
 var nt=null;
 document.addEventListener('input',function(ev){
@@ -181,4 +181,5 @@ document.addEventListener('change',function(ev){
 });
 var _cs=closeSheet;closeSheet=function(){cur='';_cs()};
 sync();
+window.VU={esc:esc,pl:pl,MO:MO,stars:stars,entries:entries,seen:function(){return seen},P:function(){return P}};
 })();
