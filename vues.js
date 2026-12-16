@@ -107,14 +107,15 @@ renderEnvies=function(){
   var h=_re(),n=Object.keys(seen).length;
   return h.replace('<div class="seg','<div class="vl"><a data-act="vcar">Carnet de visites · '+pl(n,'vue','vues')+'</a><a data-act="vwrap">Wrapped '+TODAY.getFullYear()+' ›</a></div><div class="seg');
 };
-function entries(o){return Object.keys(o).map(function(id){var v=o[id];return {id:id,d:v.d||'',r:v.r||0,n:v.n||'',t:v.t||id,v:v.v||'',h:v.h||DEF}}).sort(function(a,b){return a.d<b.d?1:a.d>b.d?-1:0})}
+function entries(o){return Object.keys(o).map(function(id){var v=o[id];return {id:id,d:v.d||'',r:v.r||0,n:v.n||'',t:v.t||id,v:v.v||'',h:v.h||DEF,a:v.a||0}}).sort(function(a,b){return a.d<b.d?1:a.d>b.d?-1:0})}
 function item(x,own){
   var open=own&&S.by[x.id]?' data-act="open" data-id="'+esc(x.id)+'" style="cursor:pointer"':'';
   return '<div class="vc"'+open+'><b>'+esc(x.t)+'</b><span>'+esc(x.v)+(x.d?' · '+esc(fdate(x.d)):'')+'</span>'+(x.r?'<div class="g">'+stars(x.r)+'</div>':'')+(x.n?'<p>« '+esc(x.n)+' »</p>':'')+'</div>';
 }
+function mapSec(me){if(!window.ParisMap||!me.length)return '';var pc=ParisMap.counts(me);return '<div class="vg">Ma carte de Paris · '+pc.n+'/20 arrondissements</div><div style="padding:6px 4px 2px">'+ParisMap.svg(pc,{dark:false})+'</div>'+(pc.top?'<p class="m" style="margin:4px 0 14px">Ton arrondissement favori : '+ParisMap.ord(pc.top)+' ('+pc.tv+(pc.tv>1?' expos':' expo')+')</p>':'')}
 function drawCar(){
   var me=entries(seen),o='<button class="x" data-act="close" aria-label="Fermer">×</button><div class="sb ab spw"><div class="rv">Carnet de visites</div><h3>Nos expositions vues</h3>';
-  o+='<div class="vg">Mes visites ('+me.length+')</div>'+(me.length?me.map(function(x){return item(x,true)}).join(''):'<p class="m">Ouvre une exposition et touche « Je l’ai vue » pour la noter ici.</p>');
+  o+=mapSec(me);o+='<div class="vg">Mes visites ('+me.length+')</div>'+(me.length?me.map(function(x){return item(x,true)}).join(''):'<p class="m">Ouvre une exposition et touche « Je l’ai vue » pour la noter ici.</p>');
   for(var w in P){var l=entries(P[w]);o+='<div class="vg">Visites de '+esc(w)+' ('+l.length+')</div>'+(l.length?l.map(function(x){return item(x,false)}).join(''):'<p class="m">Rien pour l’instant.</p>')}
   o+='<button class="btn pri" data-act="vwrap" style="width:100%;margin-top:22px">Voir le Wrapped '+TODAY.getFullYear()+'</button></div>';
   $('#shc').innerHTML=o;
@@ -163,7 +164,7 @@ wr.addEventListener('click',function(ev){
 document.addEventListener('click',function(ev){
   var t=ev.target.closest('[data-act]');if(!t)return;var a=t.getAttribute('data-act'),id=t.getAttribute('data-id');
   if(a.charAt(0)!=='v'||a==='vsel')return;
-  if(a==='vseen'){var e=S.by[id];if(!e)return;seen[id]={d:iso(TODAY),r:0,n:'',t:T(e),v:e.venue||'',h:(typeof THM!=='undefined'&&THM[id])||DEF};save();reopen(id);keep(render);return}
+  if(a==='vseen'){var e=S.by[id];if(!e)return;seen[id]={d:iso(TODAY),r:0,n:'',t:T(e),v:e.venue||'',h:(typeof THM!=='undefined'&&THM[id])||DEF,a:(window.ParisMap?ParisMap.arr(e):0)};save();reopen(id);keep(render);return}
   if(a==='vunsee'){if(confirm('Retirer cette exposition de ton carnet ?')){delete seen[id];save();reopen(id);keep(render)}return}
   if(a==='vstar'){var v=seen[id];if(!v)return;var r=+t.getAttribute('data-v');v.r=(v.r===r?0:r);save();var bs=document.querySelectorAll('#shc [data-st="'+id+'"] button');[].forEach.call(bs,function(b,i){b.textContent=i<v.r?'★':'☆'});return}
   if(a==='vcar'){cur='car';drawCar();$('#sheet').className='open';document.body.style.overflow='hidden';$('#shc').scrollTop=0;return}
