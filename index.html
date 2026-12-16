@@ -379,6 +379,184 @@ fetch('data/expos.json?'+Date.now()).then(function(r){if(!r.ok)throw 0;return r.
 .then(function(j){return fetch('data/details.json?'+Date.now()).then(function(r){return r.ok?r.json():{}}).catch(function(){return {}}).then(function(d){DT=d||{};load(j)})}).catch(function(){$('#main').innerHTML='<div class="empty">Impossible de charger les expositions pour le moment.</div>'});
 
 if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(function(){});
+/* ===== Espace partagé (Supabase, table partage) ===== */
+(function(){
+var SB='https://zskdiyzbevpyeofnfgff.supabase.co/rest/v1/partage',KEY='sb_publishable_6xXTLVoYFlMHJn-w_k2RIg_OVoHhZ9G';
+var WD=['lune','ocre','iris','lilas','opale','aube','ambre','sable','brume','cedre','olive','perle','ivoire','azur','jade','corail','safran','indigo','mimosa','pivoine'];
+var sp=ls('space',null),R=ls('sp_R',{fav:{},duo:{},me:{},when:{}}),pushed=ls('sp_pushed',{fav:[],duo:[],when:{}});
+var st={ok:null,t:0,busy:false,again:false,hb:false},tm=null,deb=null;
+var enc=encodeURIComponent;
+function raw(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
+function clean(n){return String(n||'').replace(/[^A-Za-zÀ-ÿ0-9 '’-]/g,'').replace(/\s+/g,' ').trim().slice(0,20)}
+function rnd(n){var a=new Uint32Array(1);crypto.getRandomValues(a);return a[0]%n}
+function newCode(){var d='';for(var i=0;i<6;i++)d+=rnd(10);return WD[rnd(WD.length)]+'-'+WD[rnd(WD.length)]+'-'+d}
+function api(method,qs,body,extra,code){
+  var h={'apikey':KEY,'x-space-code':code||sp.code,'Content-Type':'application/json'};
+  if(extra)for(var k in extra)h[k]=extra[k];
+  return fetch(SB+qs,{method:method,headers:h,body:body?JSON.stringify(body):undefined}).then(function(r){
+    if(!r.ok)throw new Error(r.status);return method==='GET'?r.json():null})
+}
+function others(k){var o=[];if(!sp)return o;for(var w in R[k])if(w!==sp.me)o=o.concat(R[k][w]);return o}
+function partner(){if(!sp)return '';for(var w in R.me)if(w!==sp.me)return w;return ''}
+function beat(){return api('POST','',[{code:sp.code,kind:'me',item:'-',who:sp.me,data:{t:new Date().toISOString()}}],{'Prefer':'resolution=merge-duplicates'})}
+
+function flush(){
+  if(!sp)return Promise.resolve();
+  var c={fav:favs.slice(),duo:duo.slice(),when:JSON.parse(JSON.stringify(when))},rows=[],del=[];
+  ['fav','duo'].forEach(function(k){
+    c[k].forEach(function(id){if(pushed[k].indexOf(id)<0)rows.push({code:sp.code,kind:k,item:id,who:sp.me,data:{}})});
+    pushed[k].forEach(function(id){if(c[k].indexOf(id)<0)del.push([k,id,sp.me])});
+  });
+  Object.keys(c.when).forEach(function(id){if(pushed.when[id]!==c.when[id])rows.push({code:sp.code,kind:'when',item:id,who:'commun',data:{d:c.when[id]}})});
+  Object.keys(pushed.when).forEach(function(id){if(!(id in c.when))del.push(['when',id,'commun'])});
+  var p=[];
+  if(rows.length)p.push(api('POST','',rows,{'Prefer':'resolution=merge-duplicates'}));
+  del.forEach(function(o){p.push(api('DELETE','?code=eq.'+enc(sp.code)+'&kind=eq.'+o[0]+'&item=eq.'+enc(o[1])+'&who=eq.'+enc(o[2])))});
+  return Promise.all(p).then(function(){pushed=c;raw('sp_pushed',pushed)});
+}
+function parse(rows){
+  var n={fav:{},duo:{},me:{},when:{}};
+  rows.forEach(function(r){
+    if(r.kind==='fav'||r.kind==='duo'){(n[r.kind][r.who]=n[r.kind][r.who]||[]).push(r.item)}
+    else if(r.kind==='me'){n.me[r.who]=(r.data&&r.data.t)||r.updated_at||''}
+    else if(r.kind==='when'&&r.data&&r.data.d){n.when[r.item]=r.data.d}
+  });
+  return n;
+}
+function merge(n){
+  var ch=false;
+  if(!sp.init){
+    [['fav',favs],['duo',duo]].forEach(function(a){(n[a[0]][sp.me]||[]).forEach(function(id){if(a[1].indexOf(id)<0){a[1].push(id);ch=true}})});
+    Object.keys(n.when).forEach(function(id){if(!(id in when)){when[id]=n.when[id];ch=true}});
+    sp.init=true;raw('space',sp);
+  }else{
+    Object.keys(n.when).forEach(function(id){if(when[id]!==n.when[id]&&pushed.when[id]===when[id]){when[id]=n.when[id];pushed.when[id]=n.when[id];ch=true}});
+    Object.keys(pushed.when).forEach(function(id){if(!(id in n.when)&&when[id]===pushed.when[id]){delete when[id];delete pushed.when[id];ch=true}});
+  }
+  if(ch){raw('favs',favs);raw('duo',duo);raw('when',when);raw('sp_pushed',pushed)}
+}
+function pull(){
+  return api('GET','?select=kind,item,who,data,updated_at&code=eq.'+enc(sp.code)).then(function(rows){var n=parse(rows);merge(n);R=n;raw('sp_R',R)});
+}
+function sig(){return JSON.stringify([R,when,favs,duo,st.ok])}
+function refresh(){if(S.view==='envies'&&$('#sheet').className!=='open')keep(render)}
+function sync(){
+  if(!sp)return Promise.resolve();
+  if(st.busy){st.again=true;return Promise.resolve()}
+  st.busy=true;var b=sig();
+  return flush().then(pull).then(function(){st.ok=true;st.t=Date.now();if(!st.hb){st.hb=true;beat().catch(function(){})}})
+  .catch(function(){st.ok=false}).then(function(){st.busy=false;if(sig()!==b)refresh();if(st.again){st.again=false;sched()}});
+}
+function sched(){clearTimeout(deb);deb=setTimeout(sync,600)}
+function start(){if(tm||!sp)return;tm=setInterval(function(){if(!document.hidden)sync()},20000)}
+function stop(){clearInterval(tm);tm=null}
+document.addEventListener('visibilitychange',function(){if(!document.hidden)sync()});
+window.addEventListener('online',function(){sync()});
+
+var _sv=sv;sv=function(k,v){_sv(k,v);if(sp&&(k==='favs'||k==='duo'||k==='when'))sched()};
+
+/* ---- styles ---- */
+var css=document.createElement('style');css.textContent=
+'.spc{margin:8px 22px 4px;padding:18px 18px 16px;border:1px solid var(--line);border-radius:18px;background:#fff}'+
+'.spc b{display:block;font-family:"Cormorant Garamond",Georgia,serif;font-size:23px;font-weight:600;margin-bottom:4px}'+
+'.spc p{font-size:13.5px;color:var(--mute);line-height:1.45;margin:0 0 14px}'+
+'.spc .btn{width:100%}.spc a{display:block;text-align:center;margin-top:12px;font-size:13px;color:var(--mute);text-decoration:underline;text-underline-offset:3px;cursor:pointer}'+
+'.spl{display:flex;align-items:center;gap:8px;margin:8px 22px 0;font-size:12.5px;color:var(--mute)}'+
+'.spl i{width:7px;height:7px;border-radius:50%;background:#6a9a6a;flex:none}.spl i.off{background:#b9ada0}'+
+'.spl a{margin-left:auto;text-decoration:underline;text-underline-offset:3px;cursor:pointer;white-space:nowrap}'+
+'.tg{display:inline-block;margin-top:6px;padding:3px 10px;border:1px solid #C9A96A;border-radius:99px;font-size:11px;letter-spacing:.06em;color:#8a6d2f}'+
+'.spn{margin-top:14px;padding:10px 14px;border-radius:12px;background:#f3ece1;font-size:13.5px;line-height:1.4}'+
+'.spw p{font-size:14.5px;line-height:1.5;color:var(--ink);margin-top:10px}.spw p.m{color:var(--mute);font-size:13px}'+
+'.spw h3{font-family:"Cormorant Garamond",Georgia,serif;font-size:30px;line-height:1.1;margin-top:6px}'+
+'.spw label{display:block;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--mute);margin:18px 0 6px}'+
+'.spw .q{font-size:16px;border-radius:14px}'+
+'.spw .code{font-family:"Cormorant Garamond",Georgia,serif;font-size:30px;font-weight:600;color:var(--wine);text-align:center;padding:16px 8px;border:1px dashed #C9A96A;border-radius:14px;margin:16px 0 6px;word-break:break-all;-webkit-user-select:all;user-select:all}'+
+'.spw .err{color:#a33;font-size:13px;margin-top:10px;min-height:16px}.spw .btn{margin-top:10px;width:100%}'+
+'.seg.s3 button{font-size:12.5px;padding:8px 2px}';
+document.head.appendChild(css);
+
+/* ---- écran Envies ---- */
+function panel(){
+  if(!sp)return '<div class="spc"><b>Notre espace à deux</b><p>Retrouvez vos envies, choisissez vos sorties et fixez vos dates ensemble, sur vos deux téléphones.</p><button class="btn pri" data-act="spnew">Créer notre espace</button><a data-act="spjoin">J’ai déjà un code</a></div>';
+  var pn=partner();
+  return '<div class="spl"><i class="'+(st.ok===false?'off':'')+'"></i><span>Espace partagé · '+(pn?'avec '+esc(pn):'en attente de votre moitié')+(st.ok===false?' · hors ligne':'')+'</span><a data-act="spinfo">Gérer</a></div>';
+}
+renderEnvies=function(){
+  var pn=sp?partner():'',seg=S.seg;
+  if(seg==='her'&&!pn)seg=S.seg='favs';
+  var du=duo.slice();others('duo').forEach(function(id){if(du.indexOf(id)<0)du.push(id)});
+  var ids=seg==='duo'?(sp?du:duo):seg==='her'?others('fav'):favs;
+  var l=ids.map(function(id){return S.by[id]}).filter(Boolean).sort(function(a,b){var x=when[a.id]||'9999',y=when[b.id]||'9999';return x<y?-1:x>y?1:D(a.end)-D(b.end)});
+  var o='<header class="top"><div class="kick">Pour ne rien oublier</div><h1>Envies</h1></header>'+panel();
+  o+='<div class="seg'+(pn?' s3':'')+'"><button data-act="seg" data-s="favs" class="'+(seg==='favs'?'on':'')+'">Mes envies ('+favs.length+')</button><button data-act="seg" data-s="duo" class="'+(seg==='duo'?'on':'')+'">À deux ('+(sp?du.length:duo.length)+')</button>'+(pn?'<button data-act="seg" data-s="her" class="'+(seg==='her'?'on':'')+'">Ses envies ('+others('fav').length+')</button>':'')+'</div>';
+  var em=seg==='duo'?'Ouvrez une exposition et choisissez « Y aller à deux ».':seg==='her'?'Ses envies apparaîtront ici.':'Touchez le cœur d’une exposition pour la retrouver ici.';
+  o+=l.length?l.map(row).join(''):'<div class="empty">'+CAT+em+'</div>';
+  return o;
+};
+var _row=row;
+row=function(e){
+  var h=_row(e);
+  if(sp&&S.view==='envies'&&S.seg==='duo'){
+    var a=duo.indexOf(e.id)>-1,b=others('duo').indexOf(e.id)>-1,t=a&&b?'Vous deux':(b?(partner()||'Votre moitié'):'Toi');
+    h=h.replace('</div><button class="hb','<div><span class="tg">'+esc(t)+'</span></div></div><button class="hb');
+  }
+  return h;
+};
+var _os=openSheet;
+openSheet=function(id){
+  _os(id);if(!sp)return;
+  var pn=partner()||'Votre moitié',n='';
+  if(others('duo').indexOf(id)>-1)n=pn+' veut y aller à deux.';
+  else if(others('fav').indexOf(id)>-1)n=pn+' a mis cette exposition dans ses envies.';
+  var ac=document.querySelector('#shc .acts');
+  if(n&&ac)ac.insertAdjacentHTML('beforebegin','<div class="spn">'+esc(n)+'</div>');
+};
+
+/* ---- fiches création / rejoindre / gérer ---- */
+function sh(h){$('#shc').innerHTML='<button class="x" data-act="close" aria-label="Fermer">×</button><div class="sb ab spw">'+h+'</div>';$('#sheet').className='open';document.body.style.overflow='hidden';$('#shc').scrollTop=0}
+function err(m){var e=$('#sperr');if(e)e.textContent=m}
+function shareTxt(){return 'Notre espace Atrium ♥ Code : '+sp.code+' — dans l’appli, onglet Envies, « J’ai déjà un code ».'}
+function codeScreen(titre,intro){
+  sh('<div class="rv">Espace partagé</div><h3>'+titre+'</h3><p>'+intro+'</p><div class="code">'+esc(sp.code)+'</div><button class="btn pri" data-act="spshare">Envoyer le code</button><button class="btn" data-act="spcopy">Copier le code</button><p class="m">Ce code donne accès à l’espace : gardez-le pour vous deux.</p>');
+}
+function infoScreen(){
+  var pn=partner();
+  sh('<div class="rv">Espace partagé</div><h3>Notre espace</h3><p>Tu es « '+esc(sp.me)+' ». '+(pn?esc(pn)+' a rejoint l’espace.':'Votre moitié n’a pas encore rejoint l’espace.')+'</p><div class="code">'+esc(sp.code)+'</div><button class="btn pri" data-act="spshare">Envoyer le code</button><button class="btn" data-act="spcopy">Copier le code</button><button class="btn" data-act="spsync">Synchroniser maintenant</button><button class="btn" data-act="spleave">Quitter l’espace</button><p class="m">'+(st.ok===false?'Hors ligne : les changements seront envoyés au retour du réseau.':(st.t?'Dernière synchronisation à '+new Date(st.t).toLocaleTimeString('fr-FR',{hour:'2-digit',minute:'2-digit'})+'.':'Synchronisation en cours…'))+'</p>');
+}
+function msg(a){var b=document.querySelector('#shc [data-act="'+a+'"]');return b}
+document.addEventListener('click',function(ev){
+  var t=ev.target.closest('[data-act]');if(!t)return;var a=t.getAttribute('data-act');
+  if(a.indexOf('sp')!==0)return;
+  if(a==='spnew'){sh('<div class="rv">Espace partagé</div><h3>Créer notre espace</h3><p>Vos envies, vos sorties à deux et vos dates, synchronisées sur vos deux téléphones.</p><label>Ton prénom</label><input class="q" id="spname" maxlength="20" autocomplete="off" value="'+esc(ls('spname',''))+'"><div class="err" id="sperr"></div><button class="btn pri" data-act="spgo">Créer l’espace</button>');return}
+  if(a==='spjoin'){sh('<div class="rv">Espace partagé</div><h3>Rejoindre l’espace</h3><p>Saisis le code reçu pour retrouver vos envies communes.</p><label>Code</label><input class="q" id="spcode" autocapitalize="none" autocorrect="off" spellcheck="false" placeholder="lune-ocre-123456"><label>Ton prénom</label><input class="q" id="spname" maxlength="20" autocomplete="off" value="'+esc(ls('spname',''))+'"><div class="err" id="sperr"></div><button class="btn pri" data-act="spjoinok">Rejoindre</button>');return}
+  if(a==='spgo'){
+    var nm=clean($('#spname').value);if(!nm){err('Indique ton prénom.');return}
+    t.disabled=true;raw('spname',nm);
+    var s0={code:newCode(),me:nm,init:true};sp=s0;pushed={fav:[],duo:[],when:{}};R={fav:{},duo:{},me:{},when:{}};
+    beat().then(flush).then(function(){raw('space',sp);raw('sp_pushed',pushed);R.me[nm]=new Date().toISOString();raw('sp_R',R);st.ok=true;st.t=Date.now();st.hb=true;start();render();codeScreen('Votre espace est prêt','Envoie ce code à ta moitié : elle le saisira une seule fois dans l’appli.')})
+    .catch(function(){sp=null;t.disabled=false;err('Connexion impossible. Réessaie dans un instant.')});
+    return}
+  if(a==='spjoinok'){
+    var code=String($('#spcode').value||'').trim().toLowerCase().replace(/\s+/g,'-'),nm2=clean($('#spname').value);
+    if(!/^[a-z0-9-]{6,40}$/.test(code)){err('Code invalide.');return}
+    if(!nm2){err('Indique ton prénom.');return}
+    t.disabled=true;raw('spname',nm2);
+    var old=sp;sp={code:code,me:nm2,init:false};
+    api('GET','?select=kind&limit=1&code=eq.'+enc(code)).then(function(rows){
+      if(!rows.length){sp=old;t.disabled=false;err('Ce code ne correspond à aucun espace.');return}
+      pushed={fav:[],duo:[],when:{}};raw('space',sp);raw('sp_pushed',pushed);
+      return beat().then(pull).then(flush).then(function(){st.ok=true;st.t=Date.now();st.hb=true;start();render();var pn=partner();sh('<div class="rv">Espace partagé</div><h3>Bienvenue</h3><p>Vous partagez maintenant vos envies'+(pn?' avec '+esc(pn):'')+'. Les changements apparaissent chez l’autre en quelques secondes.</p><button class="btn pri" data-act="close">Voir nos envies</button>')})
+    }).catch(function(){if(!old){try{localStorage.removeItem('space')}catch(e){}}sp=old;t.disabled=false;err('Connexion impossible. Réessaie dans un instant.')});
+    return}
+  if(a==='spinfo'){infoScreen();return}
+  if(a==='spshare'){if(navigator.share){navigator.share({title:'Atrium',text:shareTxt()}).catch(function(){})}else if(navigator.clipboard){navigator.clipboard.writeText(shareTxt()).then(function(){t.textContent='Copié ✓'})}return}
+  if(a==='spcopy'){if(navigator.clipboard)navigator.clipboard.writeText(sp.code).then(function(){t.textContent='Copié ✓'});return}
+  if(a==='spsync'){t.textContent='Synchronisation…';sync().then(function(){infoScreen();refresh()});return}
+  if(a==='spleave'){if(confirm('Quitter l’espace partagé ? Tes envies restent sur ce téléphone.')){stop();sp=null;R={fav:{},duo:{},me:{},when:{}};try{localStorage.removeItem('space');localStorage.removeItem('sp_pushed');localStorage.removeItem('sp_R')}catch(e){}pushed={fav:[],duo:[],when:{}};closeSheet();render()}return}
+});
+if(sp){start();sync()}
+})();
+
 var BDAY=true;
 if(BDAY&&(!ls('hello',0)||/[?&]hello/.test(location.search)))$('#hello').className='open';
 </script></body></html>
