@@ -26,7 +26,8 @@ css.textContent=
 '.w2r{width:100%;max-width:310px;margin:22px 0 0;text-align:left}.w2r div{margin:0 0 15px;font:400 14px Jost,sans-serif}.w2r b{font-weight:500}.w2r i{display:block;height:8px;border-radius:4px;background:'+GOLD+';margin-top:6px;transform-origin:left;animation:w2h2 1s cubic-bezier(.2,.8,.2,1) both;animation-delay:.6s}@keyframes w2h2{from{transform:scaleX(0)}to{transform:none}}'+
 '.w2card{width:210px;height:270px;border-radius:12px;object-fit:cover;box-shadow:0 24px 60px rgba(0,0,0,.5);margin:0 0 22px;background:rgba(255,255,255,.12)}'+
 '.w2st{font-size:30px;letter-spacing:4px;color:'+GOLD+';margin:6px 0}'+
-'.w2btn{margin-top:22px;padding:14px 30px;border:1px solid rgba(255,255,255,.7);border-radius:999px;font:500 15px Jost,sans-serif;color:#fff;background:rgba(255,255,255,.08)}.w2btn.f{background:'+GOLD+';color:#1C1A19;border-color:'+GOLD+'}';
+'.w2btn{margin-top:22px;padding:14px 30px;border:1px solid rgba(255,255,255,.7);border-radius:999px;font:500 15px Jost,sans-serif;color:#fff;background:rgba(255,255,255,.08)}.w2btn.f{background:'+GOLD+';color:#1C1A19;border-color:'+GOLD+'}'+
+'.w2map{width:100%;max-width:370px;margin:16px 0 8px}.w2map .pc{opacity:0;animation:w2f2 .7s ease forwards}@keyframes w2f2{to{opacity:1}}';
 document.head.appendChild(css);
 el=document.createElement('div');el.id='wr2';document.body.appendChild(el);
 
@@ -65,6 +66,7 @@ function build(){
   sl.push({bg:BG[5],h:'<div class="w2k">Mois par mois</div><div class="w2m">'+mo.map(function(c,i){return '<div>'+(c?'<span style="opacity:1;margin:0 0 4px">'+c+'</span>':'')+'<i style="height:'+(c?Math.max(10,Math.round(c/mx*100)):2)+'%"></i><span>'+'JFMAMJJASOND'.charAt(i)+'</span></div>'}).join('')+'</div><div class="w2t">Ton mois d’expositions : <b>'+V().MO[mi]+'</b></div>'});
   sl.push({bg:BG[0],h:'<div class="w2k">Ton top '+top3.length+'</div><ul class="w2l">'+top3.map(function(x,i){var im=imgOf(x);return '<li><em>'+(i+1)+'</em>'+(im?'<img src="'+E(im)+'" alt="">':'<div class="ph"></div>')+'<div><b>'+E(x.t)+'</b><span>'+E(x.v)+(x.r?' · '+V().stars(x.r):'')+'</span></div></li>'}).join('')+'</ul>'});
   if(rated.length)sl.push({bg:BG[1],ph:imgOf(best),h:'<div class="w2k">Ton coup de cœur</div>'+(imgOf(best)?'<img class="w2card" src="'+E(imgOf(best))+'" alt="">':'')+'<div class="w2st">'+V().stars(best.r)+'</div><div class="w2h" style="font-size:32px;margin:6px 0">'+E(best.t)+'</div><div class="w2t">'+E(best.v)+'</div>'+(best.n?'<div class="w2q">« '+E(best.n)+' »</div>':'')});
+  var pcn=window.ParisMap&&ParisMap.counts(me);if(pcn&&pcn.n>0)sl.push({bg:BG[4],h:'<div class="w2k">Ta carte de Paris</div><div class="w2n" data-count="'+pcn.n+'" style="font-size:110px">0</div><div class="w2h" style="font-size:28px;margin:6px 0 0">arrondissement'+(pcn.n>1?'s':'')+' sur 20</div><div class="w2map">'+ParisMap.svg(pcn,{dark:true,anim:true})+'</div>'+(pcn.top?'<div class="w2t">Ton quartier : Paris '+ParisMap.ord(pcn.top)+' ('+pcn.tv+(pcn.tv>1?' expos':' expo')+')</div>':'')});
   sl.push({bg:BG[3],h:'<div class="w2k">Tu es</div><div class="w2h" style="font-size:50px;margin:18px 0">'+pr[0]+'</div><div class="w2t">'+pr[1]+'</div>'});
   if(pn&&Object.keys(H2).length){
     var both=me.filter(function(x){return H2[x.id]});
