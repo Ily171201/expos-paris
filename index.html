@@ -378,7 +378,7 @@ fetch('data/expos.json?'+Date.now()).then(function(r){if(!r.ok)throw 0;return r.
 .catch(function(){S.demo=true;return fetch('sample.json').then(function(r){return r.json()})})
 .then(function(j){return fetch('data/details.json?'+Date.now()).then(function(r){return r.ok?r.json():{}}).catch(function(){return {}}).then(function(d){DT=d||{};load(j)})}).catch(function(){$('#main').innerHTML='<div class="empty">Impossible de charger les expositions pour le moment.</div>'});
 
-if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(function(){});
+if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').then(function(){return navigator.serviceWorker.ready}).then(function(reg){var n=0,t=setInterval(function(){n++;if(typeof S!=='undefined'&&S.items&&S.items.length){clearInterval(t);var u=S.items.map(function(e){return e.image}).filter(Boolean);if(reg.active)reg.active.postMessage({imgs:u})}else if(n>60)clearInterval(t)},1000)}).catch(function(){});
 /* ===== Espace partagé (Supabase, table partage) ===== */
 (function(){
 var SB='https://zskdiyzbevpyeofnfgff.supabase.co/rest/v1/partage',KEY='sb_publishable_6xXTLVoYFlMHJn-w_k2RIg_OVoHhZ9G';
