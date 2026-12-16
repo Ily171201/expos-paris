@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-15T19:02:49.297Z",
+ "updatedAt": "2026-12-16T00:51:34.843Z",
  "items": [
   {
    "id": "126203",
@@ -795,6 +795,21 @@
    "url": "https://www.paris.fr/evenements/exposition-animalia-bestiaire-de-la-collection-al-thani-114430",
    "lat": 48.86673,
    "lng": 2.32294
+  },
+  {
+   "id": "127154",
+   "title": "«5e étage», ou les vues de Paris de Paul Duru, à découvrir",
+   "teaser": "Depuis un cinquième étage, Paris ne se regarde plus tout à fait de la même manière. La ville s’éloigne de son agitation pour devenir un paysage de fenêtres éclairées, de façades nocturnes et de silhouettes saisies dans le rythme du quotidien.",
+   "venue": "SLOW Galerie République",
+   "address": "5 rue Jean-Pierre Timbaud 75011 Paris",
+   "start": "2026-11-19T00:00:00.000Z",
+   "end": "2027-01-13T23:59:59.000Z",
+   "image": "https://cdn.paris.fr/qfapv4/2026/11/05/huge-2df8107989a69274c6cff84214c6b629.jpg",
+   "price": "",
+   "free": true,
+   "url": "https://www.paris.fr/evenements/5e-etage-ou-les-vues-de-paris-de-paul-duru-a-decouvrir-a-la-slow-galerie-127154",
+   "lat": 48.86488,
+   "lng": 2.36637
   },
   {
    "id": "louvre-zurbaran",
