@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-17T00:28:32.458Z",
+ "updatedAt": "2026-12-17T06:35:51.278Z",
  "items": [
   {
    "id": "128790",
@@ -77,36 +77,6 @@
    "lng": 2.34995
   },
   {
-   "id": "128803",
-   "title": "Supplément d’âme",
-   "teaser": "Un dialogue sensible s’instaure entre les figures modelées d’Éric Vanel, explorant avec la force et l’intensité du vivant, les dessins de Mathilde du Mesnildot, où circule l’énergie entre les êtres, et la peinture de Jan K., instinctive et pleine de liberté.",
-   "venue": "Fondation Taylor",
-   "address": "1, rue la Bruyère 75009 Paris",
-   "start": "2026-11-26T13:00:00.000Z",
-   "end": "2026-12-19T19:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/12/03/huge-a0445fc458fb524f93033ec7b205f5b1.jpg",
-   "price": "",
-   "free": true,
-   "url": "https://www.paris.fr/evenements/supplement-d-ame-128803",
-   "lat": 48.87882,
-   "lng": 2.33687
-  },
-  {
-   "id": "126876",
-   "title": "À L'instant T. Serge Najjar",
-   "teaser": "La Galerie Lahumière présente pour la première fois le travail d’un photographe et elle a choisi Serge Najjar, dont les images géométriques, saisies dans le monde réel, composent des espaces qui semblent pourtant presque irréels.",
-   "venue": "Galerie Lahumiere",
-   "address": "70, rue des Tournelles 75003 Paris",
-   "start": "2026-10-17T15:00:00.000Z",
-   "end": "2026-12-19T19:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/10/30/huge-f33bc1590c42a075d484f8a2e7b952c3.jpg",
-   "price": "",
-   "free": true,
-   "url": "https://www.paris.fr/evenements/a-l-instant-t-serge-najjar-126876",
-   "lat": 48.85741,
-   "lng": 2.36743
-  },
-  {
    "id": "128804",
    "title": "Explorations",
    "teaser": "Pour cette exposition intitulée « Explorations », l’accent est mis sur les volumes. Chaque participant.e est invité à présenter une oeuvre en trois dimensions.",
@@ -135,6 +105,36 @@
    "url": "https://www.paris.fr/evenements/sanle-sory-jour-et-nuit-127580",
    "lat": 48.86581,
    "lng": 2.29911
+  },
+  {
+   "id": "126876",
+   "title": "À L'instant T. Serge Najjar",
+   "teaser": "La Galerie Lahumière présente pour la première fois le travail d’un photographe et elle a choisi Serge Najjar, dont les images géométriques, saisies dans le monde réel, composent des espaces qui semblent pourtant presque irréels.",
+   "venue": "Galerie Lahumiere",
+   "address": "70, rue des Tournelles 75003 Paris",
+   "start": "2026-10-17T15:00:00.000Z",
+   "end": "2026-12-19T19:00:00.000Z",
+   "image": "https://cdn.paris.fr/qfapv4/2026/10/30/huge-f33bc1590c42a075d484f8a2e7b952c3.jpg",
+   "price": "",
+   "free": true,
+   "url": "https://www.paris.fr/evenements/a-l-instant-t-serge-najjar-126876",
+   "lat": 48.85741,
+   "lng": 2.36743
+  },
+  {
+   "id": "128803",
+   "title": "Supplément d’âme",
+   "teaser": "Un dialogue sensible s’instaure entre les figures modelées d’Éric Vanel, explorant avec la force et l’intensité du vivant, les dessins de Mathilde du Mesnildot, où circule l’énergie entre les êtres, et la peinture de Jan K., instinctive et pleine de liberté.",
+   "venue": "Fondation Taylor",
+   "address": "1, rue la Bruyère 75009 Paris",
+   "start": "2026-11-26T13:00:00.000Z",
+   "end": "2026-12-19T19:00:00.000Z",
+   "image": "https://cdn.paris.fr/qfapv4/2026/12/03/huge-a0445fc458fb524f93033ec7b205f5b1.jpg",
+   "price": "",
+   "free": true,
+   "url": "https://www.paris.fr/evenements/supplement-d-ame-128803",
+   "lat": 48.87882,
+   "lng": 2.33687
   },
   {
    "id": "128544",
@@ -167,21 +167,6 @@
    "lng": 2.30993
   },
   {
-   "id": "128386",
-   "title": "La naissance des vagues",
-   "teaser": "L’installation des artistes Emilie Faïf et Nicolas André, fragment de poésie suspendu aux voûtes médiévales de la Conciergerie, invite à la contemplation.",
-   "venue": "La Conciergerie",
-   "address": "2 boulevard du Palais 75001 Paris",
-   "start": "2026-11-04T09:30:00.000Z",
-   "end": "2026-12-20T18:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/11/26/huge-1f48e40207bc237efd4e84514181cae6.jpg",
-   "price": "De 0 à 13 euros.",
-   "free": false,
-   "url": "https://www.paris.fr/evenements/la-naissance-des-vagues-128386",
-   "lat": 48.85568,
-   "lng": 2.34592
-  },
-  {
    "id": "106878",
    "title": "« Robert Capa. Photographe de guerre »",
    "teaser": "Robert Capa a inventé un style : le photographe de guerre, l’œil rivé à l’objectif, le scoop toujours à l’esprit. Témoin engagé, son regard a marqué durablement l’histoire du photojournalisme et a façonné la figure nouvelle du photographe de guerre.",
@@ -195,6 +180,21 @@
    "url": "https://www.paris.fr/evenements/robert-capa-photographe-de-guerre-106878",
    "lat": 48.83401,
    "lng": 2.33188
+  },
+  {
+   "id": "128386",
+   "title": "La naissance des vagues",
+   "teaser": "L’installation des artistes Emilie Faïf et Nicolas André, fragment de poésie suspendu aux voûtes médiévales de la Conciergerie, invite à la contemplation.",
+   "venue": "La Conciergerie",
+   "address": "2 boulevard du Palais 75001 Paris",
+   "start": "2026-11-04T09:30:00.000Z",
+   "end": "2026-12-20T18:00:00.000Z",
+   "image": "https://cdn.paris.fr/qfapv4/2026/11/26/huge-1f48e40207bc237efd4e84514181cae6.jpg",
+   "price": "De 0 à 13 euros.",
+   "free": false,
+   "url": "https://www.paris.fr/evenements/la-naissance-des-vagues-128386",
+   "lat": 48.85568,
+   "lng": 2.34592
   },
   {
    "id": "128862",
@@ -407,36 +407,6 @@
    "lng": 2.35484
   },
   {
-   "id": "117739",
-   "title": "Mariella Simoni",
-   "teaser": "La trajectoire artistique singulière de Mariella Simoni (née en 1948) revisite les articulations entre art conceptuel et abstraction, entre poésie et matière. Originaire de la région du lac de Garde en Italie, l’artiste étudie l’histoire de l’art à Parme, ainsi que la philosophie et la psychanalyse. Ses premières œuvres, au milieu des années 1970, affirment d’emblée son intérêt pour les développements organiques et le mouvement du vivant, en recourant à l’usage d’objets en déséquilibre, ou de plantes envahissant les espaces d’expositions.",
-   "venue": "Musée d'Art Moderne de Paris",
-   "address": "11, avenue du Président Wilson 75016 Paris",
-   "start": "2026-07-21T11:00:00.000Z",
-   "end": "2027-01-03T18:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/08/18/huge-d733cb9cab79c9e71fbd41f5b6a0649b.jpg",
-   "price": "",
-   "free": true,
-   "url": "https://www.paris.fr/evenements/mariella-simoni-117739",
-   "lat": 48.86438,
-   "lng": 2.29353
-  },
-  {
-   "id": "117740",
-   "title": "Jean-François Bauret",
-   "teaser": "Jean-François Bauret (1932-2014) est l’un des photographes français les plus connus de sa génération. Il est principalement passé à la postérité pour ses nus et son travail pour la publicité. Dans ses réponses à des commandes comme dans ses recherches personnelles, il met en œuvre des compositions dépouillées, montrant les corps de manière directe et jouant sur les contrastes du noir et blanc. Il est notamment l’auteur d’un nu masculin ainsi que de clichés de femmes enceintes jugés provocateurs à l'époque.",
-   "venue": "Musée d'Art Moderne de Paris",
-   "address": "11, avenue du Président Wilson 75016 Paris",
-   "start": "2026-07-21T11:00:00.000Z",
-   "end": "2027-01-03T18:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/08/18/huge-86785cce8237dfc519919332f05e79ff.png",
-   "price": "",
-   "free": true,
-   "url": "https://www.paris.fr/evenements/jean-francois-bauret-117740",
-   "lat": 48.86438,
-   "lng": 2.29353
-  },
-  {
    "id": "117737",
    "title": "Daniel Dezeuze",
    "teaser": "Le Musée d’Art Moderne de Paris entretient, par son histoire, un lien privilégié avec le groupe Supports/Surfaces, qu’il présenta pour la première fois sous cette appellation à l’ARC en 1970. Parmi ses fondateurs, Daniel Dezeuze (né en 1942) occupe une place déterminante.",
@@ -467,6 +437,36 @@
    "lng": 2.29353
   },
   {
+   "id": "117740",
+   "title": "Jean-François Bauret",
+   "teaser": "Jean-François Bauret (1932-2014) est l’un des photographes français les plus connus de sa génération. Il est principalement passé à la postérité pour ses nus et son travail pour la publicité. Dans ses réponses à des commandes comme dans ses recherches personnelles, il met en œuvre des compositions dépouillées, montrant les corps de manière directe et jouant sur les contrastes du noir et blanc. Il est notamment l’auteur d’un nu masculin ainsi que de clichés de femmes enceintes jugés provocateurs à l'époque.",
+   "venue": "Musée d'Art Moderne de Paris",
+   "address": "11, avenue du Président Wilson 75016 Paris",
+   "start": "2026-07-21T11:00:00.000Z",
+   "end": "2027-01-03T18:00:00.000Z",
+   "image": "https://cdn.paris.fr/qfapv4/2026/08/18/huge-86785cce8237dfc519919332f05e79ff.png",
+   "price": "",
+   "free": true,
+   "url": "https://www.paris.fr/evenements/jean-francois-bauret-117740",
+   "lat": 48.86438,
+   "lng": 2.29353
+  },
+  {
+   "id": "117739",
+   "title": "Mariella Simoni",
+   "teaser": "La trajectoire artistique singulière de Mariella Simoni (née en 1948) revisite les articulations entre art conceptuel et abstraction, entre poésie et matière. Originaire de la région du lac de Garde en Italie, l’artiste étudie l’histoire de l’art à Parme, ainsi que la philosophie et la psychanalyse. Ses premières œuvres, au milieu des années 1970, affirment d’emblée son intérêt pour les développements organiques et le mouvement du vivant, en recourant à l’usage d’objets en déséquilibre, ou de plantes envahissant les espaces d’expositions.",
+   "venue": "Musée d'Art Moderne de Paris",
+   "address": "11, avenue du Président Wilson 75016 Paris",
+   "start": "2026-07-21T11:00:00.000Z",
+   "end": "2027-01-03T18:00:00.000Z",
+   "image": "https://cdn.paris.fr/qfapv4/2026/08/18/huge-d733cb9cab79c9e71fbd41f5b6a0649b.jpg",
+   "price": "",
+   "free": true,
+   "url": "https://www.paris.fr/evenements/mariella-simoni-117739",
+   "lat": 48.86438,
+   "lng": 2.29353
+  },
+  {
    "id": "117738",
    "title": "Stéphane Bordarier",
    "teaser": "Depuis le milieu des années 1980, Stéphane Bordarier (né en 1953) développe une œuvre s’inscrivant dans cette mouvance historique qui voit la peinture devenir son propre sujet. Singulière dans le paysage de l’art contemporain, sa pratique, attentive à ce qu’il nomme la « qualité de surface », repose sur un équilibre entre contraintes imposées et liberté du geste.",
@@ -480,21 +480,6 @@
    "url": "https://www.paris.fr/evenements/stephane-bordarier-117738",
    "lat": 48.86438,
    "lng": 2.29353
-  },
-  {
-   "id": "108233",
-   "title": "Patrimoines en résistance, de Tombouctou à Odessa",
-   "teaser": "L’exposition réunit un ensemble exceptionnel de documents graphiques, d'oeuvres d’art contemporain et de répliques numériques des sites perdus. À la manière d’un grand reportage, l’ensemble tisse un récit documenté, visuel et sensible, où se croisent les regards des acteurs et témoins, des architectes et des artistes.",
-   "venue": "Cité de l'architecture et du patrimoine",
-   "address": "1 , place du Trocadéro et du 11 Novembre 75016 Paris",
-   "start": "2026-05-20T12:00:00.000Z",
-   "end": "2027-01-03T19:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/03/18/huge-6d63cf82f75ca8c41bb9208a7d584ad9.png",
-   "price": "De 10 à 13 euros.",
-   "free": false,
-   "url": "https://www.paris.fr/evenements/patrimoines-en-resistance-de-tombouctou-a-odessa-108233",
-   "lat": 48.8629,
-   "lng": 2.28834
   },
   {
    "id": "107533",
@@ -512,6 +497,36 @@
    "lng": 2.2877
   },
   {
+   "id": "108233",
+   "title": "Patrimoines en résistance, de Tombouctou à Odessa",
+   "teaser": "L’exposition réunit un ensemble exceptionnel de documents graphiques, d'oeuvres d’art contemporain et de répliques numériques des sites perdus. À la manière d’un grand reportage, l’ensemble tisse un récit documenté, visuel et sensible, où se croisent les regards des acteurs et témoins, des architectes et des artistes.",
+   "venue": "Cité de l'architecture et du patrimoine",
+   "address": "1 , place du Trocadéro et du 11 Novembre 75016 Paris",
+   "start": "2026-05-20T12:00:00.000Z",
+   "end": "2027-01-03T19:00:00.000Z",
+   "image": "https://cdn.paris.fr/qfapv4/2026/03/18/huge-6d63cf82f75ca8c41bb9208a7d584ad9.png",
+   "price": "De 10 à 13 euros.",
+   "free": false,
+   "url": "https://www.paris.fr/evenements/patrimoines-en-resistance-de-tombouctou-a-odessa-108233",
+   "lat": 48.8629,
+   "lng": 2.28834
+  },
+  {
+   "id": "124909",
+   "title": "Ma Kelu. Le souffle et le vide",
+   "teaser": "Pour sa première exposition en France, l’artiste chinois Ma Kelu fait dialoguer ses peintures abstraites avec les fresques médiévales de la Cité.",
+   "venue": "Cité de l'architecture et du patrimoine",
+   "address": "1, place du Trocadéro et du 11 Novembre 75016 Paris",
+   "start": "2026-10-16T12:00:00.000Z",
+   "end": "2027-01-03T19:00:00.000Z",
+   "image": "https://cdn.paris.fr/qfapv4/2026/12/03/huge-3fd814c26c87c2e16f477279cb1edb8a.jpg",
+   "price": "De 10 à 13 euros.",
+   "free": false,
+   "url": "https://www.paris.fr/evenements/ma-kelu-124909",
+   "lat": 48.8629,
+   "lng": 2.28834
+  },
+  {
    "id": "124908",
    "title": "Kennedy Yanko. Ce qui nous rassemble",
    "teaser": "Artiste américaine de renom, Kennedy Yanko présente un ensemble inédit d’œuvres en regard des moulages de la Cité.",
@@ -523,6 +538,21 @@
    "price": "De 0 à 13 euros.",
    "free": false,
    "url": "https://www.paris.fr/evenements/kennedy-yanco-124908",
+   "lat": 48.8629,
+   "lng": 2.28834
+  },
+  {
+   "id": "117959",
+   "title": "François Morellet, traits d'esprit",
+   "teaser": "À l’occasion du centenaire de la naissance de François Morellet, la Cité de l’architecture et du patrimoine, en partenariat avec le Centre Pompidou et le CNAP, propose une exposition unique qui révèle comment l’artiste a transformé l’espace architectural en terrain de jeu pour l’art contemporain.",
+   "venue": "Cité de l'architecture et du patrimoine",
+   "address": "1 , place du Trocadéro et du 11 Novembre 75016 Paris",
+   "start": "2026-10-16T12:00:00.000Z",
+   "end": "2027-01-03T19:00:00.000Z",
+   "image": "https://cdn.paris.fr/qfapv4/2026/08/24/huge-aaf8e0c1109688a2041e39f91a94e187.jpg",
+   "price": "De 10 à 13 euros.",
+   "free": false,
+   "url": "https://www.paris.fr/evenements/francois-morellet-traits-d-esprit-117959",
    "lat": 48.8629,
    "lng": 2.28834
   },
@@ -557,36 +587,6 @@
    "lng": 2.35484
   },
   {
-   "id": "117959",
-   "title": "François Morellet, traits d'esprit",
-   "teaser": "À l’occasion du centenaire de la naissance de François Morellet, la Cité de l’architecture et du patrimoine, en partenariat avec le Centre Pompidou et le CNAP, propose une exposition unique qui révèle comment l’artiste a transformé l’espace architectural en terrain de jeu pour l’art contemporain.",
-   "venue": "Cité de l'architecture et du patrimoine",
-   "address": "1 , place du Trocadéro et du 11 Novembre 75016 Paris",
-   "start": "2026-10-16T12:00:00.000Z",
-   "end": "2027-01-03T19:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/08/24/huge-aaf8e0c1109688a2041e39f91a94e187.jpg",
-   "price": "De 10 à 13 euros.",
-   "free": false,
-   "url": "https://www.paris.fr/evenements/francois-morellet-traits-d-esprit-117959",
-   "lat": 48.8629,
-   "lng": 2.28834
-  },
-  {
-   "id": "124909",
-   "title": "Ma Kelu. Le souffle et le vide",
-   "teaser": "Pour sa première exposition en France, l’artiste chinois Ma Kelu fait dialoguer ses peintures abstraites avec les fresques médiévales de la Cité.",
-   "venue": "Cité de l'architecture et du patrimoine",
-   "address": "1, place du Trocadéro et du 11 Novembre 75016 Paris",
-   "start": "2026-10-16T12:00:00.000Z",
-   "end": "2027-01-03T19:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/12/03/huge-3fd814c26c87c2e16f477279cb1edb8a.jpg",
-   "price": "De 10 à 13 euros.",
-   "free": false,
-   "url": "https://www.paris.fr/evenements/ma-kelu-124909",
-   "lat": 48.8629,
-   "lng": 2.28834
-  },
-  {
    "id": "117997",
    "title": "Tenter l’art pour soigner - À l’hôpital psychiatrique de Blida-Joinville dans les années 1960",
    "teaser": "En 2021, le musée de l’Institut du monde arabe reçoit une généreuse donation : un ensemble d’archives, de céramiques peintes et de nombreuses planches dessinées à la gouache, exécutées à la fin des années 1960 au cours d’ateliers de socialthérapie menés à l’hôpital psychiatrique de Blida-Joinville (HPB), institution algérienne marquée par la figure emblématique de Frantz Fanon. Voici cette donation mise en lumière dans son contexte historique.",
@@ -602,21 +602,6 @@
    "lng": 2.35621
   },
   {
-   "id": "117973",
-   "title": "Portraits de famille",
-   "teaser": "La famille de Jean-Jacques Henner occupe une place essentielle dans son œuvre. Après la mort de son père, Georges Guillaume Henner, ses proches lui témoignent un soutien indéfectible et l’accompagnent tout au long de sa carrière.",
-   "venue": "Musée national Jean-Jacques Henner",
-   "address": "43, avenue de Villiers 75017 Paris",
-   "start": "2026-09-16T12:00:00.000Z",
-   "end": "2027-01-04T18:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/08/25/huge-9fc32438e931f3f78f804f38dfa2e7c6.jpg",
-   "price": "De 0 à 8 euros.",
-   "free": false,
-   "url": "https://www.paris.fr/evenements/portraits-de-famille-117973",
-   "lat": 48.88304,
-   "lng": 2.30771
-  },
-  {
    "id": "117962",
    "title": "Le savoir en trompe-l’œil. Corée, 18e-20e siècle",
    "teaser": "Une plongée fascinante à la découverte d'un art du trompe-l'oeil en Corée, entre bibliothèques savantes et mondes oniriques !",
@@ -630,6 +615,21 @@
    "url": "https://www.paris.fr/evenements/le-savoir-en-trompe-l-oeil-coree-18e-20e-siecle-117962",
    "lat": 48.86502,
    "lng": 2.2937
+  },
+  {
+   "id": "117973",
+   "title": "Portraits de famille",
+   "teaser": "La famille de Jean-Jacques Henner occupe une place essentielle dans son œuvre. Après la mort de son père, Georges Guillaume Henner, ses proches lui témoignent un soutien indéfectible et l’accompagnent tout au long de sa carrière.",
+   "venue": "Musée national Jean-Jacques Henner",
+   "address": "43, avenue de Villiers 75017 Paris",
+   "start": "2026-09-16T12:00:00.000Z",
+   "end": "2027-01-04T18:00:00.000Z",
+   "image": "https://cdn.paris.fr/qfapv4/2026/08/25/huge-9fc32438e931f3f78f804f38dfa2e7c6.jpg",
+   "price": "De 0 à 8 euros.",
+   "free": false,
+   "url": "https://www.paris.fr/evenements/portraits-de-famille-117973",
+   "lat": 48.88304,
+   "lng": 2.30771
   },
   {
    "id": "127133",
@@ -692,21 +692,6 @@
    "lng": 2.35542
   },
   {
-   "id": "116800",
-   "title": "Soleil et Lune. Andreas Eriksson en dialogue avec Ivan Aguéli",
-   "teaser": "L’Institut suédois consacre son exposition d’automne à Andreas Eriksson (né en 1975), figure majeure de la scène artistique contemporaine. Son œuvre méditative, aux tons terreux et végétaux, est mise en regard de celle d'Ivan Aguéli (1869 – 1917), artiste, penseur et grand voyageur.",
-   "venue": "Institut suédois",
-   "address": "11, rue Payenne 75003 Paris",
-   "start": "2026-10-20T13:00:00.000Z",
-   "end": "2027-01-10T19:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/07/21/huge-757686f419a37ae26c7ff42acf018c6a.jpg",
-   "price": "",
-   "free": true,
-   "url": "https://www.paris.fr/evenements/soleil-et-lune-andreas-eriksson-en-dialogue-avec-ivan-agueli-116800",
-   "lat": 48.85811,
-   "lng": 2.3623
-  },
-  {
    "id": "117923",
    "title": "Andy Warhol. La ligne et l’image",
    "teaser": "Si le nom d’Andy Warhol évoque immédiatement les sérigraphies et les portraits de célébrités, son œuvre dessinée occupe une place essentielle dans sa pratique artistique. L’exposition « Andy Warhol. La ligne et l’image » révèle combien ce médium, loin d’être accessoire, accompagne l’ensemble de sa carrière.",
@@ -737,21 +722,6 @@
    "lng": 2.3424
   },
   {
-   "id": "116713",
-   "title": "Stan Douglas. Parallax",
-   "teaser": "Depuis la fin des années 1980, Stan Douglas développe une œuvre ambitieuse qui interroge la manière dont l’histoire se construit, se représente et se transmet. À travers des dispositifs narratifs complexes, il met en lumière les mécanismes par lesquels les images façonnent notre perception du réel et révèlent les tensions sociales, politiques et culturelles propres à chaque époque.",
-   "venue": "Jeu de Paume",
-   "address": "1, place de la Concorde 75001 Paris",
-   "start": "2026-10-20T12:00:00.000Z",
-   "end": "2027-01-10T19:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/07/20/huge-ed62c58fbbd75241e247eb4753d2bce7.jpg",
-   "price": "De 0 à 14 euros.",
-   "free": false,
-   "url": "https://www.paris.fr/evenements/stan-douglas-parallax-116713",
-   "lat": 48.86599,
-   "lng": 2.3232
-  },
-  {
    "id": "126874",
    "title": "Gerard Malanga",
    "teaser": "Figure emblématique de la Factory d’Andy Warhol, Gerard Malanga fut l’un des témoins privilégiés de la scène artistique new-yorkaise des années 1960/1970, dont il a photographié les figures, les rencontres et les moments de vie. Photographe, poète et cinéaste, il en fut à la fois un acteur et un observateur attentif. À travers une sélection de photographies, la Galerie du Jour agnès b. revient sur cette époque où artistes, musiciens, écrivains, cinéastes, danseurs et poètes se côtoyaient dans une effervescence créative et une liberté qui continuent, aujourd’hui encore, à nous fasciner.",
@@ -765,6 +735,36 @@
    "url": "https://www.paris.fr/evenements/gerard-malanga-126874",
    "lat": 48.83131,
    "lng": 2.37504
+  },
+  {
+   "id": "124707",
+   "title": "Soleil et Lune. Andreas Eriksson en dialogue avec Ivan Aguéli",
+   "teaser": "L’Institut suédois consacre son exposition d’automne à Andreas Eriksson, figure majeure de la scène artistique contemporaine. Son œuvre méditative, aux tons terreux et végétaux, est mise en regard de celle d'Ivan Aguéli, artiste, penseur et grand voyageur disparu au début du siècle dernier.",
+   "venue": "Institut suédois",
+   "address": "11 rue Payenne 75003 Paris",
+   "start": "2026-10-20T13:00:00.000Z",
+   "end": "2027-01-10T19:00:00.000Z",
+   "image": "https://cdn.paris.fr/qfapv4/2026/09/23/huge-5e7ca4c4e43431d39087d35ec16517a1.jpg",
+   "price": "",
+   "free": true,
+   "url": "https://www.paris.fr/evenements/exposition-soleil-et-lune-andreas-eriksson-en-dialogue-avec-ivan-agueli-124707",
+   "lat": 48.85811,
+   "lng": 2.3623
+  },
+  {
+   "id": "116713",
+   "title": "Stan Douglas. Parallax",
+   "teaser": "Depuis la fin des années 1980, Stan Douglas développe une œuvre ambitieuse qui interroge la manière dont l’histoire se construit, se représente et se transmet. À travers des dispositifs narratifs complexes, il met en lumière les mécanismes par lesquels les images façonnent notre perception du réel et révèlent les tensions sociales, politiques et culturelles propres à chaque époque.",
+   "venue": "Jeu de Paume",
+   "address": "1, place de la Concorde 75001 Paris",
+   "start": "2026-10-20T12:00:00.000Z",
+   "end": "2027-01-10T19:00:00.000Z",
+   "image": "https://cdn.paris.fr/qfapv4/2026/07/20/huge-ed62c58fbbd75241e247eb4753d2bce7.jpg",
+   "price": "De 0 à 14 euros.",
+   "free": false,
+   "url": "https://www.paris.fr/evenements/stan-douglas-parallax-116713",
+   "lat": 48.86599,
+   "lng": 2.3232
   },
   {
    "id": "114430",
@@ -812,6 +812,21 @@
    "lng": 2.36593
   },
   {
+   "id": "127128",
+   "title": "Rebekka Deubner. Strip",
+   "teaser": "Un fond rouge-orangé, presque incandescent. Une boucle jaune irrégulière, attachée par un petit anneau à ce qui semble être un fragment de tissu dont on distingue les coutures desquelles s’échappent quelques fils élimés. La matière a été portée, s’est même certainement adaptée à la forme d’un corps. Quelque chose semble s’être inscrit là, dans la tension même de la matière, à la surface brillante du papier photographique.",
+   "venue": "Les Douches la Galerie",
+   "address": "54, rue Chapon 75003 Paris",
+   "start": "2026-11-13T14:00:00.000Z",
+   "end": "2027-01-16T19:00:00.000Z",
+   "image": "https://cdn.paris.fr/qfapv4/2026/11/05/huge-7de5dc972ad5b105a2a674196058861e.jpg",
+   "price": "",
+   "free": true,
+   "url": "https://www.paris.fr/evenements/rebekka-deubner-strip-127128",
+   "lat": 48.86408,
+   "lng": 2.35386
+  },
+  {
    "id": "127126",
    "title": "Yves Marchand & Romain Meffre. Les Ruines de Détroit, 20 ans après",
    "teaser": "Vingt ans après leur première rencontre avec Détroit, Yves Marchand et Romain Meffre reviennent là où tout a commencé. Cette fois, la question n’est plus de savoir ce que cet ancien bastion industriel a perdu, mais de regarder ce qu’il est devenu. Pour accompagner la sortie de leur nouveau livre chez Albin Michel, la galerie Polka revient sur ce travail qui a marqué le début de leur aventure photographique.",
@@ -840,21 +855,6 @@
    "url": "https://www.paris.fr/evenements/steve-mccurry-immersion-126887",
    "lat": 48.85787,
    "lng": 2.36664
-  },
-  {
-   "id": "127128",
-   "title": "Rebekka Deubner. Strip",
-   "teaser": "Un fond rouge-orangé, presque incandescent. Une boucle jaune irrégulière, attachée par un petit anneau à ce qui semble être un fragment de tissu dont on distingue les coutures desquelles s’échappent quelques fils élimés. La matière a été portée, s’est même certainement adaptée à la forme d’un corps. Quelque chose semble s’être inscrit là, dans la tension même de la matière, à la surface brillante du papier photographique.",
-   "venue": "Les Douches la Galerie",
-   "address": "54, rue Chapon 75003 Paris",
-   "start": "2026-11-13T14:00:00.000Z",
-   "end": "2027-01-16T19:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/11/05/huge-7de5dc972ad5b105a2a674196058861e.jpg",
-   "price": "",
-   "free": true,
-   "url": "https://www.paris.fr/evenements/rebekka-deubner-strip-127128",
-   "lat": 48.86408,
-   "lng": 2.35386
   },
   {
    "id": "louvre-zurbaran",
