@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-17T06:35:51.278Z",
+ "updatedAt": "2026-12-17T12:29:15.187Z",
  "items": [
   {
    "id": "128790",
@@ -407,21 +407,6 @@
    "lng": 2.35484
   },
   {
-   "id": "117737",
-   "title": "Daniel Dezeuze",
-   "teaser": "Le Musée d’Art Moderne de Paris entretient, par son histoire, un lien privilégié avec le groupe Supports/Surfaces, qu’il présenta pour la première fois sous cette appellation à l’ARC en 1970. Parmi ses fondateurs, Daniel Dezeuze (né en 1942) occupe une place déterminante.",
-   "venue": "Musée d'Art Moderne de Paris",
-   "address": "11, avenue du Président Wilson 75016 Paris",
-   "start": "2026-07-21T11:00:00.000Z",
-   "end": "2027-01-03T18:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/08/18/huge-cc0fa1b557cedbfc59085cc8fc40f390.png",
-   "price": "",
-   "free": true,
-   "url": "https://www.paris.fr/evenements/daniel-dezeuze-117737",
-   "lat": 48.86438,
-   "lng": 2.29353
-  },
-  {
    "id": "115754",
    "title": "Florian Krewer woven thin*",
    "teaser": "Le Musée d’Art Moderne de Paris présente Florian Krewer : woven thin* , première exposition personnelle de l’artiste en France. Organisée suite au don de plusieurs œuvres de l'artiste au musée, cette exposition, au cœur du parcours des collections, se veut une plongée dans l'univers pictural de l'artiste allemand basé depuis 2020 à New York.",
@@ -433,6 +418,21 @@
    "price": "",
    "free": true,
    "url": "https://www.paris.fr/evenements/florian-krewer-woven-thin-115754",
+   "lat": 48.86438,
+   "lng": 2.29353
+  },
+  {
+   "id": "117737",
+   "title": "Daniel Dezeuze",
+   "teaser": "Le Musée d’Art Moderne de Paris entretient, par son histoire, un lien privilégié avec le groupe Supports/Surfaces, qu’il présenta pour la première fois sous cette appellation à l’ARC en 1970. Parmi ses fondateurs, Daniel Dezeuze (né en 1942) occupe une place déterminante.",
+   "venue": "Musée d'Art Moderne de Paris",
+   "address": "11, avenue du Président Wilson 75016 Paris",
+   "start": "2026-07-21T11:00:00.000Z",
+   "end": "2027-01-03T18:00:00.000Z",
+   "image": "https://cdn.paris.fr/qfapv4/2026/08/18/huge-cc0fa1b557cedbfc59085cc8fc40f390.png",
+   "price": "",
+   "free": true,
+   "url": "https://www.paris.fr/evenements/daniel-dezeuze-117737",
    "lat": 48.86438,
    "lng": 2.29353
   },
@@ -795,66 +795,6 @@
    "url": "https://www.paris.fr/evenements/5e-etage-ou-les-vues-de-paris-de-paul-duru-a-decouvrir-a-la-slow-galerie-127154",
    "lat": 48.86488,
    "lng": 2.36637
-  },
-  {
-   "id": "126880",
-   "title": "Julie Joubert | Patria Nostra",
-   "teaser": "La galerie Les filles du calvaire présente la première exposition personnelle de la photographe française Julie Joubert au premier étage de son espace historique, 17 rue des Filles du Calvaire.",
-   "venue": "Galerie Les Filles du calvaire",
-   "address": "17, rue des Filles du Calvaire 75003 Paris",
-   "start": "2026-11-12T11:00:00.000Z",
-   "end": "2027-01-16T18:30:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/10/30/huge-aa1c683676f7c50462e798076f1517f8.jpg",
-   "price": "",
-   "free": true,
-   "url": "https://www.paris.fr/evenements/julie-joubert-patria-nostra-126880",
-   "lat": 48.86278,
-   "lng": 2.36593
-  },
-  {
-   "id": "127128",
-   "title": "Rebekka Deubner. Strip",
-   "teaser": "Un fond rouge-orangé, presque incandescent. Une boucle jaune irrégulière, attachée par un petit anneau à ce qui semble être un fragment de tissu dont on distingue les coutures desquelles s’échappent quelques fils élimés. La matière a été portée, s’est même certainement adaptée à la forme d’un corps. Quelque chose semble s’être inscrit là, dans la tension même de la matière, à la surface brillante du papier photographique.",
-   "venue": "Les Douches la Galerie",
-   "address": "54, rue Chapon 75003 Paris",
-   "start": "2026-11-13T14:00:00.000Z",
-   "end": "2027-01-16T19:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/11/05/huge-7de5dc972ad5b105a2a674196058861e.jpg",
-   "price": "",
-   "free": true,
-   "url": "https://www.paris.fr/evenements/rebekka-deubner-strip-127128",
-   "lat": 48.86408,
-   "lng": 2.35386
-  },
-  {
-   "id": "127126",
-   "title": "Yves Marchand & Romain Meffre. Les Ruines de Détroit, 20 ans après",
-   "teaser": "Vingt ans après leur première rencontre avec Détroit, Yves Marchand et Romain Meffre reviennent là où tout a commencé. Cette fois, la question n’est plus de savoir ce que cet ancien bastion industriel a perdu, mais de regarder ce qu’il est devenu. Pour accompagner la sortie de leur nouveau livre chez Albin Michel, la galerie Polka revient sur ce travail qui a marqué le début de leur aventure photographique.",
-   "venue": "Polka Galerie",
-   "address": "Cour de Venise - 12, rue Saint-Gilles 75003 Paris",
-   "start": "2026-11-12T11:00:00.000Z",
-   "end": "2027-01-16T19:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/11/05/huge-adad01a21d3d0550c8a60645aab7dd76.jpg",
-   "price": "",
-   "free": true,
-   "url": "https://www.paris.fr/evenements/yves-marchand-romain-meffre-les-ruines-de-detroit-20-ans-apres-127126",
-   "lat": 48.85787,
-   "lng": 2.36664
-  },
-  {
-   "id": "126887",
-   "title": "Steve McCurry. Immersion",
-   "teaser": "Après Joel Meyerowitz, Polka consacre la deuxième édition d’Immersion à Steve McCurry. À la croisée de l’exposition photographique et du film, ce projet original invite à entrer dans l’univers d’un photographe pour mieux comprendre son œuvre. Car derrière les images qui ont fait le tour du monde se dessinent un regard, une méthode, une exigence. Et une certaine idée de la photographie.",
-   "venue": "Polka Galerie",
-   "address": "Cour de Venise - 12, rue Saint-Gilles 75003 Paris",
-   "start": "2026-11-12T11:00:00.000Z",
-   "end": "2027-01-16T19:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/10/30/huge-76b65605dfb468e87dc4f8a71411c7c4.jpg",
-   "price": "",
-   "free": true,
-   "url": "https://www.paris.fr/evenements/steve-mccurry-immersion-126887",
-   "lat": 48.85787,
-   "lng": 2.36664
   },
   {
    "id": "louvre-zurbaran",
