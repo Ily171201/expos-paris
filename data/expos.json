@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T00:28:59.324Z",
+ "updatedAt": "2026-12-18T06:31:36.352Z",
  "items": [
   {
    "id": "128835",
@@ -62,21 +62,6 @@
    "lng": 2.34995
   },
   {
-   "id": "128804",
-   "title": "Explorations",
-   "teaser": "Pour cette exposition intitulée « Explorations », l’accent est mis sur les volumes. Chaque participant.e est invité à présenter une oeuvre en trois dimensions.",
-   "venue": "Fondation Taylor",
-   "address": "1, ruye la Bruyère 75009 Paris",
-   "start": "2026-11-26T13:00:00.000Z",
-   "end": "2026-12-19T19:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/12/03/huge-313f5e5996d810b6eecaf63c45882ba0.jpg",
-   "price": "",
-   "free": true,
-   "url": "https://www.paris.fr/evenements/explorations-128804",
-   "lat": 48.87882,
-   "lng": 2.33687
-  },
-  {
    "id": "127580",
    "title": "Sanlé Sory, « Jour et Nuit » : photographie",
    "teaser": "Rétrospective du photographe burkinabè Sanlé Sory à A. Galerie : près de 40 portraits de studio et scènes nocturnes de Bobo-Dioulasso, dont certaines images inédites.",
@@ -92,19 +77,19 @@
    "lng": 2.29911
   },
   {
-   "id": "126876",
-   "title": "À L'instant T. Serge Najjar",
-   "teaser": "La Galerie Lahumière présente pour la première fois le travail d’un photographe et elle a choisi Serge Najjar, dont les images géométriques, saisies dans le monde réel, composent des espaces qui semblent pourtant presque irréels.",
-   "venue": "Galerie Lahumiere",
-   "address": "70, rue des Tournelles 75003 Paris",
-   "start": "2026-10-17T15:00:00.000Z",
+   "id": "128804",
+   "title": "Explorations",
+   "teaser": "Pour cette exposition intitulée « Explorations », l’accent est mis sur les volumes. Chaque participant.e est invité à présenter une oeuvre en trois dimensions.",
+   "venue": "Fondation Taylor",
+   "address": "1, ruye la Bruyère 75009 Paris",
+   "start": "2026-11-26T13:00:00.000Z",
    "end": "2026-12-19T19:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/10/30/huge-f33bc1590c42a075d484f8a2e7b952c3.jpg",
+   "image": "https://cdn.paris.fr/qfapv4/2026/12/03/huge-313f5e5996d810b6eecaf63c45882ba0.jpg",
    "price": "",
    "free": true,
-   "url": "https://www.paris.fr/evenements/a-l-instant-t-serge-najjar-126876",
-   "lat": 48.85741,
-   "lng": 2.36743
+   "url": "https://www.paris.fr/evenements/explorations-128804",
+   "lat": 48.87882,
+   "lng": 2.33687
   },
   {
    "id": "128803",
@@ -120,6 +105,21 @@
    "url": "https://www.paris.fr/evenements/supplement-d-ame-128803",
    "lat": 48.87882,
    "lng": 2.33687
+  },
+  {
+   "id": "126876",
+   "title": "À L'instant T. Serge Najjar",
+   "teaser": "La Galerie Lahumière présente pour la première fois le travail d’un photographe et elle a choisi Serge Najjar, dont les images géométriques, saisies dans le monde réel, composent des espaces qui semblent pourtant presque irréels.",
+   "venue": "Galerie Lahumiere",
+   "address": "70, rue des Tournelles 75003 Paris",
+   "start": "2026-10-17T15:00:00.000Z",
+   "end": "2026-12-19T19:00:00.000Z",
+   "image": "https://cdn.paris.fr/qfapv4/2026/10/30/huge-f33bc1590c42a075d484f8a2e7b952c3.jpg",
+   "price": "",
+   "free": true,
+   "url": "https://www.paris.fr/evenements/a-l-instant-t-serge-najjar-126876",
+   "lat": 48.85741,
+   "lng": 2.36743
   },
   {
    "id": "128544",
@@ -152,21 +152,6 @@
    "lng": 2.30993
   },
   {
-   "id": "106878",
-   "title": "« Robert Capa. Photographe de guerre »",
-   "teaser": "Robert Capa a inventé un style : le photographe de guerre, l’œil rivé à l’objectif, le scoop toujours à l’esprit. Témoin engagé, son regard a marqué durablement l’histoire du photojournalisme et a façonné la figure nouvelle du photographe de guerre.",
-   "venue": "Musée de la Libération de Paris",
-   "address": "4 avenue du colonel Henri Rol-Tanguy 75014 Paris",
-   "start": "2026-02-18T10:00:00.000Z",
-   "end": "2026-12-20T18:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/02/25/huge-87d14b1e0a529862e07ef509b10a8780.jpg",
-   "price": "De 0 à 11 euros.",
-   "free": false,
-   "url": "https://www.paris.fr/evenements/robert-capa-photographe-de-guerre-106878",
-   "lat": 48.83401,
-   "lng": 2.33188
-  },
-  {
    "id": "128386",
    "title": "La naissance des vagues",
    "teaser": "L’installation des artistes Emilie Faïf et Nicolas André, fragment de poésie suspendu aux voûtes médiévales de la Conciergerie, invite à la contemplation.",
@@ -180,6 +165,21 @@
    "url": "https://www.paris.fr/evenements/la-naissance-des-vagues-128386",
    "lat": 48.85568,
    "lng": 2.34592
+  },
+  {
+   "id": "106878",
+   "title": "« Robert Capa. Photographe de guerre »",
+   "teaser": "Robert Capa a inventé un style : le photographe de guerre, l’œil rivé à l’objectif, le scoop toujours à l’esprit. Témoin engagé, son regard a marqué durablement l’histoire du photojournalisme et a façonné la figure nouvelle du photographe de guerre.",
+   "venue": "Musée de la Libération de Paris",
+   "address": "4 avenue du colonel Henri Rol-Tanguy 75014 Paris",
+   "start": "2026-02-18T10:00:00.000Z",
+   "end": "2026-12-20T18:00:00.000Z",
+   "image": "https://cdn.paris.fr/qfapv4/2026/02/25/huge-87d14b1e0a529862e07ef509b10a8780.jpg",
+   "price": "De 0 à 11 euros.",
+   "free": false,
+   "url": "https://www.paris.fr/evenements/robert-capa-photographe-de-guerre-106878",
+   "lat": 48.83401,
+   "lng": 2.33188
   },
   {
    "id": "128862",
@@ -257,21 +257,6 @@
    "lng": 2.33152
   },
   {
-   "id": "126829",
-   "title": "PM GALLERY - « Les Monstres tendres »",
-   "teaser": "Du 5 novembre au 24 décembre 2026, PM GALLERY présente « Les Monstres tendres », une exposition collective réunissant Salvador Dalí, Max Ernst, Georges Spiro, Jean Marais, Niki de Saint Phalle, Catherine Gran et Ilya Fedotov-Fedorov. Entre surréalisme et création contemporaine, l’exposition explore la métamorphose, l’étrange et les frontières entre l’humain, l’animal et l’objet.",
-   "venue": "PM Gallery",
-   "address": "40, rue de seine 75006 Paris",
-   "start": "2026-11-06T12:00:00.000Z",
-   "end": "2026-12-24T19:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/10/29/huge-5f443e86e12e3c549479dd2c8aef7a4b.jpg",
-   "price": "",
-   "free": true,
-   "url": "https://www.paris.fr/evenements/pm-gallery-les-monstres-tendres-du-6-11-au-24-12-126829",
-   "lat": 48.85504,
-   "lng": 2.3367
-  },
-  {
    "id": "116280",
    "title": "Klodin Erb : première exposition personnelle en France",
    "teaser": "Explorant les émotions, les fantasmes et les grandes questions qui traversent nos existences, Klodin Erb présente sa première exposition personnelle en France. Nourrie par l’histoire de l’art, le théâtre, la mode ou la culture populaire, son oeuvre interroge nos désirs, nos inquiétudes et nos façons d’habiter le monde.",
@@ -285,6 +270,21 @@
    "url": "https://www.paris.fr/evenements/klodin-erb-premiere-exposition-personnelle-en-france-116280",
    "lat": 48.85827,
    "lng": 2.3597
+  },
+  {
+   "id": "126829",
+   "title": "PM GALLERY - « Les Monstres tendres »",
+   "teaser": "Du 5 novembre au 24 décembre 2026, PM GALLERY présente « Les Monstres tendres », une exposition collective réunissant Salvador Dalí, Max Ernst, Georges Spiro, Jean Marais, Niki de Saint Phalle, Catherine Gran et Ilya Fedotov-Fedorov. Entre surréalisme et création contemporaine, l’exposition explore la métamorphose, l’étrange et les frontières entre l’humain, l’animal et l’objet.",
+   "venue": "PM Gallery",
+   "address": "40, rue de seine 75006 Paris",
+   "start": "2026-11-06T12:00:00.000Z",
+   "end": "2026-12-24T19:00:00.000Z",
+   "image": "https://cdn.paris.fr/qfapv4/2026/10/29/huge-5f443e86e12e3c549479dd2c8aef7a4b.jpg",
+   "price": "",
+   "free": true,
+   "url": "https://www.paris.fr/evenements/pm-gallery-les-monstres-tendres-du-6-11-au-24-12-126829",
+   "lat": 48.85504,
+   "lng": 2.3367
   },
   {
    "id": "125776",
@@ -392,17 +392,17 @@
    "lng": 2.35484
   },
   {
-   "id": "115754",
-   "title": "Florian Krewer woven thin*",
-   "teaser": "Le Musée d’Art Moderne de Paris présente Florian Krewer : woven thin* , première exposition personnelle de l’artiste en France. Organisée suite au don de plusieurs œuvres de l'artiste au musée, cette exposition, au cœur du parcours des collections, se veut une plongée dans l'univers pictural de l'artiste allemand basé depuis 2020 à New York.",
+   "id": "117738",
+   "title": "Stéphane Bordarier",
+   "teaser": "Depuis le milieu des années 1980, Stéphane Bordarier (né en 1953) développe une œuvre s’inscrivant dans cette mouvance historique qui voit la peinture devenir son propre sujet. Singulière dans le paysage de l’art contemporain, sa pratique, attentive à ce qu’il nomme la « qualité de surface », repose sur un équilibre entre contraintes imposées et liberté du geste.",
    "venue": "Musée d'Art Moderne de Paris",
    "address": "11, avenue du Président Wilson 75016 Paris",
-   "start": "2026-06-19T11:00:00.000Z",
+   "start": "2026-07-21T11:00:00.000Z",
    "end": "2027-01-03T18:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/07/06/huge-246841eaee0f1a5aa326b72ec9652f07.jpg",
+   "image": "https://cdn.paris.fr/qfapv4/2026/08/18/huge-c72d69ce23b0a9471a8d38053fd6df57.jpg",
    "price": "",
    "free": true,
-   "url": "https://www.paris.fr/evenements/florian-krewer-woven-thin-115754",
+   "url": "https://www.paris.fr/evenements/stephane-bordarier-117738",
    "lat": 48.86438,
    "lng": 2.29353
   },
@@ -422,17 +422,17 @@
    "lng": 2.29353
   },
   {
-   "id": "117740",
-   "title": "Jean-François Bauret",
-   "teaser": "Jean-François Bauret (1932-2014) est l’un des photographes français les plus connus de sa génération. Il est principalement passé à la postérité pour ses nus et son travail pour la publicité. Dans ses réponses à des commandes comme dans ses recherches personnelles, il met en œuvre des compositions dépouillées, montrant les corps de manière directe et jouant sur les contrastes du noir et blanc. Il est notamment l’auteur d’un nu masculin ainsi que de clichés de femmes enceintes jugés provocateurs à l'époque.",
+   "id": "115754",
+   "title": "Florian Krewer woven thin*",
+   "teaser": "Le Musée d’Art Moderne de Paris présente Florian Krewer : woven thin* , première exposition personnelle de l’artiste en France. Organisée suite au don de plusieurs œuvres de l'artiste au musée, cette exposition, au cœur du parcours des collections, se veut une plongée dans l'univers pictural de l'artiste allemand basé depuis 2020 à New York.",
    "venue": "Musée d'Art Moderne de Paris",
    "address": "11, avenue du Président Wilson 75016 Paris",
-   "start": "2026-07-21T11:00:00.000Z",
+   "start": "2026-06-19T11:00:00.000Z",
    "end": "2027-01-03T18:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/08/18/huge-86785cce8237dfc519919332f05e79ff.png",
+   "image": "https://cdn.paris.fr/qfapv4/2026/07/06/huge-246841eaee0f1a5aa326b72ec9652f07.jpg",
    "price": "",
    "free": true,
-   "url": "https://www.paris.fr/evenements/jean-francois-bauret-117740",
+   "url": "https://www.paris.fr/evenements/florian-krewer-woven-thin-115754",
    "lat": 48.86438,
    "lng": 2.29353
   },
@@ -452,34 +452,19 @@
    "lng": 2.29353
   },
   {
-   "id": "117738",
-   "title": "Stéphane Bordarier",
-   "teaser": "Depuis le milieu des années 1980, Stéphane Bordarier (né en 1953) développe une œuvre s’inscrivant dans cette mouvance historique qui voit la peinture devenir son propre sujet. Singulière dans le paysage de l’art contemporain, sa pratique, attentive à ce qu’il nomme la « qualité de surface », repose sur un équilibre entre contraintes imposées et liberté du geste.",
+   "id": "117740",
+   "title": "Jean-François Bauret",
+   "teaser": "Jean-François Bauret (1932-2014) est l’un des photographes français les plus connus de sa génération. Il est principalement passé à la postérité pour ses nus et son travail pour la publicité. Dans ses réponses à des commandes comme dans ses recherches personnelles, il met en œuvre des compositions dépouillées, montrant les corps de manière directe et jouant sur les contrastes du noir et blanc. Il est notamment l’auteur d’un nu masculin ainsi que de clichés de femmes enceintes jugés provocateurs à l'époque.",
    "venue": "Musée d'Art Moderne de Paris",
    "address": "11, avenue du Président Wilson 75016 Paris",
    "start": "2026-07-21T11:00:00.000Z",
    "end": "2027-01-03T18:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/08/18/huge-c72d69ce23b0a9471a8d38053fd6df57.jpg",
+   "image": "https://cdn.paris.fr/qfapv4/2026/08/18/huge-86785cce8237dfc519919332f05e79ff.png",
    "price": "",
    "free": true,
-   "url": "https://www.paris.fr/evenements/stephane-bordarier-117738",
+   "url": "https://www.paris.fr/evenements/jean-francois-bauret-117740",
    "lat": 48.86438,
    "lng": 2.29353
-  },
-  {
-   "id": "107533",
-   "title": "Les grands âges",
-   "teaser": "Cette nouvelle exposition à découvrir au Musée de l’Homme est le fruit de la rencontre entre Samuel Pavard, biodémographe et spécialiste du vieillissement au Muséum, et Nikos Aliagas, artiste photographe.",
-   "venue": "Musée de l'Homme",
-   "address": "17, place du Trocadéro 75016 Paris",
-   "start": "2026-04-08T12:00:00.000Z",
-   "end": "2027-01-03T19:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/03/11/huge-94aba83d2f0fe787cd042701ec49e98d.png",
-   "price": "De 12 à 15 euros.",
-   "free": false,
-   "url": "https://www.paris.fr/evenements/les-grands-ages-107533",
-   "lat": 48.8626,
-   "lng": 2.2877
   },
   {
    "id": "108233",
@@ -497,21 +482,6 @@
    "lng": 2.28834
   },
   {
-   "id": "124909",
-   "title": "Ma Kelu. Le souffle et le vide",
-   "teaser": "Pour sa première exposition en France, l’artiste chinois Ma Kelu fait dialoguer ses peintures abstraites avec les fresques médiévales de la Cité.",
-   "venue": "Cité de l'architecture et du patrimoine",
-   "address": "1, place du Trocadéro et du 11 Novembre 75016 Paris",
-   "start": "2026-10-16T12:00:00.000Z",
-   "end": "2027-01-03T19:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/12/03/huge-3fd814c26c87c2e16f477279cb1edb8a.jpg",
-   "price": "De 10 à 13 euros.",
-   "free": false,
-   "url": "https://www.paris.fr/evenements/ma-kelu-124909",
-   "lat": 48.8629,
-   "lng": 2.28834
-  },
-  {
    "id": "124908",
    "title": "Kennedy Yanko. Ce qui nous rassemble",
    "teaser": "Artiste américaine de renom, Kennedy Yanko présente un ensemble inédit d’œuvres en regard des moulages de la Cité.",
@@ -525,6 +495,36 @@
    "url": "https://www.paris.fr/evenements/kennedy-yanco-124908",
    "lat": 48.8629,
    "lng": 2.28834
+  },
+  {
+   "id": "107533",
+   "title": "Les grands âges",
+   "teaser": "Cette nouvelle exposition à découvrir au Musée de l’Homme est le fruit de la rencontre entre Samuel Pavard, biodémographe et spécialiste du vieillissement au Muséum, et Nikos Aliagas, artiste photographe.",
+   "venue": "Musée de l'Homme",
+   "address": "17, place du Trocadéro 75016 Paris",
+   "start": "2026-04-08T12:00:00.000Z",
+   "end": "2027-01-03T19:00:00.000Z",
+   "image": "https://cdn.paris.fr/qfapv4/2026/03/11/huge-94aba83d2f0fe787cd042701ec49e98d.png",
+   "price": "De 12 à 15 euros.",
+   "free": false,
+   "url": "https://www.paris.fr/evenements/les-grands-ages-107533",
+   "lat": 48.8626,
+   "lng": 2.2877
+  },
+  {
+   "id": "116992",
+   "title": "Hélène Fauquet - Vivresse",
+   "teaser": "Au dernier étage de la Fondation, Lafayette Anticipations présente Vivresse, la première exposition institutionnelle en France consacrée à l’artiste Hélène Fauquet.",
+   "venue": "Lafayette Anticipations",
+   "address": "9, rue du Plâtre 75004 Paris",
+   "start": "2026-10-21T12:00:00.000Z",
+   "end": "2027-01-03T19:00:00.000Z",
+   "image": "https://cdn.paris.fr/qfapv4/2026/08/18/huge-195adb5593126eddb27bee7cd9a19e1a.jpeg",
+   "price": "",
+   "free": true,
+   "url": "https://www.paris.fr/evenements/helene-fauquet-vivresse-116992",
+   "lat": 48.8592,
+   "lng": 2.35484
   },
   {
    "id": "117959",
@@ -557,19 +557,19 @@
    "lng": 2.28834
   },
   {
-   "id": "116992",
-   "title": "Hélène Fauquet - Vivresse",
-   "teaser": "Au dernier étage de la Fondation, Lafayette Anticipations présente Vivresse, la première exposition institutionnelle en France consacrée à l’artiste Hélène Fauquet.",
-   "venue": "Lafayette Anticipations",
-   "address": "9, rue du Plâtre 75004 Paris",
-   "start": "2026-10-21T12:00:00.000Z",
+   "id": "124909",
+   "title": "Ma Kelu. Le souffle et le vide",
+   "teaser": "Pour sa première exposition en France, l’artiste chinois Ma Kelu fait dialoguer ses peintures abstraites avec les fresques médiévales de la Cité.",
+   "venue": "Cité de l'architecture et du patrimoine",
+   "address": "1, place du Trocadéro et du 11 Novembre 75016 Paris",
+   "start": "2026-10-16T12:00:00.000Z",
    "end": "2027-01-03T19:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/08/18/huge-195adb5593126eddb27bee7cd9a19e1a.jpeg",
-   "price": "",
-   "free": true,
-   "url": "https://www.paris.fr/evenements/helene-fauquet-vivresse-116992",
-   "lat": 48.8592,
-   "lng": 2.35484
+   "image": "https://cdn.paris.fr/qfapv4/2026/12/03/huge-3fd814c26c87c2e16f477279cb1edb8a.jpg",
+   "price": "De 10 à 13 euros.",
+   "free": false,
+   "url": "https://www.paris.fr/evenements/ma-kelu-124909",
+   "lat": 48.8629,
+   "lng": 2.28834
   },
   {
    "id": "117997",
@@ -587,21 +587,6 @@
    "lng": 2.35621
   },
   {
-   "id": "117962",
-   "title": "Le savoir en trompe-l’œil. Corée, 18e-20e siècle",
-   "teaser": "Une plongée fascinante à la découverte d'un art du trompe-l'oeil en Corée, entre bibliothèques savantes et mondes oniriques !",
-   "venue": "Musée Guimet",
-   "address": "6, place d'Iéna 75016 Paris",
-   "start": "2026-09-16T11:00:00.000Z",
-   "end": "2027-01-04T18:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/08/24/huge-ef246ec713240d5335a4e3bc5fcf7d96.jpg",
-   "price": "De 0 à 13 euros.",
-   "free": false,
-   "url": "https://www.paris.fr/evenements/le-savoir-en-trompe-l-oeil-coree-18e-20e-siecle-117962",
-   "lat": 48.86502,
-   "lng": 2.2937
-  },
-  {
    "id": "117973",
    "title": "Portraits de famille",
    "teaser": "La famille de Jean-Jacques Henner occupe une place essentielle dans son œuvre. Après la mort de son père, Georges Guillaume Henner, ses proches lui témoignent un soutien indéfectible et l’accompagnent tout au long de sa carrière.",
@@ -615,6 +600,21 @@
    "url": "https://www.paris.fr/evenements/portraits-de-famille-117973",
    "lat": 48.88304,
    "lng": 2.30771
+  },
+  {
+   "id": "117962",
+   "title": "Le savoir en trompe-l’œil. Corée, 18e-20e siècle",
+   "teaser": "Une plongée fascinante à la découverte d'un art du trompe-l'oeil en Corée, entre bibliothèques savantes et mondes oniriques !",
+   "venue": "Musée Guimet",
+   "address": "6, place d'Iéna 75016 Paris",
+   "start": "2026-09-16T11:00:00.000Z",
+   "end": "2027-01-04T18:00:00.000Z",
+   "image": "https://cdn.paris.fr/qfapv4/2026/08/24/huge-ef246ec713240d5335a4e3bc5fcf7d96.jpg",
+   "price": "De 0 à 13 euros.",
+   "free": false,
+   "url": "https://www.paris.fr/evenements/le-savoir-en-trompe-l-oeil-coree-18e-20e-siecle-117962",
+   "lat": 48.86502,
+   "lng": 2.2937
   },
   {
    "id": "127133",
@@ -647,21 +647,6 @@
    "lng": 2.34073
   },
   {
-   "id": "127307",
-   "title": "Marion Delarue. Pierre, plume, ciseaux !",
-   "teaser": "Le musée des Arts décoratifs présente à l’automne 2026 les créations de Marion Delarue dans le cabinet des Dessins, Papiers peints et Photographies, fruits d’une résidence de l’artiste au musée.",
-   "venue": "Musée des Arts décoratifs",
-   "address": "107, rue de Rivoli 75001 Paris",
-   "start": "2026-10-06T12:00:00.000Z",
-   "end": "2027-01-10T18:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/11/09/huge-9bcb3b2a2e0618840f1083ab4fbeb1ad.jpg",
-   "price": "De 0 à 15 euros.e",
-   "free": false,
-   "url": "https://www.paris.fr/evenements/marion-delarue-pierre-plume-ciseaux-127307",
-   "lat": 48.86321,
-   "lng": 2.33332
-  },
-  {
    "id": "102409",
    "title": "Zeus, le cheval métallique au MuAM - L'installation",
    "teaser": "Le Musée des Arts et Métiers accueille sur son parvis du 17 décembre 2025 au 10 janvier 2027 le cheval métallique Zeus, œuvre monumentale qui a marqué les esprits lors de la cérémonie d’ouverture des Jeux Olympiques et Paralympiques de Paris 2024.",
@@ -675,6 +660,21 @@
    "url": "https://www.paris.fr/evenements/zeus-le-cheval-metallique-au-muam-l-installation-102409",
    "lat": 48.86571,
    "lng": 2.35542
+  },
+  {
+   "id": "127307",
+   "title": "Marion Delarue. Pierre, plume, ciseaux !",
+   "teaser": "Le musée des Arts décoratifs présente à l’automne 2026 les créations de Marion Delarue dans le cabinet des Dessins, Papiers peints et Photographies, fruits d’une résidence de l’artiste au musée.",
+   "venue": "Musée des Arts décoratifs",
+   "address": "107, rue de Rivoli 75001 Paris",
+   "start": "2026-10-06T12:00:00.000Z",
+   "end": "2027-01-10T18:00:00.000Z",
+   "image": "https://cdn.paris.fr/qfapv4/2026/11/09/huge-9bcb3b2a2e0618840f1083ab4fbeb1ad.jpg",
+   "price": "De 0 à 15 euros.e",
+   "free": false,
+   "url": "https://www.paris.fr/evenements/marion-delarue-pierre-plume-ciseaux-127307",
+   "lat": 48.86321,
+   "lng": 2.33332
   },
   {
    "id": "117923",
@@ -722,17 +722,17 @@
    "lng": 2.37504
   },
   {
-   "id": "124707",
+   "id": "116800",
    "title": "Soleil et Lune. Andreas Eriksson en dialogue avec Ivan Aguéli",
-   "teaser": "L’Institut suédois consacre son exposition d’automne à Andreas Eriksson, figure majeure de la scène artistique contemporaine. Son œuvre méditative, aux tons terreux et végétaux, est mise en regard de celle d'Ivan Aguéli, artiste, penseur et grand voyageur disparu au début du siècle dernier.",
+   "teaser": "L’Institut suédois consacre son exposition d’automne à Andreas Eriksson (né en 1975), figure majeure de la scène artistique contemporaine. Son œuvre méditative, aux tons terreux et végétaux, est mise en regard de celle d'Ivan Aguéli (1869 – 1917), artiste, penseur et grand voyageur.",
    "venue": "Institut suédois",
-   "address": "11 rue Payenne 75003 Paris",
+   "address": "11, rue Payenne 75003 Paris",
    "start": "2026-10-20T13:00:00.000Z",
    "end": "2027-01-10T19:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/09/23/huge-5e7ca4c4e43431d39087d35ec16517a1.jpg",
+   "image": "https://cdn.paris.fr/qfapv4/2026/07/21/huge-757686f419a37ae26c7ff42acf018c6a.jpg",
    "price": "",
    "free": true,
-   "url": "https://www.paris.fr/evenements/exposition-soleil-et-lune-andreas-eriksson-en-dialogue-avec-ivan-agueli-124707",
+   "url": "https://www.paris.fr/evenements/soleil-et-lune-andreas-eriksson-en-dialogue-avec-ivan-agueli-116800",
    "lat": 48.85811,
    "lng": 2.3623
   },
@@ -797,19 +797,19 @@
    "lng": 2.36593
   },
   {
-   "id": "127128",
-   "title": "Rebekka Deubner. Strip",
-   "teaser": "Un fond rouge-orangé, presque incandescent. Une boucle jaune irrégulière, attachée par un petit anneau à ce qui semble être un fragment de tissu dont on distingue les coutures desquelles s’échappent quelques fils élimés. La matière a été portée, s’est même certainement adaptée à la forme d’un corps. Quelque chose semble s’être inscrit là, dans la tension même de la matière, à la surface brillante du papier photographique.",
-   "venue": "Les Douches la Galerie",
-   "address": "54, rue Chapon 75003 Paris",
-   "start": "2026-11-13T14:00:00.000Z",
+   "id": "126887",
+   "title": "Steve McCurry. Immersion",
+   "teaser": "Après Joel Meyerowitz, Polka consacre la deuxième édition d’Immersion à Steve McCurry. À la croisée de l’exposition photographique et du film, ce projet original invite à entrer dans l’univers d’un photographe pour mieux comprendre son œuvre. Car derrière les images qui ont fait le tour du monde se dessinent un regard, une méthode, une exigence. Et une certaine idée de la photographie.",
+   "venue": "Polka Galerie",
+   "address": "Cour de Venise - 12, rue Saint-Gilles 75003 Paris",
+   "start": "2026-11-12T11:00:00.000Z",
    "end": "2027-01-16T19:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/11/05/huge-7de5dc972ad5b105a2a674196058861e.jpg",
+   "image": "https://cdn.paris.fr/qfapv4/2026/10/30/huge-76b65605dfb468e87dc4f8a71411c7c4.jpg",
    "price": "",
    "free": true,
-   "url": "https://www.paris.fr/evenements/rebekka-deubner-strip-127128",
-   "lat": 48.86408,
-   "lng": 2.35386
+   "url": "https://www.paris.fr/evenements/steve-mccurry-immersion-126887",
+   "lat": 48.85787,
+   "lng": 2.36664
   },
   {
    "id": "127126",
@@ -827,19 +827,19 @@
    "lng": 2.36664
   },
   {
-   "id": "126887",
-   "title": "Steve McCurry. Immersion",
-   "teaser": "Après Joel Meyerowitz, Polka consacre la deuxième édition d’Immersion à Steve McCurry. À la croisée de l’exposition photographique et du film, ce projet original invite à entrer dans l’univers d’un photographe pour mieux comprendre son œuvre. Car derrière les images qui ont fait le tour du monde se dessinent un regard, une méthode, une exigence. Et une certaine idée de la photographie.",
-   "venue": "Polka Galerie",
-   "address": "Cour de Venise - 12, rue Saint-Gilles 75003 Paris",
-   "start": "2026-11-12T11:00:00.000Z",
+   "id": "127128",
+   "title": "Rebekka Deubner. Strip",
+   "teaser": "Un fond rouge-orangé, presque incandescent. Une boucle jaune irrégulière, attachée par un petit anneau à ce qui semble être un fragment de tissu dont on distingue les coutures desquelles s’échappent quelques fils élimés. La matière a été portée, s’est même certainement adaptée à la forme d’un corps. Quelque chose semble s’être inscrit là, dans la tension même de la matière, à la surface brillante du papier photographique.",
+   "venue": "Les Douches la Galerie",
+   "address": "54, rue Chapon 75003 Paris",
+   "start": "2026-11-13T14:00:00.000Z",
    "end": "2027-01-16T19:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/10/30/huge-76b65605dfb468e87dc4f8a71411c7c4.jpg",
+   "image": "https://cdn.paris.fr/qfapv4/2026/11/05/huge-7de5dc972ad5b105a2a674196058861e.jpg",
    "price": "",
    "free": true,
-   "url": "https://www.paris.fr/evenements/steve-mccurry-immersion-126887",
-   "lat": 48.85787,
-   "lng": 2.36664
+   "url": "https://www.paris.fr/evenements/rebekka-deubner-strip-127128",
+   "lat": 48.86408,
+   "lng": 2.35386
   },
   {
    "id": "128593",
