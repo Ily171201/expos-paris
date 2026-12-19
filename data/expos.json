@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T00:28:02.360Z",
+ "updatedAt": "2026-12-19T06:26:52.296Z",
  "items": [
   {
    "id": "128582",
@@ -17,19 +17,19 @@
    "lng": 2.34995
   },
   {
-   "id": "127580",
-   "title": "Sanlé Sory, « Jour et Nuit » : photographie",
-   "teaser": "Rétrospective du photographe burkinabè Sanlé Sory à A. Galerie : près de 40 portraits de studio et scènes nocturnes de Bobo-Dioulasso, dont certaines images inédites.",
-   "venue": "A galerie",
-   "address": "4 rue Léonce Reynaud 75116 Paris",
-   "start": "2026-11-10T10:00:00.000Z",
+   "id": "126876",
+   "title": "À L'instant T. Serge Najjar",
+   "teaser": "La Galerie Lahumière présente pour la première fois le travail d’un photographe et elle a choisi Serge Najjar, dont les images géométriques, saisies dans le monde réel, composent des espaces qui semblent pourtant presque irréels.",
+   "venue": "Galerie Lahumiere",
+   "address": "70, rue des Tournelles 75003 Paris",
+   "start": "2026-10-17T15:00:00.000Z",
    "end": "2026-12-19T19:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/11/14/huge-7245ea358cdacd40e78ff3fb1d95bcff.jpg",
-   "price": "Entrée libre. Ouvert du lundi au vendredi de 10h à 13h et de 15h à 19h, le samedi de 12h à 19h. Fermé le dimanche.",
+   "image": "https://cdn.paris.fr/qfapv4/2026/10/30/huge-f33bc1590c42a075d484f8a2e7b952c3.jpg",
+   "price": "",
    "free": true,
-   "url": "https://www.paris.fr/evenements/sanle-sory-jour-et-nuit-127580",
-   "lat": 48.86581,
-   "lng": 2.29911
+   "url": "https://www.paris.fr/evenements/a-l-instant-t-serge-najjar-126876",
+   "lat": 48.85741,
+   "lng": 2.36743
   },
   {
    "id": "128804",
@@ -47,6 +47,21 @@
    "lng": 2.33687
   },
   {
+   "id": "127580",
+   "title": "Sanlé Sory, « Jour et Nuit » : photographie",
+   "teaser": "Rétrospective du photographe burkinabè Sanlé Sory à A. Galerie : près de 40 portraits de studio et scènes nocturnes de Bobo-Dioulasso, dont certaines images inédites.",
+   "venue": "A galerie",
+   "address": "4 rue Léonce Reynaud 75116 Paris",
+   "start": "2026-11-10T10:00:00.000Z",
+   "end": "2026-12-19T19:00:00.000Z",
+   "image": "https://cdn.paris.fr/qfapv4/2026/11/14/huge-7245ea358cdacd40e78ff3fb1d95bcff.jpg",
+   "price": "Entrée libre. Ouvert du lundi au vendredi de 10h à 13h et de 15h à 19h, le samedi de 12h à 19h. Fermé le dimanche.",
+   "free": true,
+   "url": "https://www.paris.fr/evenements/sanle-sory-jour-et-nuit-127580",
+   "lat": 48.86581,
+   "lng": 2.29911
+  },
+  {
    "id": "128803",
    "title": "Supplément d’âme",
    "teaser": "Un dialogue sensible s’instaure entre les figures modelées d’Éric Vanel, explorant avec la force et l’intensité du vivant, les dessins de Mathilde du Mesnildot, où circule l’énergie entre les êtres, et la peinture de Jan K., instinctive et pleine de liberté.",
@@ -60,21 +75,6 @@
    "url": "https://www.paris.fr/evenements/supplement-d-ame-128803",
    "lat": 48.87882,
    "lng": 2.33687
-  },
-  {
-   "id": "126876",
-   "title": "À L'instant T. Serge Najjar",
-   "teaser": "La Galerie Lahumière présente pour la première fois le travail d’un photographe et elle a choisi Serge Najjar, dont les images géométriques, saisies dans le monde réel, composent des espaces qui semblent pourtant presque irréels.",
-   "venue": "Galerie Lahumiere",
-   "address": "70, rue des Tournelles 75003 Paris",
-   "start": "2026-10-17T15:00:00.000Z",
-   "end": "2026-12-19T19:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/10/30/huge-f33bc1590c42a075d484f8a2e7b952c3.jpg",
-   "price": "",
-   "free": true,
-   "url": "https://www.paris.fr/evenements/a-l-instant-t-serge-najjar-126876",
-   "lat": 48.85741,
-   "lng": 2.36743
   },
   {
    "id": "128544",
@@ -347,17 +347,17 @@
    "lng": 2.35484
   },
   {
-   "id": "117738",
-   "title": "Stéphane Bordarier",
-   "teaser": "Depuis le milieu des années 1980, Stéphane Bordarier (né en 1953) développe une œuvre s’inscrivant dans cette mouvance historique qui voit la peinture devenir son propre sujet. Singulière dans le paysage de l’art contemporain, sa pratique, attentive à ce qu’il nomme la « qualité de surface », repose sur un équilibre entre contraintes imposées et liberté du geste.",
+   "id": "115754",
+   "title": "Florian Krewer woven thin*",
+   "teaser": "Le Musée d’Art Moderne de Paris présente Florian Krewer : woven thin* , première exposition personnelle de l’artiste en France. Organisée suite au don de plusieurs œuvres de l'artiste au musée, cette exposition, au cœur du parcours des collections, se veut une plongée dans l'univers pictural de l'artiste allemand basé depuis 2020 à New York.",
    "venue": "Musée d'Art Moderne de Paris",
    "address": "11, avenue du Président Wilson 75016 Paris",
-   "start": "2026-07-21T11:00:00.000Z",
+   "start": "2026-06-19T11:00:00.000Z",
    "end": "2027-01-03T18:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/08/18/huge-c72d69ce23b0a9471a8d38053fd6df57.jpg",
+   "image": "https://cdn.paris.fr/qfapv4/2026/07/06/huge-246841eaee0f1a5aa326b72ec9652f07.jpg",
    "price": "",
    "free": true,
-   "url": "https://www.paris.fr/evenements/stephane-bordarier-117738",
+   "url": "https://www.paris.fr/evenements/florian-krewer-woven-thin-115754",
    "lat": 48.86438,
    "lng": 2.29353
   },
@@ -377,17 +377,17 @@
    "lng": 2.29353
   },
   {
-   "id": "115754",
-   "title": "Florian Krewer woven thin*",
-   "teaser": "Le Musée d’Art Moderne de Paris présente Florian Krewer : woven thin* , première exposition personnelle de l’artiste en France. Organisée suite au don de plusieurs œuvres de l'artiste au musée, cette exposition, au cœur du parcours des collections, se veut une plongée dans l'univers pictural de l'artiste allemand basé depuis 2020 à New York.",
+   "id": "117738",
+   "title": "Stéphane Bordarier",
+   "teaser": "Depuis le milieu des années 1980, Stéphane Bordarier (né en 1953) développe une œuvre s’inscrivant dans cette mouvance historique qui voit la peinture devenir son propre sujet. Singulière dans le paysage de l’art contemporain, sa pratique, attentive à ce qu’il nomme la « qualité de surface », repose sur un équilibre entre contraintes imposées et liberté du geste.",
    "venue": "Musée d'Art Moderne de Paris",
    "address": "11, avenue du Président Wilson 75016 Paris",
-   "start": "2026-06-19T11:00:00.000Z",
+   "start": "2026-07-21T11:00:00.000Z",
    "end": "2027-01-03T18:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/07/06/huge-246841eaee0f1a5aa326b72ec9652f07.jpg",
+   "image": "https://cdn.paris.fr/qfapv4/2026/08/18/huge-c72d69ce23b0a9471a8d38053fd6df57.jpg",
    "price": "",
    "free": true,
-   "url": "https://www.paris.fr/evenements/florian-krewer-woven-thin-115754",
+   "url": "https://www.paris.fr/evenements/stephane-bordarier-117738",
    "lat": 48.86438,
    "lng": 2.29353
   },
@@ -422,6 +422,21 @@
    "lng": 2.29353
   },
   {
+   "id": "128732",
+   "title": "Benoit Marini. Turbulence / Empreintes invisibles",
+   "teaser": "Dans le cadre du programme dédié au dialogue entre l’architecture et l'art contemporain, la Cité de l’architecture et du patrimoine invite Benoit Marini au sein de la salle Montoire / Galerie des peintures murales. Il y présente deux oeuvres, Turbulence (2025) et Empreintes invisibles (2026).",
+   "venue": "Cité de l'architecture et du patrimoine",
+   "address": "1 , place du Trocadéro et du 11 Novembre 75016 Paris",
+   "start": "2026-10-16T12:00:00.000Z",
+   "end": "2027-01-03T19:00:00.000Z",
+   "image": "https://cdn.paris.fr/qfapv4/2026/12/03/huge-c451df91a622bd40881088fc445fbb63.jpg",
+   "price": "De 10 à 13 euros.",
+   "free": false,
+   "url": "https://www.paris.fr/evenements/benoit-marini-turbulence-empreintes-invisibles-128732",
+   "lat": 48.8629,
+   "lng": 2.28834
+  },
+  {
    "id": "108233",
    "title": "Patrimoines en résistance, de Tombouctou à Odessa",
    "teaser": "L’exposition réunit un ensemble exceptionnel de documents graphiques, d'oeuvres d’art contemporain et de répliques numériques des sites perdus. À la manière d’un grand reportage, l’ensemble tisse un récit documenté, visuel et sensible, où se croisent les regards des acteurs et témoins, des architectes et des artistes.",
@@ -452,19 +467,19 @@
    "lng": 2.28834
   },
   {
-   "id": "107533",
-   "title": "Les grands âges",
-   "teaser": "Cette nouvelle exposition à découvrir au Musée de l’Homme est le fruit de la rencontre entre Samuel Pavard, biodémographe et spécialiste du vieillissement au Muséum, et Nikos Aliagas, artiste photographe.",
-   "venue": "Musée de l'Homme",
-   "address": "17, place du Trocadéro 75016 Paris",
-   "start": "2026-04-08T12:00:00.000Z",
+   "id": "124909",
+   "title": "Ma Kelu. Le souffle et le vide",
+   "teaser": "Pour sa première exposition en France, l’artiste chinois Ma Kelu fait dialoguer ses peintures abstraites avec les fresques médiévales de la Cité.",
+   "venue": "Cité de l'architecture et du patrimoine",
+   "address": "1, place du Trocadéro et du 11 Novembre 75016 Paris",
+   "start": "2026-10-16T12:00:00.000Z",
    "end": "2027-01-03T19:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/03/11/huge-94aba83d2f0fe787cd042701ec49e98d.png",
-   "price": "De 12 à 15 euros.",
+   "image": "https://cdn.paris.fr/qfapv4/2026/12/03/huge-3fd814c26c87c2e16f477279cb1edb8a.jpg",
+   "price": "De 10 à 13 euros.",
    "free": false,
-   "url": "https://www.paris.fr/evenements/les-grands-ages-107533",
-   "lat": 48.8626,
-   "lng": 2.2877
+   "url": "https://www.paris.fr/evenements/ma-kelu-124909",
+   "lat": 48.8629,
+   "lng": 2.28834
   },
   {
    "id": "116992",
@@ -497,34 +512,19 @@
    "lng": 2.28834
   },
   {
-   "id": "128732",
-   "title": "Benoit Marini. Turbulence / Empreintes invisibles",
-   "teaser": "Dans le cadre du programme dédié au dialogue entre l’architecture et l'art contemporain, la Cité de l’architecture et du patrimoine invite Benoit Marini au sein de la salle Montoire / Galerie des peintures murales. Il y présente deux oeuvres, Turbulence (2025) et Empreintes invisibles (2026).",
-   "venue": "Cité de l'architecture et du patrimoine",
-   "address": "1 , place du Trocadéro et du 11 Novembre 75016 Paris",
-   "start": "2026-10-16T12:00:00.000Z",
+   "id": "107533",
+   "title": "Les grands âges",
+   "teaser": "Cette nouvelle exposition à découvrir au Musée de l’Homme est le fruit de la rencontre entre Samuel Pavard, biodémographe et spécialiste du vieillissement au Muséum, et Nikos Aliagas, artiste photographe.",
+   "venue": "Musée de l'Homme",
+   "address": "17, place du Trocadéro 75016 Paris",
+   "start": "2026-04-08T12:00:00.000Z",
    "end": "2027-01-03T19:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/12/03/huge-c451df91a622bd40881088fc445fbb63.jpg",
-   "price": "De 10 à 13 euros.",
+   "image": "https://cdn.paris.fr/qfapv4/2026/03/11/huge-94aba83d2f0fe787cd042701ec49e98d.png",
+   "price": "De 12 à 15 euros.",
    "free": false,
-   "url": "https://www.paris.fr/evenements/benoit-marini-turbulence-empreintes-invisibles-128732",
-   "lat": 48.8629,
-   "lng": 2.28834
-  },
-  {
-   "id": "124909",
-   "title": "Ma Kelu. Le souffle et le vide",
-   "teaser": "Pour sa première exposition en France, l’artiste chinois Ma Kelu fait dialoguer ses peintures abstraites avec les fresques médiévales de la Cité.",
-   "venue": "Cité de l'architecture et du patrimoine",
-   "address": "1, place du Trocadéro et du 11 Novembre 75016 Paris",
-   "start": "2026-10-16T12:00:00.000Z",
-   "end": "2027-01-03T19:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/12/03/huge-3fd814c26c87c2e16f477279cb1edb8a.jpg",
-   "price": "De 10 à 13 euros.",
-   "free": false,
-   "url": "https://www.paris.fr/evenements/ma-kelu-124909",
-   "lat": 48.8629,
-   "lng": 2.28834
+   "url": "https://www.paris.fr/evenements/les-grands-ages-107533",
+   "lat": 48.8626,
+   "lng": 2.2877
   },
   {
    "id": "117997",
@@ -542,21 +542,6 @@
    "lng": 2.35621
   },
   {
-   "id": "117973",
-   "title": "Portraits de famille",
-   "teaser": "La famille de Jean-Jacques Henner occupe une place essentielle dans son œuvre. Après la mort de son père, Georges Guillaume Henner, ses proches lui témoignent un soutien indéfectible et l’accompagnent tout au long de sa carrière.",
-   "venue": "Musée national Jean-Jacques Henner",
-   "address": "43, avenue de Villiers 75017 Paris",
-   "start": "2026-09-16T12:00:00.000Z",
-   "end": "2027-01-04T18:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/08/25/huge-9fc32438e931f3f78f804f38dfa2e7c6.jpg",
-   "price": "De 0 à 8 euros.",
-   "free": false,
-   "url": "https://www.paris.fr/evenements/portraits-de-famille-117973",
-   "lat": 48.88304,
-   "lng": 2.30771
-  },
-  {
    "id": "117962",
    "title": "Le savoir en trompe-l’œil. Corée, 18e-20e siècle",
    "teaser": "Une plongée fascinante à la découverte d'un art du trompe-l'oeil en Corée, entre bibliothèques savantes et mondes oniriques !",
@@ -570,6 +555,21 @@
    "url": "https://www.paris.fr/evenements/le-savoir-en-trompe-l-oeil-coree-18e-20e-siecle-117962",
    "lat": 48.86502,
    "lng": 2.2937
+  },
+  {
+   "id": "117973",
+   "title": "Portraits de famille",
+   "teaser": "La famille de Jean-Jacques Henner occupe une place essentielle dans son œuvre. Après la mort de son père, Georges Guillaume Henner, ses proches lui témoignent un soutien indéfectible et l’accompagnent tout au long de sa carrière.",
+   "venue": "Musée national Jean-Jacques Henner",
+   "address": "43, avenue de Villiers 75017 Paris",
+   "start": "2026-09-16T12:00:00.000Z",
+   "end": "2027-01-04T18:00:00.000Z",
+   "image": "https://cdn.paris.fr/qfapv4/2026/08/25/huge-9fc32438e931f3f78f804f38dfa2e7c6.jpg",
+   "price": "De 0 à 8 euros.",
+   "free": false,
+   "url": "https://www.paris.fr/evenements/portraits-de-famille-117973",
+   "lat": 48.88304,
+   "lng": 2.30771
   },
   {
    "id": "127133",
@@ -632,19 +632,19 @@
    "lng": 2.33332
   },
   {
-   "id": "117923",
-   "title": "Andy Warhol. La ligne et l’image",
-   "teaser": "Si le nom d’Andy Warhol évoque immédiatement les sérigraphies et les portraits de célébrités, son œuvre dessinée occupe une place essentielle dans sa pratique artistique. L’exposition « Andy Warhol. La ligne et l’image » révèle combien ce médium, loin d’être accessoire, accompagne l’ensemble de sa carrière.",
-   "venue": "Musée du Luxembourg",
-   "address": "19, rue de Vaugirard 75006 Paris",
-   "start": "2026-09-16T11:30:00.000Z",
+   "id": "126874",
+   "title": "Gerard Malanga",
+   "teaser": "Figure emblématique de la Factory d’Andy Warhol, Gerard Malanga fut l’un des témoins privilégiés de la scène artistique new-yorkaise des années 1960/1970, dont il a photographié les figures, les rencontres et les moments de vie. Photographe, poète et cinéaste, il en fut à la fois un acteur et un observateur attentif. À travers une sélection de photographies, la Galerie du Jour agnès b. revient sur cette époque où artistes, musiciens, écrivains, cinéastes, danseurs et poètes se côtoyaient dans une effervescence créative et une liberté qui continuent, aujourd’hui encore, à nous fasciner.",
+   "venue": "Galerie du Jour agnès b.",
+   "address": "Place Jean-Michel Basquiat 75013 Paris",
+   "start": "2026-11-04T11:00:00.000Z",
    "end": "2027-01-10T19:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/08/24/huge-98c9ec3092cdb000c3accd3543c4110a.jpg",
-   "price": "De 0 à 14 euros.",
-   "free": false,
-   "url": "https://www.paris.fr/evenements/andy-warhol-la-ligne-et-l-image-117923",
-   "lat": 48.84889,
-   "lng": 2.33407
+   "image": "https://cdn.paris.fr/qfapv4/2026/10/30/huge-647e880a9d46013b2988ad428eead9f2.jpg",
+   "price": "",
+   "free": true,
+   "url": "https://www.paris.fr/evenements/gerard-malanga-126874",
+   "lat": 48.83131,
+   "lng": 2.37504
   },
   {
    "id": "117724",
@@ -662,32 +662,32 @@
    "lng": 2.3424
   },
   {
-   "id": "126874",
-   "title": "Gerard Malanga",
-   "teaser": "Figure emblématique de la Factory d’Andy Warhol, Gerard Malanga fut l’un des témoins privilégiés de la scène artistique new-yorkaise des années 1960/1970, dont il a photographié les figures, les rencontres et les moments de vie. Photographe, poète et cinéaste, il en fut à la fois un acteur et un observateur attentif. À travers une sélection de photographies, la Galerie du Jour agnès b. revient sur cette époque où artistes, musiciens, écrivains, cinéastes, danseurs et poètes se côtoyaient dans une effervescence créative et une liberté qui continuent, aujourd’hui encore, à nous fasciner.",
-   "venue": "Galerie du Jour agnès b.",
-   "address": "Place Jean-Michel Basquiat 75013 Paris",
-   "start": "2026-11-04T11:00:00.000Z",
+   "id": "117923",
+   "title": "Andy Warhol. La ligne et l’image",
+   "teaser": "Si le nom d’Andy Warhol évoque immédiatement les sérigraphies et les portraits de célébrités, son œuvre dessinée occupe une place essentielle dans sa pratique artistique. L’exposition « Andy Warhol. La ligne et l’image » révèle combien ce médium, loin d’être accessoire, accompagne l’ensemble de sa carrière.",
+   "venue": "Musée du Luxembourg",
+   "address": "19, rue de Vaugirard 75006 Paris",
+   "start": "2026-09-16T11:30:00.000Z",
    "end": "2027-01-10T19:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/10/30/huge-647e880a9d46013b2988ad428eead9f2.jpg",
-   "price": "",
-   "free": true,
-   "url": "https://www.paris.fr/evenements/gerard-malanga-126874",
-   "lat": 48.83131,
-   "lng": 2.37504
+   "image": "https://cdn.paris.fr/qfapv4/2026/08/24/huge-98c9ec3092cdb000c3accd3543c4110a.jpg",
+   "price": "De 0 à 14 euros.",
+   "free": false,
+   "url": "https://www.paris.fr/evenements/andy-warhol-la-ligne-et-l-image-117923",
+   "lat": 48.84889,
+   "lng": 2.33407
   },
   {
-   "id": "116800",
+   "id": "124707",
    "title": "Soleil et Lune. Andreas Eriksson en dialogue avec Ivan Aguéli",
-   "teaser": "L’Institut suédois consacre son exposition d’automne à Andreas Eriksson (né en 1975), figure majeure de la scène artistique contemporaine. Son œuvre méditative, aux tons terreux et végétaux, est mise en regard de celle d'Ivan Aguéli (1869 – 1917), artiste, penseur et grand voyageur.",
+   "teaser": "L’Institut suédois consacre son exposition d’automne à Andreas Eriksson, figure majeure de la scène artistique contemporaine. Son œuvre méditative, aux tons terreux et végétaux, est mise en regard de celle d'Ivan Aguéli, artiste, penseur et grand voyageur disparu au début du siècle dernier.",
    "venue": "Institut suédois",
-   "address": "11, rue Payenne 75003 Paris",
+   "address": "11 rue Payenne 75003 Paris",
    "start": "2026-10-20T13:00:00.000Z",
    "end": "2027-01-10T19:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/07/21/huge-757686f419a37ae26c7ff42acf018c6a.jpg",
+   "image": "https://cdn.paris.fr/qfapv4/2026/09/23/huge-5e7ca4c4e43431d39087d35ec16517a1.jpg",
    "price": "",
    "free": true,
-   "url": "https://www.paris.fr/evenements/soleil-et-lune-andreas-eriksson-en-dialogue-avec-ivan-agueli-116800",
+   "url": "https://www.paris.fr/evenements/exposition-soleil-et-lune-andreas-eriksson-en-dialogue-avec-ivan-agueli-124707",
    "lat": 48.85811,
    "lng": 2.3623
   },
@@ -752,21 +752,6 @@
    "lng": 2.36593
   },
   {
-   "id": "126887",
-   "title": "Steve McCurry. Immersion",
-   "teaser": "Après Joel Meyerowitz, Polka consacre la deuxième édition d’Immersion à Steve McCurry. À la croisée de l’exposition photographique et du film, ce projet original invite à entrer dans l’univers d’un photographe pour mieux comprendre son œuvre. Car derrière les images qui ont fait le tour du monde se dessinent un regard, une méthode, une exigence. Et une certaine idée de la photographie.",
-   "venue": "Polka Galerie",
-   "address": "Cour de Venise - 12, rue Saint-Gilles 75003 Paris",
-   "start": "2026-11-12T11:00:00.000Z",
-   "end": "2027-01-16T19:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/10/30/huge-76b65605dfb468e87dc4f8a71411c7c4.jpg",
-   "price": "",
-   "free": true,
-   "url": "https://www.paris.fr/evenements/steve-mccurry-immersion-126887",
-   "lat": 48.85787,
-   "lng": 2.36664
-  },
-  {
    "id": "127126",
    "title": "Yves Marchand & Romain Meffre. Les Ruines de Détroit, 20 ans après",
    "teaser": "Vingt ans après leur première rencontre avec Détroit, Yves Marchand et Romain Meffre reviennent là où tout a commencé. Cette fois, la question n’est plus de savoir ce que cet ancien bastion industriel a perdu, mais de regarder ce qu’il est devenu. Pour accompagner la sortie de leur nouveau livre chez Albin Michel, la galerie Polka revient sur ce travail qui a marqué le début de leur aventure photographique.",
@@ -778,6 +763,21 @@
    "price": "",
    "free": true,
    "url": "https://www.paris.fr/evenements/yves-marchand-romain-meffre-les-ruines-de-detroit-20-ans-apres-127126",
+   "lat": 48.85787,
+   "lng": 2.36664
+  },
+  {
+   "id": "126887",
+   "title": "Steve McCurry. Immersion",
+   "teaser": "Après Joel Meyerowitz, Polka consacre la deuxième édition d’Immersion à Steve McCurry. À la croisée de l’exposition photographique et du film, ce projet original invite à entrer dans l’univers d’un photographe pour mieux comprendre son œuvre. Car derrière les images qui ont fait le tour du monde se dessinent un regard, une méthode, une exigence. Et une certaine idée de la photographie.",
+   "venue": "Polka Galerie",
+   "address": "Cour de Venise - 12, rue Saint-Gilles 75003 Paris",
+   "start": "2026-11-12T11:00:00.000Z",
+   "end": "2027-01-16T19:00:00.000Z",
+   "image": "https://cdn.paris.fr/qfapv4/2026/10/30/huge-76b65605dfb468e87dc4f8a71411c7c4.jpg",
+   "price": "",
+   "free": true,
+   "url": "https://www.paris.fr/evenements/steve-mccurry-immersion-126887",
    "lat": 48.85787,
    "lng": 2.36664
   },
