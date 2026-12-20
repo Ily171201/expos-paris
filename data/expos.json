@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T12:25:21.112Z",
+ "updatedAt": "2026-12-20T18:35:28.778Z",
  "items": [
   {
    "id": "128386",
@@ -377,21 +377,6 @@
    "lng": 2.28834
   },
   {
-   "id": "116992",
-   "title": "Hélène Fauquet - Vivresse",
-   "teaser": "Au dernier étage de la Fondation, Lafayette Anticipations présente Vivresse, la première exposition institutionnelle en France consacrée à l’artiste Hélène Fauquet.",
-   "venue": "Lafayette Anticipations",
-   "address": "9, rue du Plâtre 75004 Paris",
-   "start": "2026-10-21T12:00:00.000Z",
-   "end": "2027-01-03T19:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/08/18/huge-195adb5593126eddb27bee7cd9a19e1a.jpeg",
-   "price": "",
-   "free": true,
-   "url": "https://www.paris.fr/evenements/helene-fauquet-vivresse-116992",
-   "lat": 48.8592,
-   "lng": 2.35484
-  },
-  {
    "id": "124908",
    "title": "Kennedy Yanko. Ce qui nous rassemble",
    "teaser": "Artiste américaine de renom, Kennedy Yanko présente un ensemble inédit d’œuvres en regard des moulages de la Cité.",
@@ -405,6 +390,21 @@
    "url": "https://www.paris.fr/evenements/kennedy-yanco-124908",
    "lat": 48.8629,
    "lng": 2.28834
+  },
+  {
+   "id": "116992",
+   "title": "Hélène Fauquet - Vivresse",
+   "teaser": "Au dernier étage de la Fondation, Lafayette Anticipations présente Vivresse, la première exposition institutionnelle en France consacrée à l’artiste Hélène Fauquet.",
+   "venue": "Lafayette Anticipations",
+   "address": "9, rue du Plâtre 75004 Paris",
+   "start": "2026-10-21T12:00:00.000Z",
+   "end": "2027-01-03T19:00:00.000Z",
+   "image": "https://cdn.paris.fr/qfapv4/2026/08/18/huge-195adb5593126eddb27bee7cd9a19e1a.jpeg",
+   "price": "",
+   "free": true,
+   "url": "https://www.paris.fr/evenements/helene-fauquet-vivresse-116992",
+   "lat": 48.8592,
+   "lng": 2.35484
   },
   {
    "id": "124909",
