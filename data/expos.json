@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T06:54:31.326Z",
+ "updatedAt": "2026-12-21T12:40:57.089Z",
  "items": [
   {
    "id": "126918",
@@ -750,36 +750,6 @@
    "url": "https://www.paris.fr/evenements/lucky-luke-icone-de-la-pop-culture-en-exposition-126429",
    "lat": 48.85702,
    "lng": 2.35285
-  },
-  {
-   "id": "127878",
-   "title": "Exposition solo « La gravité ascendante » : Xia JiQing",
-   "teaser": "LooLooLook Gallery présente « La gravité ascendante », la première exposition personnelle à Paris de l’artiste chinois Xia JiQing. Inscrite dans le projet curatorial indépendant 2026–2027 de la galerie, l’exposition réunit des œuvres où le charbon de bois, matière transformée par le feu, devient un élément de construction. Par ses reliefs, ses textures et ses formes géométriques, l’artiste explore les rapports entre densité, espace et équilibre. Entre surfaces sculptées, reliefs et formes géométriques, l’artiste repousse les limites de la peinture pour faire émerger un espace où la pesanteur semble contenir sa propre force d’élévation.",
-   "venue": "LooLooLook Gallery",
-   "address": "12 rue de la Sourdière 75001 Paris",
-   "start": "2026-12-03T11:00:00.000Z",
-   "end": "2027-01-23T19:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/11/19/huge-d343a11d8d09c183866400149d161e23.jpg",
-   "price": "",
-   "free": true,
-   "url": "https://www.paris.fr/evenements/exposition-solo-la-gravite-ascendante-xia-jiqing-127878",
-   "lat": 48.86565,
-   "lng": 2.33207
-  },
-  {
-   "id": "126867",
-   "title": "Jean Marquis, arpenteur du quotidien. Photographies 1951-1983",
-   "teaser": "La galerie Roger-Viollet explore pour la première fois le travail de Jean Marquis. Une sélection de 110 tirages contemporains proposés en édition limitée à 30 exemplaires.",
-   "venue": "Galerie Roger-Viollet",
-   "address": "6, rue de Seine 75006 Paris",
-   "start": "2026-10-08T12:00:00.000Z",
-   "end": "2027-01-23T19:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/10/30/huge-c44e50b7f99b7315957dfd707b4f0dcb.jpg",
-   "price": "",
-   "free": true,
-   "url": "https://www.paris.fr/evenements/jean-marquis-arpenteur-du-quotidien-photographies-1951-1983-126867",
-   "lat": 48.8572,
-   "lng": 2.33642
   },
   {
    "id": "louvre-zurbaran",
