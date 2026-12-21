@@ -1,5 +1,83 @@
 {
  "items": [
+    {
+      "id": "cluny-flamel",
+      "title": "Nicolas Flamel, alchimiste de papier",
+      "teaser": "Le musée de Cluny retrace la vie réelle de ce bourgeois parisien du XIVe siècle, à partir de son épitaphe, et la naissance de sa légende d’alchimiste.",
+      "venue": "Musée de Cluny – musée national du Moyen Âge",
+      "address": "28 rue du Sommerard 75005 Paris",
+      "start": "2026-10-13T00:00:00.000Z",
+      "end": "2027-01-24T00:00:00.000Z",
+      "image": null,
+      "price": "",
+      "free": false,
+      "url": "https://www.musee-moyenage.fr/en-ce-moment/exposition-nicolas-flamel"
+    },
+    {
+      "id": "mad-look",
+      "title": "Look ! 40 ans de mode au musée",
+      "teaser": "Quarante silhouettes iconiques pour fêter les 40 ans du musée des Arts de la Mode, des ateliers de couture aux coulisses de la conservation.",
+      "venue": "Musée des Arts décoratifs",
+      "address": "107 rue de Rivoli 75001 Paris",
+      "start": "2026-09-30T00:00:00.000Z",
+      "end": "2027-04-04T00:00:00.000Z",
+      "image": "https://madparis.fr/local/cache-gd2/ba/f0b1255a951330b4c46c4228109583.jpg?1785847944",
+      "price": "",
+      "free": false,
+      "url": "https://madparis.fr/Look-40-ans-de-mode-au-musee"
+    },
+    {
+      "id": "mad-pavarotti",
+      "title": "Rafael Pavarotti, photographe",
+      "teaser": "Première exposition en France consacrée au photographe de mode brésilien Rafael Pavarotti et à son univers coloré et surprenant.",
+      "venue": "Musée des Arts décoratifs",
+      "address": "107 rue de Rivoli 75001 Paris",
+      "start": "2026-10-02T00:00:00.000Z",
+      "end": "2027-05-02T00:00:00.000Z",
+      "image": "https://madparis.fr/local/cache-gd2/a2/f10fa5739f75698fda7b75f01b995e.jpg?1770114859",
+      "price": "",
+      "free": false,
+      "url": "https://madparis.fr/Rafael-Pavarotti-photographe"
+    },
+    {
+      "id": "mad-viktor-rolf",
+      "title": "Le monde de Viktor&Rolf. 30 ans de haute couture",
+      "teaser": "Grande rétrospective du duo néerlandais Viktor Horsting et Rolf Snoeren : trente ans de haute couture, entre silhouettes sculpturales et volumes spectaculaires.",
+      "venue": "Musée des Arts décoratifs",
+      "address": "107 rue de Rivoli 75001 Paris",
+      "start": "2027-01-28T00:00:00.000Z",
+      "end": "2027-07-04T00:00:00.000Z",
+      "image": "https://madparis.fr/local/cache-gd2/81/9c89a99337c245a5939f750ab026ba.jpg?1785851706",
+      "price": "",
+      "free": false,
+      "url": "https://madparis.fr/Le-monde-de-Viktor-Rolf-30-ans-de-haute-couture"
+    },
+    {
+      "id": "ima-alhambra",
+      "title": "Les secrets de l’Alhambra",
+      "teaser": "Promenade immersive dans l’Alhambra nasride à son apogée, sous le sultan Muhammad V, entre décors, poèmes gravés et œuvres d’art.",
+      "venue": "Institut du monde arabe",
+      "address": "1 rue des Fossés-Saint-Bernard 75005 Paris",
+      "start": "2026-11-24T00:00:00.000Z",
+      "end": "2027-05-16T00:00:00.000Z",
+      "image": "https://www.imarabe.org/sites/default/files/styles/social/public/2026-11/visuel-simple-1920_1080.png?h=1857b47c",
+      "price": "",
+      "free": false,
+      "url": "https://www.imarabe.org/fr/agenda/expositions-musee/les-secrets-alhambra-nasride"
+    },
+    {
+      "id": "ima-vive-la-mariee",
+      "title": "Vive la mariée !",
+      "teaser": "Costumes et parures de mariage jamais montrés en France, mis en regard des créations de 27 artistes contemporains du Maghreb et de ses diasporas.",
+      "venue": "Institut du monde arabe",
+      "address": "1 rue des Fossés-Saint-Bernard 75005 Paris",
+      "start": "2026-09-29T00:00:00.000Z",
+      "end": "2027-02-28T00:00:00.000Z",
+      "image": "https://www.imarabe.org/sites/default/files/styles/social/public/2026-07/hourouk-rhaiem-nuptiae-neapolis-2026.jpg?h=1a3aa5c5",
+      "price": "",
+      "free": false,
+      "url": "https://www.imarabe.org/fr/agenda/expositions-musee/vive-mariee"
+    },
   {
    "id": "louvre-zurbaran",
    "title": "Zurbarán",
