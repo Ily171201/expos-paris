@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T00:38:13.773Z",
+ "updatedAt": "2026-12-21T06:54:31.326Z",
  "items": [
   {
    "id": "126918",
@@ -47,21 +47,6 @@
    "lng": 2.33152
   },
   {
-   "id": "126829",
-   "title": "PM GALLERY - « Les Monstres tendres »",
-   "teaser": "Du 5 novembre au 24 décembre 2026, PM GALLERY présente « Les Monstres tendres », une exposition collective réunissant Salvador Dalí, Max Ernst, Georges Spiro, Jean Marais, Niki de Saint Phalle, Catherine Gran et Ilya Fedotov-Fedorov. Entre surréalisme et création contemporaine, l’exposition explore la métamorphose, l’étrange et les frontières entre l’humain, l’animal et l’objet.",
-   "venue": "PM Gallery",
-   "address": "40, rue de seine 75006 Paris",
-   "start": "2026-11-06T12:00:00.000Z",
-   "end": "2026-12-24T19:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/10/29/huge-5f443e86e12e3c549479dd2c8aef7a4b.jpg",
-   "price": "",
-   "free": true,
-   "url": "https://www.paris.fr/evenements/pm-gallery-les-monstres-tendres-du-6-11-au-24-12-126829",
-   "lat": 48.85504,
-   "lng": 2.3367
-  },
-  {
    "id": "116280",
    "title": "Klodin Erb : première exposition personnelle en France",
    "teaser": "Explorant les émotions, les fantasmes et les grandes questions qui traversent nos existences, Klodin Erb présente sa première exposition personnelle en France. Nourrie par l’histoire de l’art, le théâtre, la mode ou la culture populaire, son oeuvre interroge nos désirs, nos inquiétudes et nos façons d’habiter le monde.",
@@ -75,6 +60,21 @@
    "url": "https://www.paris.fr/evenements/klodin-erb-premiere-exposition-personnelle-en-france-116280",
    "lat": 48.85827,
    "lng": 2.3597
+  },
+  {
+   "id": "126829",
+   "title": "PM GALLERY - « Les Monstres tendres »",
+   "teaser": "Du 5 novembre au 24 décembre 2026, PM GALLERY présente « Les Monstres tendres », une exposition collective réunissant Salvador Dalí, Max Ernst, Georges Spiro, Jean Marais, Niki de Saint Phalle, Catherine Gran et Ilya Fedotov-Fedorov. Entre surréalisme et création contemporaine, l’exposition explore la métamorphose, l’étrange et les frontières entre l’humain, l’animal et l’objet.",
+   "venue": "PM Gallery",
+   "address": "40, rue de seine 75006 Paris",
+   "start": "2026-11-06T12:00:00.000Z",
+   "end": "2026-12-24T19:00:00.000Z",
+   "image": "https://cdn.paris.fr/qfapv4/2026/10/29/huge-5f443e86e12e3c549479dd2c8aef7a4b.jpg",
+   "price": "",
+   "free": true,
+   "url": "https://www.paris.fr/evenements/pm-gallery-les-monstres-tendres-du-6-11-au-24-12-126829",
+   "lat": 48.85504,
+   "lng": 2.3367
   },
   {
    "id": "125776",
@@ -182,21 +182,6 @@
    "lng": 2.35484
   },
   {
-   "id": "115754",
-   "title": "Florian Krewer woven thin*",
-   "teaser": "Le Musée d’Art Moderne de Paris présente Florian Krewer : woven thin* , première exposition personnelle de l’artiste en France. Organisée suite au don de plusieurs œuvres de l'artiste au musée, cette exposition, au cœur du parcours des collections, se veut une plongée dans l'univers pictural de l'artiste allemand basé depuis 2020 à New York.",
-   "venue": "Musée d'Art Moderne de Paris",
-   "address": "11, avenue du Président Wilson 75016 Paris",
-   "start": "2026-06-19T11:00:00.000Z",
-   "end": "2027-01-03T18:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/07/06/huge-246841eaee0f1a5aa326b72ec9652f07.jpg",
-   "price": "",
-   "free": true,
-   "url": "https://www.paris.fr/evenements/florian-krewer-woven-thin-115754",
-   "lat": 48.86438,
-   "lng": 2.29353
-  },
-  {
    "id": "117737",
    "title": "Daniel Dezeuze",
    "teaser": "Le Musée d’Art Moderne de Paris entretient, par son histoire, un lien privilégié avec le groupe Supports/Surfaces, qu’il présenta pour la première fois sous cette appellation à l’ARC en 1970. Parmi ses fondateurs, Daniel Dezeuze (né en 1942) occupe une place déterminante.",
@@ -208,21 +193,6 @@
    "price": "",
    "free": true,
    "url": "https://www.paris.fr/evenements/daniel-dezeuze-117737",
-   "lat": 48.86438,
-   "lng": 2.29353
-  },
-  {
-   "id": "117740",
-   "title": "Jean-François Bauret",
-   "teaser": "Jean-François Bauret (1932-2014) est l’un des photographes français les plus connus de sa génération. Il est principalement passé à la postérité pour ses nus et son travail pour la publicité. Dans ses réponses à des commandes comme dans ses recherches personnelles, il met en œuvre des compositions dépouillées, montrant les corps de manière directe et jouant sur les contrastes du noir et blanc. Il est notamment l’auteur d’un nu masculin ainsi que de clichés de femmes enceintes jugés provocateurs à l'époque.",
-   "venue": "Musée d'Art Moderne de Paris",
-   "address": "11, avenue du Président Wilson 75016 Paris",
-   "start": "2026-07-21T11:00:00.000Z",
-   "end": "2027-01-03T18:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/08/18/huge-86785cce8237dfc519919332f05e79ff.png",
-   "price": "",
-   "free": true,
-   "url": "https://www.paris.fr/evenements/jean-francois-bauret-117740",
    "lat": 48.86438,
    "lng": 2.29353
   },
@@ -242,6 +212,36 @@
    "lng": 2.29353
   },
   {
+   "id": "115754",
+   "title": "Florian Krewer woven thin*",
+   "teaser": "Le Musée d’Art Moderne de Paris présente Florian Krewer : woven thin* , première exposition personnelle de l’artiste en France. Organisée suite au don de plusieurs œuvres de l'artiste au musée, cette exposition, au cœur du parcours des collections, se veut une plongée dans l'univers pictural de l'artiste allemand basé depuis 2020 à New York.",
+   "venue": "Musée d'Art Moderne de Paris",
+   "address": "11, avenue du Président Wilson 75016 Paris",
+   "start": "2026-06-19T11:00:00.000Z",
+   "end": "2027-01-03T18:00:00.000Z",
+   "image": "https://cdn.paris.fr/qfapv4/2026/07/06/huge-246841eaee0f1a5aa326b72ec9652f07.jpg",
+   "price": "",
+   "free": true,
+   "url": "https://www.paris.fr/evenements/florian-krewer-woven-thin-115754",
+   "lat": 48.86438,
+   "lng": 2.29353
+  },
+  {
+   "id": "117740",
+   "title": "Jean-François Bauret",
+   "teaser": "Jean-François Bauret (1932-2014) est l’un des photographes français les plus connus de sa génération. Il est principalement passé à la postérité pour ses nus et son travail pour la publicité. Dans ses réponses à des commandes comme dans ses recherches personnelles, il met en œuvre des compositions dépouillées, montrant les corps de manière directe et jouant sur les contrastes du noir et blanc. Il est notamment l’auteur d’un nu masculin ainsi que de clichés de femmes enceintes jugés provocateurs à l'époque.",
+   "venue": "Musée d'Art Moderne de Paris",
+   "address": "11, avenue du Président Wilson 75016 Paris",
+   "start": "2026-07-21T11:00:00.000Z",
+   "end": "2027-01-03T18:00:00.000Z",
+   "image": "https://cdn.paris.fr/qfapv4/2026/08/18/huge-86785cce8237dfc519919332f05e79ff.png",
+   "price": "",
+   "free": true,
+   "url": "https://www.paris.fr/evenements/jean-francois-bauret-117740",
+   "lat": 48.86438,
+   "lng": 2.29353
+  },
+  {
    "id": "117739",
    "title": "Mariella Simoni",
    "teaser": "La trajectoire artistique singulière de Mariella Simoni (née en 1948) revisite les articulations entre art conceptuel et abstraction, entre poésie et matière. Originaire de la région du lac de Garde en Italie, l’artiste étudie l’histoire de l’art à Parme, ainsi que la philosophie et la psychanalyse. Ses premières œuvres, au milieu des années 1970, affirment d’emblée son intérêt pour les développements organiques et le mouvement du vivant, en recourant à l’usage d’objets en déséquilibre, ou de plantes envahissant les espaces d’expositions.",
@@ -257,51 +257,6 @@
    "lng": 2.29353
   },
   {
-   "id": "107533",
-   "title": "Les grands âges",
-   "teaser": "Cette nouvelle exposition à découvrir au Musée de l’Homme est le fruit de la rencontre entre Samuel Pavard, biodémographe et spécialiste du vieillissement au Muséum, et Nikos Aliagas, artiste photographe.",
-   "venue": "Musée de l'Homme",
-   "address": "17, place du Trocadéro 75016 Paris",
-   "start": "2026-04-08T12:00:00.000Z",
-   "end": "2027-01-03T19:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/03/11/huge-94aba83d2f0fe787cd042701ec49e98d.png",
-   "price": "De 12 à 15 euros.",
-   "free": false,
-   "url": "https://www.paris.fr/evenements/les-grands-ages-107533",
-   "lat": 48.8626,
-   "lng": 2.2877
-  },
-  {
-   "id": "128732",
-   "title": "Benoit Marini. Turbulence / Empreintes invisibles",
-   "teaser": "Dans le cadre du programme dédié au dialogue entre l’architecture et l'art contemporain, la Cité de l’architecture et du patrimoine invite Benoit Marini au sein de la salle Montoire / Galerie des peintures murales. Il y présente deux oeuvres, Turbulence (2025) et Empreintes invisibles (2026).",
-   "venue": "Cité de l'architecture et du patrimoine",
-   "address": "1 , place du Trocadéro et du 11 Novembre 75016 Paris",
-   "start": "2026-10-16T12:00:00.000Z",
-   "end": "2027-01-03T19:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/12/03/huge-c451df91a622bd40881088fc445fbb63.jpg",
-   "price": "De 10 à 13 euros.",
-   "free": false,
-   "url": "https://www.paris.fr/evenements/benoit-marini-turbulence-empreintes-invisibles-128732",
-   "lat": 48.8629,
-   "lng": 2.28834
-  },
-  {
-   "id": "108233",
-   "title": "Patrimoines en résistance, de Tombouctou à Odessa",
-   "teaser": "L’exposition réunit un ensemble exceptionnel de documents graphiques, d'oeuvres d’art contemporain et de répliques numériques des sites perdus. À la manière d’un grand reportage, l’ensemble tisse un récit documenté, visuel et sensible, où se croisent les regards des acteurs et témoins, des architectes et des artistes.",
-   "venue": "Cité de l'architecture et du patrimoine",
-   "address": "1 , place du Trocadéro et du 11 Novembre 75016 Paris",
-   "start": "2026-05-20T12:00:00.000Z",
-   "end": "2027-01-03T19:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/03/18/huge-6d63cf82f75ca8c41bb9208a7d584ad9.png",
-   "price": "De 10 à 13 euros.",
-   "free": false,
-   "url": "https://www.paris.fr/evenements/patrimoines-en-resistance-de-tombouctou-a-odessa-108233",
-   "lat": 48.8629,
-   "lng": 2.28834
-  },
-  {
    "id": "117959",
    "title": "François Morellet, traits d'esprit",
    "teaser": "À l’occasion du centenaire de la naissance de François Morellet, la Cité de l’architecture et du patrimoine, en partenariat avec le Centre Pompidou et le CNAP, propose une exposition unique qui révèle comment l’artiste a transformé l’espace architectural en terrain de jeu pour l’art contemporain.",
@@ -313,36 +268,6 @@
    "price": "De 10 à 13 euros.",
    "free": false,
    "url": "https://www.paris.fr/evenements/francois-morellet-traits-d-esprit-117959",
-   "lat": 48.8629,
-   "lng": 2.28834
-  },
-  {
-   "id": "116992",
-   "title": "Hélène Fauquet - Vivresse",
-   "teaser": "Au dernier étage de la Fondation, Lafayette Anticipations présente Vivresse, la première exposition institutionnelle en France consacrée à l’artiste Hélène Fauquet.",
-   "venue": "Lafayette Anticipations",
-   "address": "9, rue du Plâtre 75004 Paris",
-   "start": "2026-10-21T12:00:00.000Z",
-   "end": "2027-01-03T19:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/08/18/huge-195adb5593126eddb27bee7cd9a19e1a.jpeg",
-   "price": "",
-   "free": true,
-   "url": "https://www.paris.fr/evenements/helene-fauquet-vivresse-116992",
-   "lat": 48.8592,
-   "lng": 2.35484
-  },
-  {
-   "id": "124908",
-   "title": "Kennedy Yanko. Ce qui nous rassemble",
-   "teaser": "Artiste américaine de renom, Kennedy Yanko présente un ensemble inédit d’œuvres en regard des moulages de la Cité.",
-   "venue": "Cité de l'architecture et du patrimoine",
-   "address": "1, place du Trocadéro et du 11 Novembre 75016 Paris",
-   "start": "2026-10-16T12:00:00.000Z",
-   "end": "2027-01-03T19:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/11/12/huge-db36fafb47c3d649e83d3f85d1e8c23c.jpg",
-   "price": "De 0 à 13 euros.",
-   "free": false,
-   "url": "https://www.paris.fr/evenements/kennedy-yanco-124908",
    "lat": 48.8629,
    "lng": 2.28834
   },
@@ -362,6 +287,81 @@
    "lng": 2.28834
   },
   {
+   "id": "124908",
+   "title": "Kennedy Yanko. Ce qui nous rassemble",
+   "teaser": "Artiste américaine de renom, Kennedy Yanko présente un ensemble inédit d’œuvres en regard des moulages de la Cité.",
+   "venue": "Cité de l'architecture et du patrimoine",
+   "address": "1, place du Trocadéro et du 11 Novembre 75016 Paris",
+   "start": "2026-10-16T12:00:00.000Z",
+   "end": "2027-01-03T19:00:00.000Z",
+   "image": "https://cdn.paris.fr/qfapv4/2026/11/12/huge-db36fafb47c3d649e83d3f85d1e8c23c.jpg",
+   "price": "De 0 à 13 euros.",
+   "free": false,
+   "url": "https://www.paris.fr/evenements/kennedy-yanco-124908",
+   "lat": 48.8629,
+   "lng": 2.28834
+  },
+  {
+   "id": "128732",
+   "title": "Benoit Marini. Turbulence / Empreintes invisibles",
+   "teaser": "Dans le cadre du programme dédié au dialogue entre l’architecture et l'art contemporain, la Cité de l’architecture et du patrimoine invite Benoit Marini au sein de la salle Montoire / Galerie des peintures murales. Il y présente deux oeuvres, Turbulence (2025) et Empreintes invisibles (2026).",
+   "venue": "Cité de l'architecture et du patrimoine",
+   "address": "1 , place du Trocadéro et du 11 Novembre 75016 Paris",
+   "start": "2026-10-16T12:00:00.000Z",
+   "end": "2027-01-03T19:00:00.000Z",
+   "image": "https://cdn.paris.fr/qfapv4/2026/12/03/huge-c451df91a622bd40881088fc445fbb63.jpg",
+   "price": "De 10 à 13 euros.",
+   "free": false,
+   "url": "https://www.paris.fr/evenements/benoit-marini-turbulence-empreintes-invisibles-128732",
+   "lat": 48.8629,
+   "lng": 2.28834
+  },
+  {
+   "id": "107533",
+   "title": "Les grands âges",
+   "teaser": "Cette nouvelle exposition à découvrir au Musée de l’Homme est le fruit de la rencontre entre Samuel Pavard, biodémographe et spécialiste du vieillissement au Muséum, et Nikos Aliagas, artiste photographe.",
+   "venue": "Musée de l'Homme",
+   "address": "17, place du Trocadéro 75016 Paris",
+   "start": "2026-04-08T12:00:00.000Z",
+   "end": "2027-01-03T19:00:00.000Z",
+   "image": "https://cdn.paris.fr/qfapv4/2026/03/11/huge-94aba83d2f0fe787cd042701ec49e98d.png",
+   "price": "De 12 à 15 euros.",
+   "free": false,
+   "url": "https://www.paris.fr/evenements/les-grands-ages-107533",
+   "lat": 48.8626,
+   "lng": 2.2877
+  },
+  {
+   "id": "116992",
+   "title": "Hélène Fauquet - Vivresse",
+   "teaser": "Au dernier étage de la Fondation, Lafayette Anticipations présente Vivresse, la première exposition institutionnelle en France consacrée à l’artiste Hélène Fauquet.",
+   "venue": "Lafayette Anticipations",
+   "address": "9, rue du Plâtre 75004 Paris",
+   "start": "2026-10-21T12:00:00.000Z",
+   "end": "2027-01-03T19:00:00.000Z",
+   "image": "https://cdn.paris.fr/qfapv4/2026/08/18/huge-195adb5593126eddb27bee7cd9a19e1a.jpeg",
+   "price": "",
+   "free": true,
+   "url": "https://www.paris.fr/evenements/helene-fauquet-vivresse-116992",
+   "lat": 48.8592,
+   "lng": 2.35484
+  },
+  {
+   "id": "108233",
+   "title": "Patrimoines en résistance, de Tombouctou à Odessa",
+   "teaser": "L’exposition réunit un ensemble exceptionnel de documents graphiques, d'oeuvres d’art contemporain et de répliques numériques des sites perdus. À la manière d’un grand reportage, l’ensemble tisse un récit documenté, visuel et sensible, où se croisent les regards des acteurs et témoins, des architectes et des artistes.",
+   "venue": "Cité de l'architecture et du patrimoine",
+   "address": "1 , place du Trocadéro et du 11 Novembre 75016 Paris",
+   "start": "2026-05-20T12:00:00.000Z",
+   "end": "2027-01-03T19:00:00.000Z",
+   "image": "https://cdn.paris.fr/qfapv4/2026/03/18/huge-6d63cf82f75ca8c41bb9208a7d584ad9.png",
+   "price": "De 10 à 13 euros.",
+   "free": false,
+   "url": "https://www.paris.fr/evenements/patrimoines-en-resistance-de-tombouctou-a-odessa-108233",
+   "lat": 48.8629,
+   "lng": 2.28834
+  },
+  {
    "id": "117997",
    "title": "Tenter l’art pour soigner - À l’hôpital psychiatrique de Blida-Joinville dans les années 1960",
    "teaser": "En 2021, le musée de l’Institut du monde arabe reçoit une généreuse donation : un ensemble d’archives, de céramiques peintes et de nombreuses planches dessinées à la gouache, exécutées à la fin des années 1960 au cours d’ateliers de socialthérapie menés à l’hôpital psychiatrique de Blida-Joinville (HPB), institution algérienne marquée par la figure emblématique de Frantz Fanon. Voici cette donation mise en lumière dans son contexte historique.",
@@ -377,21 +377,6 @@
    "lng": 2.35621
   },
   {
-   "id": "117973",
-   "title": "Portraits de famille",
-   "teaser": "La famille de Jean-Jacques Henner occupe une place essentielle dans son œuvre. Après la mort de son père, Georges Guillaume Henner, ses proches lui témoignent un soutien indéfectible et l’accompagnent tout au long de sa carrière.",
-   "venue": "Musée national Jean-Jacques Henner",
-   "address": "43, avenue de Villiers 75017 Paris",
-   "start": "2026-09-16T12:00:00.000Z",
-   "end": "2027-01-04T18:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/08/25/huge-9fc32438e931f3f78f804f38dfa2e7c6.jpg",
-   "price": "De 0 à 8 euros.",
-   "free": false,
-   "url": "https://www.paris.fr/evenements/portraits-de-famille-117973",
-   "lat": 48.88304,
-   "lng": 2.30771
-  },
-  {
    "id": "117962",
    "title": "Le savoir en trompe-l’œil. Corée, 18e-20e siècle",
    "teaser": "Une plongée fascinante à la découverte d'un art du trompe-l'oeil en Corée, entre bibliothèques savantes et mondes oniriques !",
@@ -405,6 +390,21 @@
    "url": "https://www.paris.fr/evenements/le-savoir-en-trompe-l-oeil-coree-18e-20e-siecle-117962",
    "lat": 48.86502,
    "lng": 2.2937
+  },
+  {
+   "id": "117973",
+   "title": "Portraits de famille",
+   "teaser": "La famille de Jean-Jacques Henner occupe une place essentielle dans son œuvre. Après la mort de son père, Georges Guillaume Henner, ses proches lui témoignent un soutien indéfectible et l’accompagnent tout au long de sa carrière.",
+   "venue": "Musée national Jean-Jacques Henner",
+   "address": "43, avenue de Villiers 75017 Paris",
+   "start": "2026-09-16T12:00:00.000Z",
+   "end": "2027-01-04T18:00:00.000Z",
+   "image": "https://cdn.paris.fr/qfapv4/2026/08/25/huge-9fc32438e931f3f78f804f38dfa2e7c6.jpg",
+   "price": "De 0 à 8 euros.",
+   "free": false,
+   "url": "https://www.paris.fr/evenements/portraits-de-famille-117973",
+   "lat": 48.88304,
+   "lng": 2.30771
   },
   {
    "id": "127133",
@@ -437,6 +437,21 @@
    "lng": 2.34073
   },
   {
+   "id": "102409",
+   "title": "Zeus, le cheval métallique au MuAM - L'installation",
+   "teaser": "Le Musée des Arts et Métiers accueille sur son parvis du 17 décembre 2025 au 10 janvier 2027 le cheval métallique Zeus, œuvre monumentale qui a marqué les esprits lors de la cérémonie d’ouverture des Jeux Olympiques et Paralympiques de Paris 2024.",
+   "venue": "Musée des arts et métiers",
+   "address": "60 rue Réaumur 75003 Paris",
+   "start": "2025-12-17T10:00:00.000Z",
+   "end": "2027-01-10T18:00:00.000Z",
+   "image": "https://cdn.paris.fr/qfapv4/2026/04/01/huge-41f16cd1bf72a6014355cafeb6827519.jpg",
+   "price": "",
+   "free": true,
+   "url": "https://www.paris.fr/evenements/zeus-le-cheval-metallique-au-muam-l-installation-102409",
+   "lat": 48.86571,
+   "lng": 2.35542
+  },
+  {
    "id": "127307",
    "title": "Marion Delarue. Pierre, plume, ciseaux !",
    "teaser": "Le musée des Arts décoratifs présente à l’automne 2026 les créations de Marion Delarue dans le cabinet des Dessins, Papiers peints et Photographies, fruits d’une résidence de l’artiste au musée.",
@@ -452,19 +467,19 @@
    "lng": 2.33332
   },
   {
-   "id": "102409",
-   "title": "Zeus, le cheval métallique au MuAM - L'installation",
-   "teaser": "Le Musée des Arts et Métiers accueille sur son parvis du 17 décembre 2025 au 10 janvier 2027 le cheval métallique Zeus, œuvre monumentale qui a marqué les esprits lors de la cérémonie d’ouverture des Jeux Olympiques et Paralympiques de Paris 2024.",
-   "venue": "Musée des arts et métiers",
-   "address": "60 rue Réaumur 75003 Paris",
-   "start": "2025-12-17T10:00:00.000Z",
-   "end": "2027-01-10T18:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/04/01/huge-41f16cd1bf72a6014355cafeb6827519.jpg",
+   "id": "124707",
+   "title": "Soleil et Lune. Andreas Eriksson en dialogue avec Ivan Aguéli",
+   "teaser": "L’Institut suédois consacre son exposition d’automne à Andreas Eriksson, figure majeure de la scène artistique contemporaine. Son œuvre méditative, aux tons terreux et végétaux, est mise en regard de celle d'Ivan Aguéli, artiste, penseur et grand voyageur disparu au début du siècle dernier.",
+   "venue": "Institut suédois",
+   "address": "11 rue Payenne 75003 Paris",
+   "start": "2026-10-20T13:00:00.000Z",
+   "end": "2027-01-10T19:00:00.000Z",
+   "image": "https://cdn.paris.fr/qfapv4/2026/09/23/huge-5e7ca4c4e43431d39087d35ec16517a1.jpg",
    "price": "",
    "free": true,
-   "url": "https://www.paris.fr/evenements/zeus-le-cheval-metallique-au-muam-l-installation-102409",
-   "lat": 48.86571,
-   "lng": 2.35542
+   "url": "https://www.paris.fr/evenements/exposition-soleil-et-lune-andreas-eriksson-en-dialogue-avec-ivan-agueli-124707",
+   "lat": 48.85811,
+   "lng": 2.3623
   },
   {
    "id": "116713",
@@ -482,19 +497,19 @@
    "lng": 2.3232
   },
   {
-   "id": "116800",
-   "title": "Soleil et Lune. Andreas Eriksson en dialogue avec Ivan Aguéli",
-   "teaser": "L’Institut suédois consacre son exposition d’automne à Andreas Eriksson (né en 1975), figure majeure de la scène artistique contemporaine. Son œuvre méditative, aux tons terreux et végétaux, est mise en regard de celle d'Ivan Aguéli (1869 – 1917), artiste, penseur et grand voyageur.",
-   "venue": "Institut suédois",
-   "address": "11, rue Payenne 75003 Paris",
-   "start": "2026-10-20T13:00:00.000Z",
+   "id": "117923",
+   "title": "Andy Warhol. La ligne et l’image",
+   "teaser": "Si le nom d’Andy Warhol évoque immédiatement les sérigraphies et les portraits de célébrités, son œuvre dessinée occupe une place essentielle dans sa pratique artistique. L’exposition « Andy Warhol. La ligne et l’image » révèle combien ce médium, loin d’être accessoire, accompagne l’ensemble de sa carrière.",
+   "venue": "Musée du Luxembourg",
+   "address": "19, rue de Vaugirard 75006 Paris",
+   "start": "2026-09-16T11:30:00.000Z",
    "end": "2027-01-10T19:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/07/21/huge-757686f419a37ae26c7ff42acf018c6a.jpg",
-   "price": "",
-   "free": true,
-   "url": "https://www.paris.fr/evenements/soleil-et-lune-andreas-eriksson-en-dialogue-avec-ivan-agueli-116800",
-   "lat": 48.85811,
-   "lng": 2.3623
+   "image": "https://cdn.paris.fr/qfapv4/2026/08/24/huge-98c9ec3092cdb000c3accd3543c4110a.jpg",
+   "price": "De 0 à 14 euros.",
+   "free": false,
+   "url": "https://www.paris.fr/evenements/andy-warhol-la-ligne-et-l-image-117923",
+   "lat": 48.84889,
+   "lng": 2.33407
   },
   {
    "id": "117724",
@@ -510,21 +525,6 @@
    "url": "https://www.paris.fr/evenements/le-monde-selon-penn-117724",
    "lat": 48.86295,
    "lng": 2.3424
-  },
-  {
-   "id": "117923",
-   "title": "Andy Warhol. La ligne et l’image",
-   "teaser": "Si le nom d’Andy Warhol évoque immédiatement les sérigraphies et les portraits de célébrités, son œuvre dessinée occupe une place essentielle dans sa pratique artistique. L’exposition « Andy Warhol. La ligne et l’image » révèle combien ce médium, loin d’être accessoire, accompagne l’ensemble de sa carrière.",
-   "venue": "Musée du Luxembourg",
-   "address": "19, rue de Vaugirard 75006 Paris",
-   "start": "2026-09-16T11:30:00.000Z",
-   "end": "2027-01-10T19:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/08/24/huge-98c9ec3092cdb000c3accd3543c4110a.jpg",
-   "price": "De 0 à 14 euros.",
-   "free": false,
-   "url": "https://www.paris.fr/evenements/andy-warhol-la-ligne-et-l-image-117923",
-   "lat": 48.84889,
-   "lng": 2.33407
   },
   {
    "id": "126874",
