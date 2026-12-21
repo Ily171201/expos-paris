@@ -1,66 +1,6 @@
 {
- "updatedAt": "2026-12-20T18:35:28.778Z",
+ "updatedAt": "2026-12-21T00:38:13.773Z",
  "items": [
-  {
-   "id": "128386",
-   "title": "La naissance des vagues",
-   "teaser": "L’installation des artistes Emilie Faïf et Nicolas André, fragment de poésie suspendu aux voûtes médiévales de la Conciergerie, invite à la contemplation.",
-   "venue": "La Conciergerie",
-   "address": "2 boulevard du Palais 75001 Paris",
-   "start": "2026-11-04T09:30:00.000Z",
-   "end": "2026-12-20T18:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/11/26/huge-1f48e40207bc237efd4e84514181cae6.jpg",
-   "price": "De 0 à 13 euros.",
-   "free": false,
-   "url": "https://www.paris.fr/evenements/la-naissance-des-vagues-128386",
-   "lat": 48.85568,
-   "lng": 2.34592
-  },
-  {
-   "id": "106878",
-   "title": "« Robert Capa. Photographe de guerre »",
-   "teaser": "Robert Capa a inventé un style : le photographe de guerre, l’œil rivé à l’objectif, le scoop toujours à l’esprit. Témoin engagé, son regard a marqué durablement l’histoire du photojournalisme et a façonné la figure nouvelle du photographe de guerre.",
-   "venue": "Musée de la Libération de Paris",
-   "address": "4 avenue du colonel Henri Rol-Tanguy 75014 Paris",
-   "start": "2026-02-18T10:00:00.000Z",
-   "end": "2026-12-20T18:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/02/25/huge-87d14b1e0a529862e07ef509b10a8780.jpg",
-   "price": "De 0 à 11 euros.",
-   "free": false,
-   "url": "https://www.paris.fr/evenements/robert-capa-photographe-de-guerre-106878",
-   "lat": 48.83401,
-   "lng": 2.33188
-  },
-  {
-   "id": "128862",
-   "title": "Expo de Noël, galerie paul*13 : 13 artistes et créateurs",
-   "teaser": "Peinture, céramique, bijoux, cartes pop-up, photo, papeterie, sérigraphie…",
-   "venue": "galerie paul*13",
-   "address": "13 rue La Condamine 75017 Paris",
-   "start": "2026-12-10T11:00:00.000Z",
-   "end": "2026-12-20T20:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/12/04/huge-f9a53bd01490a5834afd4621d0c20746.jpg",
-   "price": "Entrée libre. Vernissage le vendredi 11 décembre, de 18h à 21h, inscription conseillée.",
-   "free": true,
-   "url": "https://www.paris.fr/evenements/expo-de-noel-galerie-paul-13-13-artistes-et-createurs-128862",
-   "lat": 48.88748,
-   "lng": 2.32387
-  },
-  {
-   "id": "128917",
-   "title": "comme des singes",
-   "teaser": "évènement culturel et artistique, une centaine d'artistes venus de la belgique et de partout en france se réapproprient l'ancien musée Pierre Cardin au pied du centre Pompidou le 19 et 20 décembre.",
-   "venue": "galerie joseph",
-   "address": "5 rue st merri 75004 Paris",
-   "start": "2026-12-19T12:00:00.000Z",
-   "end": "2026-12-20T22:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/12/07/huge-a79c9b972f5041c8be326f692ea03822.jpg",
-   "price": "",
-   "free": false,
-   "url": "https://www.paris.fr/evenements/comme-des-singes-128917",
-   "lat": 48.85909,
-   "lng": 2.35337
-  },
   {
    "id": "126918",
    "title": "Un été sans fin — Exposition de Matthieu Bourgade",
@@ -377,21 +317,6 @@
    "lng": 2.28834
   },
   {
-   "id": "124908",
-   "title": "Kennedy Yanko. Ce qui nous rassemble",
-   "teaser": "Artiste américaine de renom, Kennedy Yanko présente un ensemble inédit d’œuvres en regard des moulages de la Cité.",
-   "venue": "Cité de l'architecture et du patrimoine",
-   "address": "1, place du Trocadéro et du 11 Novembre 75016 Paris",
-   "start": "2026-10-16T12:00:00.000Z",
-   "end": "2027-01-03T19:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/11/12/huge-db36fafb47c3d649e83d3f85d1e8c23c.jpg",
-   "price": "De 0 à 13 euros.",
-   "free": false,
-   "url": "https://www.paris.fr/evenements/kennedy-yanco-124908",
-   "lat": 48.8629,
-   "lng": 2.28834
-  },
-  {
    "id": "116992",
    "title": "Hélène Fauquet - Vivresse",
    "teaser": "Au dernier étage de la Fondation, Lafayette Anticipations présente Vivresse, la première exposition institutionnelle en France consacrée à l’artiste Hélène Fauquet.",
@@ -405,6 +330,21 @@
    "url": "https://www.paris.fr/evenements/helene-fauquet-vivresse-116992",
    "lat": 48.8592,
    "lng": 2.35484
+  },
+  {
+   "id": "124908",
+   "title": "Kennedy Yanko. Ce qui nous rassemble",
+   "teaser": "Artiste américaine de renom, Kennedy Yanko présente un ensemble inédit d’œuvres en regard des moulages de la Cité.",
+   "venue": "Cité de l'architecture et du patrimoine",
+   "address": "1, place du Trocadéro et du 11 Novembre 75016 Paris",
+   "start": "2026-10-16T12:00:00.000Z",
+   "end": "2027-01-03T19:00:00.000Z",
+   "image": "https://cdn.paris.fr/qfapv4/2026/11/12/huge-db36fafb47c3d649e83d3f85d1e8c23c.jpg",
+   "price": "De 0 à 13 euros.",
+   "free": false,
+   "url": "https://www.paris.fr/evenements/kennedy-yanco-124908",
+   "lat": 48.8629,
+   "lng": 2.28834
   },
   {
    "id": "124909",
@@ -810,6 +750,36 @@
    "url": "https://www.paris.fr/evenements/lucky-luke-icone-de-la-pop-culture-en-exposition-126429",
    "lat": 48.85702,
    "lng": 2.35285
+  },
+  {
+   "id": "127878",
+   "title": "Exposition solo « La gravité ascendante » : Xia JiQing",
+   "teaser": "LooLooLook Gallery présente « La gravité ascendante », la première exposition personnelle à Paris de l’artiste chinois Xia JiQing. Inscrite dans le projet curatorial indépendant 2026–2027 de la galerie, l’exposition réunit des œuvres où le charbon de bois, matière transformée par le feu, devient un élément de construction. Par ses reliefs, ses textures et ses formes géométriques, l’artiste explore les rapports entre densité, espace et équilibre. Entre surfaces sculptées, reliefs et formes géométriques, l’artiste repousse les limites de la peinture pour faire émerger un espace où la pesanteur semble contenir sa propre force d’élévation.",
+   "venue": "LooLooLook Gallery",
+   "address": "12 rue de la Sourdière 75001 Paris",
+   "start": "2026-12-03T11:00:00.000Z",
+   "end": "2027-01-23T19:00:00.000Z",
+   "image": "https://cdn.paris.fr/qfapv4/2026/11/19/huge-d343a11d8d09c183866400149d161e23.jpg",
+   "price": "",
+   "free": true,
+   "url": "https://www.paris.fr/evenements/exposition-solo-la-gravite-ascendante-xia-jiqing-127878",
+   "lat": 48.86565,
+   "lng": 2.33207
+  },
+  {
+   "id": "126867",
+   "title": "Jean Marquis, arpenteur du quotidien. Photographies 1951-1983",
+   "teaser": "La galerie Roger-Viollet explore pour la première fois le travail de Jean Marquis. Une sélection de 110 tirages contemporains proposés en édition limitée à 30 exemplaires.",
+   "venue": "Galerie Roger-Viollet",
+   "address": "6, rue de Seine 75006 Paris",
+   "start": "2026-10-08T12:00:00.000Z",
+   "end": "2027-01-23T19:00:00.000Z",
+   "image": "https://cdn.paris.fr/qfapv4/2026/10/30/huge-c44e50b7f99b7315957dfd707b4f0dcb.jpg",
+   "price": "",
+   "free": true,
+   "url": "https://www.paris.fr/evenements/jean-marquis-arpenteur-du-quotidien-photographies-1951-1983-126867",
+   "lat": 48.8572,
+   "lng": 2.33642
   },
   {
    "id": "louvre-zurbaran",
