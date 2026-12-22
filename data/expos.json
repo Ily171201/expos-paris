@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T00:30:01.629Z",
+ "updatedAt": "2026-12-22T06:40:52.827Z",
  "items": [
   {
    "id": "126918",
@@ -47,21 +47,6 @@
    "lng": 2.33152
   },
   {
-   "id": "116280",
-   "title": "Klodin Erb : première exposition personnelle en France",
-   "teaser": "Explorant les émotions, les fantasmes et les grandes questions qui traversent nos existences, Klodin Erb présente sa première exposition personnelle en France. Nourrie par l’histoire de l’art, le théâtre, la mode ou la culture populaire, son oeuvre interroge nos désirs, nos inquiétudes et nos façons d’habiter le monde.",
-   "venue": "Centre culturel suisse Paris",
-   "address": "32 rue des Francs-Bourgeois 75003 Paris",
-   "start": "2026-09-19T13:00:00.000Z",
-   "end": "2026-12-24T19:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/07/15/huge-41172293ff748f95b818c775a96a189b.jpg",
-   "price": "",
-   "free": true,
-   "url": "https://www.paris.fr/evenements/klodin-erb-premiere-exposition-personnelle-en-france-116280",
-   "lat": 48.85827,
-   "lng": 2.3597
-  },
-  {
    "id": "126829",
    "title": "PM GALLERY - « Les Monstres tendres »",
    "teaser": "Du 5 novembre au 24 décembre 2026, PM GALLERY présente « Les Monstres tendres », une exposition collective réunissant Salvador Dalí, Max Ernst, Georges Spiro, Jean Marais, Niki de Saint Phalle, Catherine Gran et Ilya Fedotov-Fedorov. Entre surréalisme et création contemporaine, l’exposition explore la métamorphose, l’étrange et les frontières entre l’humain, l’animal et l’objet.",
@@ -75,6 +60,21 @@
    "url": "https://www.paris.fr/evenements/pm-gallery-les-monstres-tendres-du-6-11-au-24-12-126829",
    "lat": 48.85504,
    "lng": 2.3367
+  },
+  {
+   "id": "116280",
+   "title": "Klodin Erb : première exposition personnelle en France",
+   "teaser": "Explorant les émotions, les fantasmes et les grandes questions qui traversent nos existences, Klodin Erb présente sa première exposition personnelle en France. Nourrie par l’histoire de l’art, le théâtre, la mode ou la culture populaire, son oeuvre interroge nos désirs, nos inquiétudes et nos façons d’habiter le monde.",
+   "venue": "Centre culturel suisse Paris",
+   "address": "32 rue des Francs-Bourgeois 75003 Paris",
+   "start": "2026-09-19T13:00:00.000Z",
+   "end": "2026-12-24T19:00:00.000Z",
+   "image": "https://cdn.paris.fr/qfapv4/2026/07/15/huge-41172293ff748f95b818c775a96a189b.jpg",
+   "price": "",
+   "free": true,
+   "url": "https://www.paris.fr/evenements/klodin-erb-premiere-exposition-personnelle-en-france-116280",
+   "lat": 48.85827,
+   "lng": 2.3597
   },
   {
    "id": "125776",
@@ -197,21 +197,6 @@
    "lng": 2.29353
   },
   {
-   "id": "117738",
-   "title": "Stéphane Bordarier",
-   "teaser": "Depuis le milieu des années 1980, Stéphane Bordarier (né en 1953) développe une œuvre s’inscrivant dans cette mouvance historique qui voit la peinture devenir son propre sujet. Singulière dans le paysage de l’art contemporain, sa pratique, attentive à ce qu’il nomme la « qualité de surface », repose sur un équilibre entre contraintes imposées et liberté du geste.",
-   "venue": "Musée d'Art Moderne de Paris",
-   "address": "11, avenue du Président Wilson 75016 Paris",
-   "start": "2026-07-21T11:00:00.000Z",
-   "end": "2027-01-03T18:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/08/18/huge-c72d69ce23b0a9471a8d38053fd6df57.jpg",
-   "price": "",
-   "free": true,
-   "url": "https://www.paris.fr/evenements/stephane-bordarier-117738",
-   "lat": 48.86438,
-   "lng": 2.29353
-  },
-  {
    "id": "115754",
    "title": "Florian Krewer woven thin*",
    "teaser": "Le Musée d’Art Moderne de Paris présente Florian Krewer : woven thin* , première exposition personnelle de l’artiste en France. Organisée suite au don de plusieurs œuvres de l'artiste au musée, cette exposition, au cœur du parcours des collections, se veut une plongée dans l'univers pictural de l'artiste allemand basé depuis 2020 à New York.",
@@ -227,17 +212,17 @@
    "lng": 2.29353
   },
   {
-   "id": "117740",
-   "title": "Jean-François Bauret",
-   "teaser": "Jean-François Bauret (1932-2014) est l’un des photographes français les plus connus de sa génération. Il est principalement passé à la postérité pour ses nus et son travail pour la publicité. Dans ses réponses à des commandes comme dans ses recherches personnelles, il met en œuvre des compositions dépouillées, montrant les corps de manière directe et jouant sur les contrastes du noir et blanc. Il est notamment l’auteur d’un nu masculin ainsi que de clichés de femmes enceintes jugés provocateurs à l'époque.",
+   "id": "117738",
+   "title": "Stéphane Bordarier",
+   "teaser": "Depuis le milieu des années 1980, Stéphane Bordarier (né en 1953) développe une œuvre s’inscrivant dans cette mouvance historique qui voit la peinture devenir son propre sujet. Singulière dans le paysage de l’art contemporain, sa pratique, attentive à ce qu’il nomme la « qualité de surface », repose sur un équilibre entre contraintes imposées et liberté du geste.",
    "venue": "Musée d'Art Moderne de Paris",
    "address": "11, avenue du Président Wilson 75016 Paris",
    "start": "2026-07-21T11:00:00.000Z",
    "end": "2027-01-03T18:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/08/18/huge-86785cce8237dfc519919332f05e79ff.png",
+   "image": "https://cdn.paris.fr/qfapv4/2026/08/18/huge-c72d69ce23b0a9471a8d38053fd6df57.jpg",
    "price": "",
    "free": true,
-   "url": "https://www.paris.fr/evenements/jean-francois-bauret-117740",
+   "url": "https://www.paris.fr/evenements/stephane-bordarier-117738",
    "lat": 48.86438,
    "lng": 2.29353
   },
@@ -257,6 +242,21 @@
    "lng": 2.29353
   },
   {
+   "id": "117740",
+   "title": "Jean-François Bauret",
+   "teaser": "Jean-François Bauret (1932-2014) est l’un des photographes français les plus connus de sa génération. Il est principalement passé à la postérité pour ses nus et son travail pour la publicité. Dans ses réponses à des commandes comme dans ses recherches personnelles, il met en œuvre des compositions dépouillées, montrant les corps de manière directe et jouant sur les contrastes du noir et blanc. Il est notamment l’auteur d’un nu masculin ainsi que de clichés de femmes enceintes jugés provocateurs à l'époque.",
+   "venue": "Musée d'Art Moderne de Paris",
+   "address": "11, avenue du Président Wilson 75016 Paris",
+   "start": "2026-07-21T11:00:00.000Z",
+   "end": "2027-01-03T18:00:00.000Z",
+   "image": "https://cdn.paris.fr/qfapv4/2026/08/18/huge-86785cce8237dfc519919332f05e79ff.png",
+   "price": "",
+   "free": true,
+   "url": "https://www.paris.fr/evenements/jean-francois-bauret-117740",
+   "lat": 48.86438,
+   "lng": 2.29353
+  },
+  {
    "id": "117959",
    "title": "François Morellet, traits d'esprit",
    "teaser": "À l’occasion du centenaire de la naissance de François Morellet, la Cité de l’architecture et du patrimoine, en partenariat avec le Centre Pompidou et le CNAP, propose une exposition unique qui révèle comment l’artiste a transformé l’espace architectural en terrain de jeu pour l’art contemporain.",
@@ -270,6 +270,36 @@
    "url": "https://www.paris.fr/evenements/francois-morellet-traits-d-esprit-117959",
    "lat": 48.8629,
    "lng": 2.28834
+  },
+  {
+   "id": "116992",
+   "title": "Hélène Fauquet - Vivresse",
+   "teaser": "Au dernier étage de la Fondation, Lafayette Anticipations présente Vivresse, la première exposition institutionnelle en France consacrée à l’artiste Hélène Fauquet.",
+   "venue": "Lafayette Anticipations",
+   "address": "9, rue du Plâtre 75004 Paris",
+   "start": "2026-10-21T12:00:00.000Z",
+   "end": "2027-01-03T19:00:00.000Z",
+   "image": "https://cdn.paris.fr/qfapv4/2026/08/18/huge-195adb5593126eddb27bee7cd9a19e1a.jpeg",
+   "price": "",
+   "free": true,
+   "url": "https://www.paris.fr/evenements/helene-fauquet-vivresse-116992",
+   "lat": 48.8592,
+   "lng": 2.35484
+  },
+  {
+   "id": "107533",
+   "title": "Les grands âges",
+   "teaser": "Cette nouvelle exposition à découvrir au Musée de l’Homme est le fruit de la rencontre entre Samuel Pavard, biodémographe et spécialiste du vieillissement au Muséum, et Nikos Aliagas, artiste photographe.",
+   "venue": "Musée de l'Homme",
+   "address": "17, place du Trocadéro 75016 Paris",
+   "start": "2026-04-08T12:00:00.000Z",
+   "end": "2027-01-03T19:00:00.000Z",
+   "image": "https://cdn.paris.fr/qfapv4/2026/03/11/huge-94aba83d2f0fe787cd042701ec49e98d.png",
+   "price": "De 12 à 15 euros.",
+   "free": false,
+   "url": "https://www.paris.fr/evenements/les-grands-ages-107533",
+   "lat": 48.8626,
+   "lng": 2.2877
   },
   {
    "id": "124909",
@@ -315,36 +345,6 @@
    "url": "https://www.paris.fr/evenements/benoit-marini-turbulence-empreintes-invisibles-128732",
    "lat": 48.8629,
    "lng": 2.28834
-  },
-  {
-   "id": "107533",
-   "title": "Les grands âges",
-   "teaser": "Cette nouvelle exposition à découvrir au Musée de l’Homme est le fruit de la rencontre entre Samuel Pavard, biodémographe et spécialiste du vieillissement au Muséum, et Nikos Aliagas, artiste photographe.",
-   "venue": "Musée de l'Homme",
-   "address": "17, place du Trocadéro 75016 Paris",
-   "start": "2026-04-08T12:00:00.000Z",
-   "end": "2027-01-03T19:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/03/11/huge-94aba83d2f0fe787cd042701ec49e98d.png",
-   "price": "De 12 à 15 euros.",
-   "free": false,
-   "url": "https://www.paris.fr/evenements/les-grands-ages-107533",
-   "lat": 48.8626,
-   "lng": 2.2877
-  },
-  {
-   "id": "116992",
-   "title": "Hélène Fauquet - Vivresse",
-   "teaser": "Au dernier étage de la Fondation, Lafayette Anticipations présente Vivresse, la première exposition institutionnelle en France consacrée à l’artiste Hélène Fauquet.",
-   "venue": "Lafayette Anticipations",
-   "address": "9, rue du Plâtre 75004 Paris",
-   "start": "2026-10-21T12:00:00.000Z",
-   "end": "2027-01-03T19:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/08/18/huge-195adb5593126eddb27bee7cd9a19e1a.jpeg",
-   "price": "",
-   "free": true,
-   "url": "https://www.paris.fr/evenements/helene-fauquet-vivresse-116992",
-   "lat": 48.8592,
-   "lng": 2.35484
   },
   {
    "id": "108233",
@@ -437,21 +437,6 @@
    "lng": 2.34073
   },
   {
-   "id": "102409",
-   "title": "Zeus, le cheval métallique au MuAM - L'installation",
-   "teaser": "Le Musée des Arts et Métiers accueille sur son parvis du 17 décembre 2025 au 10 janvier 2027 le cheval métallique Zeus, œuvre monumentale qui a marqué les esprits lors de la cérémonie d’ouverture des Jeux Olympiques et Paralympiques de Paris 2024.",
-   "venue": "Musée des arts et métiers",
-   "address": "60 rue Réaumur 75003 Paris",
-   "start": "2025-12-17T10:00:00.000Z",
-   "end": "2027-01-10T18:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/04/01/huge-41f16cd1bf72a6014355cafeb6827519.jpg",
-   "price": "",
-   "free": true,
-   "url": "https://www.paris.fr/evenements/zeus-le-cheval-metallique-au-muam-l-installation-102409",
-   "lat": 48.86571,
-   "lng": 2.35542
-  },
-  {
    "id": "127307",
    "title": "Marion Delarue. Pierre, plume, ciseaux !",
    "teaser": "Le musée des Arts décoratifs présente à l’automne 2026 les créations de Marion Delarue dans le cabinet des Dessins, Papiers peints et Photographies, fruits d’une résidence de l’artiste au musée.",
@@ -467,49 +452,19 @@
    "lng": 2.33332
   },
   {
-   "id": "124707",
-   "title": "Soleil et Lune. Andreas Eriksson en dialogue avec Ivan Aguéli",
-   "teaser": "L’Institut suédois consacre son exposition d’automne à Andreas Eriksson, figure majeure de la scène artistique contemporaine. Son œuvre méditative, aux tons terreux et végétaux, est mise en regard de celle d'Ivan Aguéli, artiste, penseur et grand voyageur disparu au début du siècle dernier.",
-   "venue": "Institut suédois",
-   "address": "11 rue Payenne 75003 Paris",
-   "start": "2026-10-20T13:00:00.000Z",
-   "end": "2027-01-10T19:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/09/23/huge-5e7ca4c4e43431d39087d35ec16517a1.jpg",
+   "id": "102409",
+   "title": "Zeus, le cheval métallique au MuAM - L'installation",
+   "teaser": "Le Musée des Arts et Métiers accueille sur son parvis du 17 décembre 2025 au 10 janvier 2027 le cheval métallique Zeus, œuvre monumentale qui a marqué les esprits lors de la cérémonie d’ouverture des Jeux Olympiques et Paralympiques de Paris 2024.",
+   "venue": "Musée des arts et métiers",
+   "address": "60 rue Réaumur 75003 Paris",
+   "start": "2025-12-17T10:00:00.000Z",
+   "end": "2027-01-10T18:00:00.000Z",
+   "image": "https://cdn.paris.fr/qfapv4/2026/04/01/huge-41f16cd1bf72a6014355cafeb6827519.jpg",
    "price": "",
    "free": true,
-   "url": "https://www.paris.fr/evenements/exposition-soleil-et-lune-andreas-eriksson-en-dialogue-avec-ivan-agueli-124707",
-   "lat": 48.85811,
-   "lng": 2.3623
-  },
-  {
-   "id": "116713",
-   "title": "Stan Douglas. Parallax",
-   "teaser": "Depuis la fin des années 1980, Stan Douglas développe une œuvre ambitieuse qui interroge la manière dont l’histoire se construit, se représente et se transmet. À travers des dispositifs narratifs complexes, il met en lumière les mécanismes par lesquels les images façonnent notre perception du réel et révèlent les tensions sociales, politiques et culturelles propres à chaque époque.",
-   "venue": "Jeu de Paume",
-   "address": "1, place de la Concorde 75001 Paris",
-   "start": "2026-10-20T12:00:00.000Z",
-   "end": "2027-01-10T19:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/07/20/huge-ed62c58fbbd75241e247eb4753d2bce7.jpg",
-   "price": "De 0 à 14 euros.",
-   "free": false,
-   "url": "https://www.paris.fr/evenements/stan-douglas-parallax-116713",
-   "lat": 48.86599,
-   "lng": 2.3232
-  },
-  {
-   "id": "117923",
-   "title": "Andy Warhol. La ligne et l’image",
-   "teaser": "Si le nom d’Andy Warhol évoque immédiatement les sérigraphies et les portraits de célébrités, son œuvre dessinée occupe une place essentielle dans sa pratique artistique. L’exposition « Andy Warhol. La ligne et l’image » révèle combien ce médium, loin d’être accessoire, accompagne l’ensemble de sa carrière.",
-   "venue": "Musée du Luxembourg",
-   "address": "19, rue de Vaugirard 75006 Paris",
-   "start": "2026-09-16T11:30:00.000Z",
-   "end": "2027-01-10T19:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/08/24/huge-98c9ec3092cdb000c3accd3543c4110a.jpg",
-   "price": "De 0 à 14 euros.",
-   "free": false,
-   "url": "https://www.paris.fr/evenements/andy-warhol-la-ligne-et-l-image-117923",
-   "lat": 48.84889,
-   "lng": 2.33407
+   "url": "https://www.paris.fr/evenements/zeus-le-cheval-metallique-au-muam-l-installation-102409",
+   "lat": 48.86571,
+   "lng": 2.35542
   },
   {
    "id": "117724",
@@ -527,6 +482,36 @@
    "lng": 2.3424
   },
   {
+   "id": "116800",
+   "title": "Soleil et Lune. Andreas Eriksson en dialogue avec Ivan Aguéli",
+   "teaser": "L’Institut suédois consacre son exposition d’automne à Andreas Eriksson (né en 1975), figure majeure de la scène artistique contemporaine. Son œuvre méditative, aux tons terreux et végétaux, est mise en regard de celle d'Ivan Aguéli (1869 – 1917), artiste, penseur et grand voyageur.",
+   "venue": "Institut suédois",
+   "address": "11, rue Payenne 75003 Paris",
+   "start": "2026-10-20T13:00:00.000Z",
+   "end": "2027-01-10T19:00:00.000Z",
+   "image": "https://cdn.paris.fr/qfapv4/2026/07/21/huge-757686f419a37ae26c7ff42acf018c6a.jpg",
+   "price": "",
+   "free": true,
+   "url": "https://www.paris.fr/evenements/soleil-et-lune-andreas-eriksson-en-dialogue-avec-ivan-agueli-116800",
+   "lat": 48.85811,
+   "lng": 2.3623
+  },
+  {
+   "id": "117923",
+   "title": "Andy Warhol. La ligne et l’image",
+   "teaser": "Si le nom d’Andy Warhol évoque immédiatement les sérigraphies et les portraits de célébrités, son œuvre dessinée occupe une place essentielle dans sa pratique artistique. L’exposition « Andy Warhol. La ligne et l’image » révèle combien ce médium, loin d’être accessoire, accompagne l’ensemble de sa carrière.",
+   "venue": "Musée du Luxembourg",
+   "address": "19, rue de Vaugirard 75006 Paris",
+   "start": "2026-09-16T11:30:00.000Z",
+   "end": "2027-01-10T19:00:00.000Z",
+   "image": "https://cdn.paris.fr/qfapv4/2026/08/24/huge-98c9ec3092cdb000c3accd3543c4110a.jpg",
+   "price": "De 0 à 14 euros.",
+   "free": false,
+   "url": "https://www.paris.fr/evenements/andy-warhol-la-ligne-et-l-image-117923",
+   "lat": 48.84889,
+   "lng": 2.33407
+  },
+  {
    "id": "126874",
    "title": "Gerard Malanga",
    "teaser": "Figure emblématique de la Factory d’Andy Warhol, Gerard Malanga fut l’un des témoins privilégiés de la scène artistique new-yorkaise des années 1960/1970, dont il a photographié les figures, les rencontres et les moments de vie. Photographe, poète et cinéaste, il en fut à la fois un acteur et un observateur attentif. À travers une sélection de photographies, la Galerie du Jour agnès b. revient sur cette époque où artistes, musiciens, écrivains, cinéastes, danseurs et poètes se côtoyaient dans une effervescence créative et une liberté qui continuent, aujourd’hui encore, à nous fasciner.",
@@ -540,6 +525,21 @@
    "url": "https://www.paris.fr/evenements/gerard-malanga-126874",
    "lat": 48.83131,
    "lng": 2.37504
+  },
+  {
+   "id": "116713",
+   "title": "Stan Douglas. Parallax",
+   "teaser": "Depuis la fin des années 1980, Stan Douglas développe une œuvre ambitieuse qui interroge la manière dont l’histoire se construit, se représente et se transmet. À travers des dispositifs narratifs complexes, il met en lumière les mécanismes par lesquels les images façonnent notre perception du réel et révèlent les tensions sociales, politiques et culturelles propres à chaque époque.",
+   "venue": "Jeu de Paume",
+   "address": "1, place de la Concorde 75001 Paris",
+   "start": "2026-10-20T12:00:00.000Z",
+   "end": "2027-01-10T19:00:00.000Z",
+   "image": "https://cdn.paris.fr/qfapv4/2026/07/20/huge-ed62c58fbbd75241e247eb4753d2bce7.jpg",
+   "price": "De 0 à 14 euros.",
+   "free": false,
+   "url": "https://www.paris.fr/evenements/stan-douglas-parallax-116713",
+   "lat": 48.86599,
+   "lng": 2.3232
   },
   {
    "id": "114430",
@@ -587,21 +587,6 @@
    "lng": 2.36593
   },
   {
-   "id": "127126",
-   "title": "Yves Marchand & Romain Meffre. Les Ruines de Détroit, 20 ans après",
-   "teaser": "Vingt ans après leur première rencontre avec Détroit, Yves Marchand et Romain Meffre reviennent là où tout a commencé. Cette fois, la question n’est plus de savoir ce que cet ancien bastion industriel a perdu, mais de regarder ce qu’il est devenu. Pour accompagner la sortie de leur nouveau livre chez Albin Michel, la galerie Polka revient sur ce travail qui a marqué le début de leur aventure photographique.",
-   "venue": "Polka Galerie",
-   "address": "Cour de Venise - 12, rue Saint-Gilles 75003 Paris",
-   "start": "2026-11-12T11:00:00.000Z",
-   "end": "2027-01-16T19:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/11/05/huge-adad01a21d3d0550c8a60645aab7dd76.jpg",
-   "price": "",
-   "free": true,
-   "url": "https://www.paris.fr/evenements/yves-marchand-romain-meffre-les-ruines-de-detroit-20-ans-apres-127126",
-   "lat": 48.85787,
-   "lng": 2.36664
-  },
-  {
    "id": "126887",
    "title": "Steve McCurry. Immersion",
    "teaser": "Après Joel Meyerowitz, Polka consacre la deuxième édition d’Immersion à Steve McCurry. À la croisée de l’exposition photographique et du film, ce projet original invite à entrer dans l’univers d’un photographe pour mieux comprendre son œuvre. Car derrière les images qui ont fait le tour du monde se dessinent un regard, une méthode, une exigence. Et une certaine idée de la photographie.",
@@ -613,6 +598,21 @@
    "price": "",
    "free": true,
    "url": "https://www.paris.fr/evenements/steve-mccurry-immersion-126887",
+   "lat": 48.85787,
+   "lng": 2.36664
+  },
+  {
+   "id": "127126",
+   "title": "Yves Marchand & Romain Meffre. Les Ruines de Détroit, 20 ans après",
+   "teaser": "Vingt ans après leur première rencontre avec Détroit, Yves Marchand et Romain Meffre reviennent là où tout a commencé. Cette fois, la question n’est plus de savoir ce que cet ancien bastion industriel a perdu, mais de regarder ce qu’il est devenu. Pour accompagner la sortie de leur nouveau livre chez Albin Michel, la galerie Polka revient sur ce travail qui a marqué le début de leur aventure photographique.",
+   "venue": "Polka Galerie",
+   "address": "Cour de Venise - 12, rue Saint-Gilles 75003 Paris",
+   "start": "2026-11-12T11:00:00.000Z",
+   "end": "2027-01-16T19:00:00.000Z",
+   "image": "https://cdn.paris.fr/qfapv4/2026/11/05/huge-adad01a21d3d0550c8a60645aab7dd76.jpg",
+   "price": "",
+   "free": true,
+   "url": "https://www.paris.fr/evenements/yves-marchand-romain-meffre-les-ruines-de-detroit-20-ans-apres-127126",
    "lat": 48.85787,
    "lng": 2.36664
   },
@@ -707,21 +707,6 @@
    "lng": 2.35924
   },
   {
-   "id": "116729",
-   "title": "Remember Me",
-   "teaser": "Alors que l’invention de la photographie célèbre son bicentenaire, Pinault Collection présente une grande exposition collective réunissant environ 700 œuvres de plus de 70 artistes à la Bourse de Commerce.",
-   "venue": "Bourse de Commerce — Pinault Collection",
-   "address": "2, rue de Viarmes 75001 Paris",
-   "start": "2026-10-07T12:00:00.000Z",
-   "end": "2027-01-18T19:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/07/21/huge-37b87aa5d5c923ef174a56f2f563a11d.png",
-   "price": "De 0 à 15 euros.",
-   "free": false,
-   "url": "https://www.paris.fr/evenements/remember-me-116729",
-   "lat": 48.86295,
-   "lng": 2.3424
-  },
-  {
    "id": "117964",
    "title": "Open Space #19 Mohammad Alfaraj",
    "teaser": "Dans le cadre de son programme Open Space, la Fondation Louis Vuitton invite l’artiste Saoudien Mohammad Alfaraj (1993, Arabie Saoudite) à concevoir une œuvre in situ en en galerie 8, à l’occasion de sa première exposition personnelle dans une institution française.",
@@ -735,6 +720,21 @@
    "url": "https://www.paris.fr/evenements/open-space-19-mohammad-alfaraj-117964",
    "lat": 48.8766,
    "lng": 2.2634
+  },
+  {
+   "id": "116729",
+   "title": "Remember Me",
+   "teaser": "Alors que l’invention de la photographie célèbre son bicentenaire, Pinault Collection présente une grande exposition collective réunissant environ 700 œuvres de plus de 70 artistes à la Bourse de Commerce.",
+   "venue": "Bourse de Commerce — Pinault Collection",
+   "address": "2, rue de Viarmes 75001 Paris",
+   "start": "2026-10-07T12:00:00.000Z",
+   "end": "2027-01-18T19:00:00.000Z",
+   "image": "https://cdn.paris.fr/qfapv4/2026/07/21/huge-37b87aa5d5c923ef174a56f2f563a11d.png",
+   "price": "De 0 à 15 euros.",
+   "free": false,
+   "url": "https://www.paris.fr/evenements/remember-me-116729",
+   "lat": 48.86295,
+   "lng": 2.3424
   },
   {
    "id": "126429",
