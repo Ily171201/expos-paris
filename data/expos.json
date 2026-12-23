@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T00:28:04.686Z",
+ "updatedAt": "2026-12-23T06:40:48.728Z",
  "items": [
   {
    "id": "126918",
@@ -182,32 +182,17 @@
    "lng": 2.35484
   },
   {
-   "id": "117737",
-   "title": "Daniel Dezeuze",
-   "teaser": "Le Musée d’Art Moderne de Paris entretient, par son histoire, un lien privilégié avec le groupe Supports/Surfaces, qu’il présenta pour la première fois sous cette appellation à l’ARC en 1970. Parmi ses fondateurs, Daniel Dezeuze (né en 1942) occupe une place déterminante.",
+   "id": "117740",
+   "title": "Jean-François Bauret",
+   "teaser": "Jean-François Bauret (1932-2014) est l’un des photographes français les plus connus de sa génération. Il est principalement passé à la postérité pour ses nus et son travail pour la publicité. Dans ses réponses à des commandes comme dans ses recherches personnelles, il met en œuvre des compositions dépouillées, montrant les corps de manière directe et jouant sur les contrastes du noir et blanc. Il est notamment l’auteur d’un nu masculin ainsi que de clichés de femmes enceintes jugés provocateurs à l'époque.",
    "venue": "Musée d'Art Moderne de Paris",
    "address": "11, avenue du Président Wilson 75016 Paris",
    "start": "2026-07-21T11:00:00.000Z",
    "end": "2027-01-03T18:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/08/18/huge-cc0fa1b557cedbfc59085cc8fc40f390.png",
+   "image": "https://cdn.paris.fr/qfapv4/2026/08/18/huge-86785cce8237dfc519919332f05e79ff.png",
    "price": "",
    "free": true,
-   "url": "https://www.paris.fr/evenements/daniel-dezeuze-117737",
-   "lat": 48.86438,
-   "lng": 2.29353
-  },
-  {
-   "id": "115754",
-   "title": "Florian Krewer woven thin*",
-   "teaser": "Le Musée d’Art Moderne de Paris présente Florian Krewer : woven thin* , première exposition personnelle de l’artiste en France. Organisée suite au don de plusieurs œuvres de l'artiste au musée, cette exposition, au cœur du parcours des collections, se veut une plongée dans l'univers pictural de l'artiste allemand basé depuis 2020 à New York.",
-   "venue": "Musée d'Art Moderne de Paris",
-   "address": "11, avenue du Président Wilson 75016 Paris",
-   "start": "2026-06-19T11:00:00.000Z",
-   "end": "2027-01-03T18:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/07/06/huge-246841eaee0f1a5aa326b72ec9652f07.jpg",
-   "price": "",
-   "free": true,
-   "url": "https://www.paris.fr/evenements/florian-krewer-woven-thin-115754",
+   "url": "https://www.paris.fr/evenements/jean-francois-bauret-117740",
    "lat": 48.86438,
    "lng": 2.29353
   },
@@ -227,6 +212,21 @@
    "lng": 2.29353
   },
   {
+   "id": "117737",
+   "title": "Daniel Dezeuze",
+   "teaser": "Le Musée d’Art Moderne de Paris entretient, par son histoire, un lien privilégié avec le groupe Supports/Surfaces, qu’il présenta pour la première fois sous cette appellation à l’ARC en 1970. Parmi ses fondateurs, Daniel Dezeuze (né en 1942) occupe une place déterminante.",
+   "venue": "Musée d'Art Moderne de Paris",
+   "address": "11, avenue du Président Wilson 75016 Paris",
+   "start": "2026-07-21T11:00:00.000Z",
+   "end": "2027-01-03T18:00:00.000Z",
+   "image": "https://cdn.paris.fr/qfapv4/2026/08/18/huge-cc0fa1b557cedbfc59085cc8fc40f390.png",
+   "price": "",
+   "free": true,
+   "url": "https://www.paris.fr/evenements/daniel-dezeuze-117737",
+   "lat": 48.86438,
+   "lng": 2.29353
+  },
+  {
    "id": "117739",
    "title": "Mariella Simoni",
    "teaser": "La trajectoire artistique singulière de Mariella Simoni (née en 1948) revisite les articulations entre art conceptuel et abstraction, entre poésie et matière. Originaire de la région du lac de Garde en Italie, l’artiste étudie l’histoire de l’art à Parme, ainsi que la philosophie et la psychanalyse. Ses premières œuvres, au milieu des années 1970, affirment d’emblée son intérêt pour les développements organiques et le mouvement du vivant, en recourant à l’usage d’objets en déséquilibre, ou de plantes envahissant les espaces d’expositions.",
@@ -242,32 +242,32 @@
    "lng": 2.29353
   },
   {
-   "id": "117740",
-   "title": "Jean-François Bauret",
-   "teaser": "Jean-François Bauret (1932-2014) est l’un des photographes français les plus connus de sa génération. Il est principalement passé à la postérité pour ses nus et son travail pour la publicité. Dans ses réponses à des commandes comme dans ses recherches personnelles, il met en œuvre des compositions dépouillées, montrant les corps de manière directe et jouant sur les contrastes du noir et blanc. Il est notamment l’auteur d’un nu masculin ainsi que de clichés de femmes enceintes jugés provocateurs à l'époque.",
+   "id": "115754",
+   "title": "Florian Krewer woven thin*",
+   "teaser": "Le Musée d’Art Moderne de Paris présente Florian Krewer : woven thin* , première exposition personnelle de l’artiste en France. Organisée suite au don de plusieurs œuvres de l'artiste au musée, cette exposition, au cœur du parcours des collections, se veut une plongée dans l'univers pictural de l'artiste allemand basé depuis 2020 à New York.",
    "venue": "Musée d'Art Moderne de Paris",
    "address": "11, avenue du Président Wilson 75016 Paris",
-   "start": "2026-07-21T11:00:00.000Z",
+   "start": "2026-06-19T11:00:00.000Z",
    "end": "2027-01-03T18:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/08/18/huge-86785cce8237dfc519919332f05e79ff.png",
+   "image": "https://cdn.paris.fr/qfapv4/2026/07/06/huge-246841eaee0f1a5aa326b72ec9652f07.jpg",
    "price": "",
    "free": true,
-   "url": "https://www.paris.fr/evenements/jean-francois-bauret-117740",
+   "url": "https://www.paris.fr/evenements/florian-krewer-woven-thin-115754",
    "lat": 48.86438,
    "lng": 2.29353
   },
   {
-   "id": "117959",
-   "title": "François Morellet, traits d'esprit",
-   "teaser": "À l’occasion du centenaire de la naissance de François Morellet, la Cité de l’architecture et du patrimoine, en partenariat avec le Centre Pompidou et le CNAP, propose une exposition unique qui révèle comment l’artiste a transformé l’espace architectural en terrain de jeu pour l’art contemporain.",
+   "id": "128732",
+   "title": "Benoit Marini. Turbulence / Empreintes invisibles",
+   "teaser": "Dans le cadre du programme dédié au dialogue entre l’architecture et l'art contemporain, la Cité de l’architecture et du patrimoine invite Benoit Marini au sein de la salle Montoire / Galerie des peintures murales. Il y présente deux oeuvres, Turbulence (2025) et Empreintes invisibles (2026).",
    "venue": "Cité de l'architecture et du patrimoine",
    "address": "1 , place du Trocadéro et du 11 Novembre 75016 Paris",
    "start": "2026-10-16T12:00:00.000Z",
    "end": "2027-01-03T19:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/08/24/huge-aaf8e0c1109688a2041e39f91a94e187.jpg",
+   "image": "https://cdn.paris.fr/qfapv4/2026/12/03/huge-c451df91a622bd40881088fc445fbb63.jpg",
    "price": "De 10 à 13 euros.",
    "free": false,
-   "url": "https://www.paris.fr/evenements/francois-morellet-traits-d-esprit-117959",
+   "url": "https://www.paris.fr/evenements/benoit-marini-turbulence-empreintes-invisibles-128732",
    "lat": 48.8629,
    "lng": 2.28834
   },
@@ -287,19 +287,19 @@
    "lng": 2.35484
   },
   {
-   "id": "107533",
-   "title": "Les grands âges",
-   "teaser": "Cette nouvelle exposition à découvrir au Musée de l’Homme est le fruit de la rencontre entre Samuel Pavard, biodémographe et spécialiste du vieillissement au Muséum, et Nikos Aliagas, artiste photographe.",
-   "venue": "Musée de l'Homme",
-   "address": "17, place du Trocadéro 75016 Paris",
-   "start": "2026-04-08T12:00:00.000Z",
+   "id": "124908",
+   "title": "Kennedy Yanko. Ce qui nous rassemble",
+   "teaser": "Artiste américaine de renom, Kennedy Yanko présente un ensemble inédit d’œuvres en regard des moulages de la Cité.",
+   "venue": "Cité de l'architecture et du patrimoine",
+   "address": "1, place du Trocadéro et du 11 Novembre 75016 Paris",
+   "start": "2026-10-16T12:00:00.000Z",
    "end": "2027-01-03T19:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/03/11/huge-94aba83d2f0fe787cd042701ec49e98d.png",
-   "price": "De 12 à 15 euros.",
+   "image": "https://cdn.paris.fr/qfapv4/2026/11/12/huge-db36fafb47c3d649e83d3f85d1e8c23c.jpg",
+   "price": "De 0 à 13 euros.",
    "free": false,
-   "url": "https://www.paris.fr/evenements/les-grands-ages-107533",
-   "lat": 48.8626,
-   "lng": 2.2877
+   "url": "https://www.paris.fr/evenements/kennedy-yanco-124908",
+   "lat": 48.8629,
+   "lng": 2.28834
   },
   {
    "id": "124909",
@@ -317,34 +317,19 @@
    "lng": 2.28834
   },
   {
-   "id": "124908",
-   "title": "Kennedy Yanko. Ce qui nous rassemble",
-   "teaser": "Artiste américaine de renom, Kennedy Yanko présente un ensemble inédit d’œuvres en regard des moulages de la Cité.",
-   "venue": "Cité de l'architecture et du patrimoine",
-   "address": "1, place du Trocadéro et du 11 Novembre 75016 Paris",
-   "start": "2026-10-16T12:00:00.000Z",
+   "id": "107533",
+   "title": "Les grands âges",
+   "teaser": "Cette nouvelle exposition à découvrir au Musée de l’Homme est le fruit de la rencontre entre Samuel Pavard, biodémographe et spécialiste du vieillissement au Muséum, et Nikos Aliagas, artiste photographe.",
+   "venue": "Musée de l'Homme",
+   "address": "17, place du Trocadéro 75016 Paris",
+   "start": "2026-04-08T12:00:00.000Z",
    "end": "2027-01-03T19:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/11/12/huge-db36fafb47c3d649e83d3f85d1e8c23c.jpg",
-   "price": "De 0 à 13 euros.",
+   "image": "https://cdn.paris.fr/qfapv4/2026/03/11/huge-94aba83d2f0fe787cd042701ec49e98d.png",
+   "price": "De 12 à 15 euros.",
    "free": false,
-   "url": "https://www.paris.fr/evenements/kennedy-yanco-124908",
-   "lat": 48.8629,
-   "lng": 2.28834
-  },
-  {
-   "id": "128732",
-   "title": "Benoit Marini. Turbulence / Empreintes invisibles",
-   "teaser": "Dans le cadre du programme dédié au dialogue entre l’architecture et l'art contemporain, la Cité de l’architecture et du patrimoine invite Benoit Marini au sein de la salle Montoire / Galerie des peintures murales. Il y présente deux oeuvres, Turbulence (2025) et Empreintes invisibles (2026).",
-   "venue": "Cité de l'architecture et du patrimoine",
-   "address": "1 , place du Trocadéro et du 11 Novembre 75016 Paris",
-   "start": "2026-10-16T12:00:00.000Z",
-   "end": "2027-01-03T19:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/12/03/huge-c451df91a622bd40881088fc445fbb63.jpg",
-   "price": "De 10 à 13 euros.",
-   "free": false,
-   "url": "https://www.paris.fr/evenements/benoit-marini-turbulence-empreintes-invisibles-128732",
-   "lat": 48.8629,
-   "lng": 2.28834
+   "url": "https://www.paris.fr/evenements/les-grands-ages-107533",
+   "lat": 48.8626,
+   "lng": 2.2877
   },
   {
    "id": "108233",
@@ -358,6 +343,21 @@
    "price": "De 10 à 13 euros.",
    "free": false,
    "url": "https://www.paris.fr/evenements/patrimoines-en-resistance-de-tombouctou-a-odessa-108233",
+   "lat": 48.8629,
+   "lng": 2.28834
+  },
+  {
+   "id": "117959",
+   "title": "François Morellet, traits d'esprit",
+   "teaser": "À l’occasion du centenaire de la naissance de François Morellet, la Cité de l’architecture et du patrimoine, en partenariat avec le Centre Pompidou et le CNAP, propose une exposition unique qui révèle comment l’artiste a transformé l’espace architectural en terrain de jeu pour l’art contemporain.",
+   "venue": "Cité de l'architecture et du patrimoine",
+   "address": "1 , place du Trocadéro et du 11 Novembre 75016 Paris",
+   "start": "2026-10-16T12:00:00.000Z",
+   "end": "2027-01-03T19:00:00.000Z",
+   "image": "https://cdn.paris.fr/qfapv4/2026/08/24/huge-aaf8e0c1109688a2041e39f91a94e187.jpg",
+   "price": "De 10 à 13 euros.",
+   "free": false,
+   "url": "https://www.paris.fr/evenements/francois-morellet-traits-d-esprit-117959",
    "lat": 48.8629,
    "lng": 2.28834
   },
@@ -467,36 +467,6 @@
    "lng": 2.35542
   },
   {
-   "id": "117724",
-   "title": "Le monde selon Penn",
-   "teaser": "Des années 1940 au début des années 2000, « Le monde selon Penn » retrace dans la Galerie 2 le parcours d’Irving Penn grâce à un ensemble exceptionnel de photographies issues de la Collection Pinault.",
-   "venue": "Bourse de Commerce — Pinault Collection",
-   "address": "2, rue de Viarmes 75001 Paris",
-   "start": "2026-09-16T12:00:00.000Z",
-   "end": "2027-01-10T19:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/08/18/huge-1ea40e4789abff919f8b1ae0c15a66a2.jpg",
-   "price": "De 7 à 9 euros.",
-   "free": false,
-   "url": "https://www.paris.fr/evenements/le-monde-selon-penn-117724",
-   "lat": 48.86295,
-   "lng": 2.3424
-  },
-  {
-   "id": "116800",
-   "title": "Soleil et Lune. Andreas Eriksson en dialogue avec Ivan Aguéli",
-   "teaser": "L’Institut suédois consacre son exposition d’automne à Andreas Eriksson (né en 1975), figure majeure de la scène artistique contemporaine. Son œuvre méditative, aux tons terreux et végétaux, est mise en regard de celle d'Ivan Aguéli (1869 – 1917), artiste, penseur et grand voyageur.",
-   "venue": "Institut suédois",
-   "address": "11, rue Payenne 75003 Paris",
-   "start": "2026-10-20T13:00:00.000Z",
-   "end": "2027-01-10T19:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/07/21/huge-757686f419a37ae26c7ff42acf018c6a.jpg",
-   "price": "",
-   "free": true,
-   "url": "https://www.paris.fr/evenements/soleil-et-lune-andreas-eriksson-en-dialogue-avec-ivan-agueli-116800",
-   "lat": 48.85811,
-   "lng": 2.3623
-  },
-  {
    "id": "117923",
    "title": "Andy Warhol. La ligne et l’image",
    "teaser": "Si le nom d’Andy Warhol évoque immédiatement les sérigraphies et les portraits de célébrités, son œuvre dessinée occupe une place essentielle dans sa pratique artistique. L’exposition « Andy Warhol. La ligne et l’image » révèle combien ce médium, loin d’être accessoire, accompagne l’ensemble de sa carrière.",
@@ -527,6 +497,21 @@
    "lng": 2.37504
   },
   {
+   "id": "117724",
+   "title": "Le monde selon Penn",
+   "teaser": "Des années 1940 au début des années 2000, « Le monde selon Penn » retrace dans la Galerie 2 le parcours d’Irving Penn grâce à un ensemble exceptionnel de photographies issues de la Collection Pinault.",
+   "venue": "Bourse de Commerce — Pinault Collection",
+   "address": "2, rue de Viarmes 75001 Paris",
+   "start": "2026-09-16T12:00:00.000Z",
+   "end": "2027-01-10T19:00:00.000Z",
+   "image": "https://cdn.paris.fr/qfapv4/2026/08/18/huge-1ea40e4789abff919f8b1ae0c15a66a2.jpg",
+   "price": "De 7 à 9 euros.",
+   "free": false,
+   "url": "https://www.paris.fr/evenements/le-monde-selon-penn-117724",
+   "lat": 48.86295,
+   "lng": 2.3424
+  },
+  {
    "id": "116713",
    "title": "Stan Douglas. Parallax",
    "teaser": "Depuis la fin des années 1980, Stan Douglas développe une œuvre ambitieuse qui interroge la manière dont l’histoire se construit, se représente et se transmet. À travers des dispositifs narratifs complexes, il met en lumière les mécanismes par lesquels les images façonnent notre perception du réel et révèlent les tensions sociales, politiques et culturelles propres à chaque époque.",
@@ -540,6 +525,21 @@
    "url": "https://www.paris.fr/evenements/stan-douglas-parallax-116713",
    "lat": 48.86599,
    "lng": 2.3232
+  },
+  {
+   "id": "124707",
+   "title": "Soleil et Lune. Andreas Eriksson en dialogue avec Ivan Aguéli",
+   "teaser": "L’Institut suédois consacre son exposition d’automne à Andreas Eriksson, figure majeure de la scène artistique contemporaine. Son œuvre méditative, aux tons terreux et végétaux, est mise en regard de celle d'Ivan Aguéli, artiste, penseur et grand voyageur disparu au début du siècle dernier.",
+   "venue": "Institut suédois",
+   "address": "11 rue Payenne 75003 Paris",
+   "start": "2026-10-20T13:00:00.000Z",
+   "end": "2027-01-10T19:00:00.000Z",
+   "image": "https://cdn.paris.fr/qfapv4/2026/09/23/huge-5e7ca4c4e43431d39087d35ec16517a1.jpg",
+   "price": "",
+   "free": true,
+   "url": "https://www.paris.fr/evenements/exposition-soleil-et-lune-andreas-eriksson-en-dialogue-avec-ivan-agueli-124707",
+   "lat": 48.85811,
+   "lng": 2.3623
   },
   {
    "id": "114430",
@@ -587,21 +587,6 @@
    "lng": 2.36593
   },
   {
-   "id": "126887",
-   "title": "Steve McCurry. Immersion",
-   "teaser": "Après Joel Meyerowitz, Polka consacre la deuxième édition d’Immersion à Steve McCurry. À la croisée de l’exposition photographique et du film, ce projet original invite à entrer dans l’univers d’un photographe pour mieux comprendre son œuvre. Car derrière les images qui ont fait le tour du monde se dessinent un regard, une méthode, une exigence. Et une certaine idée de la photographie.",
-   "venue": "Polka Galerie",
-   "address": "Cour de Venise - 12, rue Saint-Gilles 75003 Paris",
-   "start": "2026-11-12T11:00:00.000Z",
-   "end": "2027-01-16T19:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/10/30/huge-76b65605dfb468e87dc4f8a71411c7c4.jpg",
-   "price": "",
-   "free": true,
-   "url": "https://www.paris.fr/evenements/steve-mccurry-immersion-126887",
-   "lat": 48.85787,
-   "lng": 2.36664
-  },
-  {
    "id": "127126",
    "title": "Yves Marchand & Romain Meffre. Les Ruines de Détroit, 20 ans après",
    "teaser": "Vingt ans après leur première rencontre avec Détroit, Yves Marchand et Romain Meffre reviennent là où tout a commencé. Cette fois, la question n’est plus de savoir ce que cet ancien bastion industriel a perdu, mais de regarder ce qu’il est devenu. Pour accompagner la sortie de leur nouveau livre chez Albin Michel, la galerie Polka revient sur ce travail qui a marqué le début de leur aventure photographique.",
@@ -613,6 +598,21 @@
    "price": "",
    "free": true,
    "url": "https://www.paris.fr/evenements/yves-marchand-romain-meffre-les-ruines-de-detroit-20-ans-apres-127126",
+   "lat": 48.85787,
+   "lng": 2.36664
+  },
+  {
+   "id": "126887",
+   "title": "Steve McCurry. Immersion",
+   "teaser": "Après Joel Meyerowitz, Polka consacre la deuxième édition d’Immersion à Steve McCurry. À la croisée de l’exposition photographique et du film, ce projet original invite à entrer dans l’univers d’un photographe pour mieux comprendre son œuvre. Car derrière les images qui ont fait le tour du monde se dessinent un regard, une méthode, une exigence. Et une certaine idée de la photographie.",
+   "venue": "Polka Galerie",
+   "address": "Cour de Venise - 12, rue Saint-Gilles 75003 Paris",
+   "start": "2026-11-12T11:00:00.000Z",
+   "end": "2027-01-16T19:00:00.000Z",
+   "image": "https://cdn.paris.fr/qfapv4/2026/10/30/huge-76b65605dfb468e87dc4f8a71411c7c4.jpg",
+   "price": "",
+   "free": true,
+   "url": "https://www.paris.fr/evenements/steve-mccurry-immersion-126887",
    "lat": 48.85787,
    "lng": 2.36664
   },
@@ -707,21 +707,6 @@
    "lng": 2.35924
   },
   {
-   "id": "117964",
-   "title": "Open Space #19 Mohammad Alfaraj",
-   "teaser": "Dans le cadre de son programme Open Space, la Fondation Louis Vuitton invite l’artiste Saoudien Mohammad Alfaraj (1993, Arabie Saoudite) à concevoir une œuvre in situ en en galerie 8, à l’occasion de sa première exposition personnelle dans une institution française.",
-   "venue": "Fondation Louis Vuitton",
-   "address": "8, avenue du Mahatma Gandhi 75016 Paris",
-   "start": "2026-10-09T13:00:00.000Z",
-   "end": "2027-01-18T19:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/08/24/huge-be2283ccab5c3ae31a2d546d109e978c.png",
-   "price": "De 0 à 16 euros. Accès libre avec un billet pour l'exposition « Gustave Fayet, Collectionneur - Créateur. Icônes de l'art moderne ».",
-   "free": false,
-   "url": "https://www.paris.fr/evenements/open-space-19-mohammad-alfaraj-117964",
-   "lat": 48.8766,
-   "lng": 2.2634
-  },
-  {
    "id": "116729",
    "title": "Remember Me",
    "teaser": "Alors que l’invention de la photographie célèbre son bicentenaire, Pinault Collection présente une grande exposition collective réunissant environ 700 œuvres de plus de 70 artistes à la Bourse de Commerce.",
@@ -735,6 +720,21 @@
    "url": "https://www.paris.fr/evenements/remember-me-116729",
    "lat": 48.86295,
    "lng": 2.3424
+  },
+  {
+   "id": "117964",
+   "title": "Open Space #19 Mohammad Alfaraj",
+   "teaser": "Dans le cadre de son programme Open Space, la Fondation Louis Vuitton invite l’artiste Saoudien Mohammad Alfaraj (1993, Arabie Saoudite) à concevoir une œuvre in situ en en galerie 8, à l’occasion de sa première exposition personnelle dans une institution française.",
+   "venue": "Fondation Louis Vuitton",
+   "address": "8, avenue du Mahatma Gandhi 75016 Paris",
+   "start": "2026-10-09T13:00:00.000Z",
+   "end": "2027-01-18T19:00:00.000Z",
+   "image": "https://cdn.paris.fr/qfapv4/2026/08/24/huge-be2283ccab5c3ae31a2d546d109e978c.png",
+   "price": "De 0 à 16 euros. Accès libre avec un billet pour l'exposition « Gustave Fayet, Collectionneur - Créateur. Icônes de l'art moderne ».",
+   "free": false,
+   "url": "https://www.paris.fr/evenements/open-space-19-mohammad-alfaraj-117964",
+   "lat": 48.8766,
+   "lng": 2.2634
   },
   {
    "id": "126429",
