@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T12:36:19.077Z",
+ "updatedAt": "2026-12-24T18:27:16.295Z",
  "items": [
   {
    "id": "126829",
@@ -242,21 +242,6 @@
    "lng": 2.2877
   },
   {
-   "id": "117959",
-   "title": "François Morellet, traits d'esprit",
-   "teaser": "À l’occasion du centenaire de la naissance de François Morellet, la Cité de l’architecture et du patrimoine, en partenariat avec le Centre Pompidou et le CNAP, propose une exposition unique qui révèle comment l’artiste a transformé l’espace architectural en terrain de jeu pour l’art contemporain.",
-   "venue": "Cité de l'architecture et du patrimoine",
-   "address": "1 , place du Trocadéro et du 11 Novembre 75016 Paris",
-   "start": "2026-10-16T12:00:00.000Z",
-   "end": "2027-01-03T19:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/08/24/huge-aaf8e0c1109688a2041e39f91a94e187.jpg",
-   "price": "De 10 à 13 euros.",
-   "free": false,
-   "url": "https://www.paris.fr/evenements/francois-morellet-traits-d-esprit-117959",
-   "lat": 48.8629,
-   "lng": 2.28834
-  },
-  {
    "id": "128732",
    "title": "Benoit Marini. Turbulence / Empreintes invisibles",
    "teaser": "Dans le cadre du programme dédié au dialogue entre l’architecture et l'art contemporain, la Cité de l’architecture et du patrimoine invite Benoit Marini au sein de la salle Montoire / Galerie des peintures murales. Il y présente deux oeuvres, Turbulence (2025) et Empreintes invisibles (2026).",
@@ -283,6 +268,21 @@
    "price": "De 0 à 13 euros.",
    "free": false,
    "url": "https://www.paris.fr/evenements/kennedy-yanco-124908",
+   "lat": 48.8629,
+   "lng": 2.28834
+  },
+  {
+   "id": "117959",
+   "title": "François Morellet, traits d'esprit",
+   "teaser": "À l’occasion du centenaire de la naissance de François Morellet, la Cité de l’architecture et du patrimoine, en partenariat avec le Centre Pompidou et le CNAP, propose une exposition unique qui révèle comment l’artiste a transformé l’espace architectural en terrain de jeu pour l’art contemporain.",
+   "venue": "Cité de l'architecture et du patrimoine",
+   "address": "1 , place du Trocadéro et du 11 Novembre 75016 Paris",
+   "start": "2026-10-16T12:00:00.000Z",
+   "end": "2027-01-03T19:00:00.000Z",
+   "image": "https://cdn.paris.fr/qfapv4/2026/08/24/huge-aaf8e0c1109688a2041e39f91a94e187.jpg",
+   "price": "De 10 à 13 euros.",
+   "free": false,
+   "url": "https://www.paris.fr/evenements/francois-morellet-traits-d-esprit-117959",
    "lat": 48.8629,
    "lng": 2.28834
   },
