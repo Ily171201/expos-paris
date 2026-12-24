@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T06:42:08.223Z",
+ "updatedAt": "2026-12-24T12:36:19.077Z",
  "items": [
   {
    "id": "126829",
@@ -287,21 +287,6 @@
    "lng": 2.28834
   },
   {
-   "id": "124909",
-   "title": "Ma Kelu. Le souffle et le vide",
-   "teaser": "Pour sa première exposition en France, l’artiste chinois Ma Kelu fait dialoguer ses peintures abstraites avec les fresques médiévales de la Cité.",
-   "venue": "Cité de l'architecture et du patrimoine",
-   "address": "1, place du Trocadéro et du 11 Novembre 75016 Paris",
-   "start": "2026-10-16T12:00:00.000Z",
-   "end": "2027-01-03T19:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/12/03/huge-3fd814c26c87c2e16f477279cb1edb8a.jpg",
-   "price": "De 10 à 13 euros.",
-   "free": false,
-   "url": "https://www.paris.fr/evenements/ma-kelu-124909",
-   "lat": 48.8629,
-   "lng": 2.28834
-  },
-  {
    "id": "116992",
    "title": "Hélène Fauquet - Vivresse",
    "teaser": "Au dernier étage de la Fondation, Lafayette Anticipations présente Vivresse, la première exposition institutionnelle en France consacrée à l’artiste Hélène Fauquet.",
@@ -315,6 +300,21 @@
    "url": "https://www.paris.fr/evenements/helene-fauquet-vivresse-116992",
    "lat": 48.8592,
    "lng": 2.35484
+  },
+  {
+   "id": "124909",
+   "title": "Ma Kelu. Le souffle et le vide",
+   "teaser": "Pour sa première exposition en France, l’artiste chinois Ma Kelu fait dialoguer ses peintures abstraites avec les fresques médiévales de la Cité.",
+   "venue": "Cité de l'architecture et du patrimoine",
+   "address": "1, place du Trocadéro et du 11 Novembre 75016 Paris",
+   "start": "2026-10-16T12:00:00.000Z",
+   "end": "2027-01-03T19:00:00.000Z",
+   "image": "https://cdn.paris.fr/qfapv4/2026/12/03/huge-3fd814c26c87c2e16f477279cb1edb8a.jpg",
+   "price": "De 10 à 13 euros.",
+   "free": false,
+   "url": "https://www.paris.fr/evenements/ma-kelu-124909",
+   "lat": 48.8629,
+   "lng": 2.28834
   },
   {
    "id": "117997",
