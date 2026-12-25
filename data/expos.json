@@ -1,51 +1,6 @@
 {
- "updatedAt": "2026-12-24T18:27:16.295Z",
+ "updatedAt": "2026-12-25T00:30:15.135Z",
  "items": [
-  {
-   "id": "126829",
-   "title": "PM GALLERY - « Les Monstres tendres »",
-   "teaser": "Du 5 novembre au 24 décembre 2026, PM GALLERY présente « Les Monstres tendres », une exposition collective réunissant Salvador Dalí, Max Ernst, Georges Spiro, Jean Marais, Niki de Saint Phalle, Catherine Gran et Ilya Fedotov-Fedorov. Entre surréalisme et création contemporaine, l’exposition explore la métamorphose, l’étrange et les frontières entre l’humain, l’animal et l’objet.",
-   "venue": "PM Gallery",
-   "address": "40, rue de seine 75006 Paris",
-   "start": "2026-11-06T12:00:00.000Z",
-   "end": "2026-12-24T19:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/10/29/huge-5f443e86e12e3c549479dd2c8aef7a4b.jpg",
-   "price": "",
-   "free": true,
-   "url": "https://www.paris.fr/evenements/pm-gallery-les-monstres-tendres-du-6-11-au-24-12-126829",
-   "lat": 48.85504,
-   "lng": 2.3367
-  },
-  {
-   "id": "116280",
-   "title": "Klodin Erb : première exposition personnelle en France",
-   "teaser": "Explorant les émotions, les fantasmes et les grandes questions qui traversent nos existences, Klodin Erb présente sa première exposition personnelle en France. Nourrie par l’histoire de l’art, le théâtre, la mode ou la culture populaire, son oeuvre interroge nos désirs, nos inquiétudes et nos façons d’habiter le monde.",
-   "venue": "Centre culturel suisse Paris",
-   "address": "32 rue des Francs-Bourgeois 75003 Paris",
-   "start": "2026-09-19T13:00:00.000Z",
-   "end": "2026-12-24T19:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/07/15/huge-41172293ff748f95b818c775a96a189b.jpg",
-   "price": "",
-   "free": true,
-   "url": "https://www.paris.fr/evenements/klodin-erb-premiere-exposition-personnelle-en-france-116280",
-   "lat": 48.85827,
-   "lng": 2.3597
-  },
-  {
-   "id": "125776",
-   "title": "Chris Lovasoa Kauffmann - Mammoth Steps",
-   "teaser": "Le travail de Chris Lovasoa Kauffmann est une quête sur la transmission des savoirs et s’intéresse à la manière dont celui-ci se transforme selon sa diffusion, le contexte et la voix qui porte – ou se réapproprie – les récits.",
-   "venue": "Centre culturel suisse Paris",
-   "address": "32 rue des Francs-Bourgeois 75003 Paris",
-   "start": "2026-11-07T00:00:00.000Z",
-   "end": "2026-12-24T23:59:59.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/10/09/huge-b620ddc4d9bb6abe3e154661062d9980.jpg",
-   "price": "",
-   "free": true,
-   "url": "https://www.paris.fr/evenements/chris-lovasoa-kauffmann-mammoth-steps-125776",
-   "lat": 48.85827,
-   "lng": 2.3597
-  },
   {
    "id": "126879",
    "title": "Pierre et Gilles. Rose pour toi, rose pour moi",
@@ -242,6 +197,21 @@
    "lng": 2.2877
   },
   {
+   "id": "117959",
+   "title": "François Morellet, traits d'esprit",
+   "teaser": "À l’occasion du centenaire de la naissance de François Morellet, la Cité de l’architecture et du patrimoine, en partenariat avec le Centre Pompidou et le CNAP, propose une exposition unique qui révèle comment l’artiste a transformé l’espace architectural en terrain de jeu pour l’art contemporain.",
+   "venue": "Cité de l'architecture et du patrimoine",
+   "address": "1 , place du Trocadéro et du 11 Novembre 75016 Paris",
+   "start": "2026-10-16T12:00:00.000Z",
+   "end": "2027-01-03T19:00:00.000Z",
+   "image": "https://cdn.paris.fr/qfapv4/2026/08/24/huge-aaf8e0c1109688a2041e39f91a94e187.jpg",
+   "price": "De 10 à 13 euros.",
+   "free": false,
+   "url": "https://www.paris.fr/evenements/francois-morellet-traits-d-esprit-117959",
+   "lat": 48.8629,
+   "lng": 2.28834
+  },
+  {
    "id": "128732",
    "title": "Benoit Marini. Turbulence / Empreintes invisibles",
    "teaser": "Dans le cadre du programme dédié au dialogue entre l’architecture et l'art contemporain, la Cité de l’architecture et du patrimoine invite Benoit Marini au sein de la salle Montoire / Galerie des peintures murales. Il y présente deux oeuvres, Turbulence (2025) et Empreintes invisibles (2026).",
@@ -272,17 +242,17 @@
    "lng": 2.28834
   },
   {
-   "id": "117959",
-   "title": "François Morellet, traits d'esprit",
-   "teaser": "À l’occasion du centenaire de la naissance de François Morellet, la Cité de l’architecture et du patrimoine, en partenariat avec le Centre Pompidou et le CNAP, propose une exposition unique qui révèle comment l’artiste a transformé l’espace architectural en terrain de jeu pour l’art contemporain.",
+   "id": "124909",
+   "title": "Ma Kelu. Le souffle et le vide",
+   "teaser": "Pour sa première exposition en France, l’artiste chinois Ma Kelu fait dialoguer ses peintures abstraites avec les fresques médiévales de la Cité.",
    "venue": "Cité de l'architecture et du patrimoine",
-   "address": "1 , place du Trocadéro et du 11 Novembre 75016 Paris",
+   "address": "1, place du Trocadéro et du 11 Novembre 75016 Paris",
    "start": "2026-10-16T12:00:00.000Z",
    "end": "2027-01-03T19:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/08/24/huge-aaf8e0c1109688a2041e39f91a94e187.jpg",
+   "image": "https://cdn.paris.fr/qfapv4/2026/12/03/huge-3fd814c26c87c2e16f477279cb1edb8a.jpg",
    "price": "De 10 à 13 euros.",
    "free": false,
-   "url": "https://www.paris.fr/evenements/francois-morellet-traits-d-esprit-117959",
+   "url": "https://www.paris.fr/evenements/ma-kelu-124909",
    "lat": 48.8629,
    "lng": 2.28834
   },
@@ -300,21 +270,6 @@
    "url": "https://www.paris.fr/evenements/helene-fauquet-vivresse-116992",
    "lat": 48.8592,
    "lng": 2.35484
-  },
-  {
-   "id": "124909",
-   "title": "Ma Kelu. Le souffle et le vide",
-   "teaser": "Pour sa première exposition en France, l’artiste chinois Ma Kelu fait dialoguer ses peintures abstraites avec les fresques médiévales de la Cité.",
-   "venue": "Cité de l'architecture et du patrimoine",
-   "address": "1, place du Trocadéro et du 11 Novembre 75016 Paris",
-   "start": "2026-10-16T12:00:00.000Z",
-   "end": "2027-01-03T19:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/12/03/huge-3fd814c26c87c2e16f477279cb1edb8a.jpg",
-   "price": "De 10 à 13 euros.",
-   "free": false,
-   "url": "https://www.paris.fr/evenements/ma-kelu-124909",
-   "lat": 48.8629,
-   "lng": 2.28834
   },
   {
    "id": "117997",
