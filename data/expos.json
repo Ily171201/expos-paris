@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T00:29:42.338Z",
+ "updatedAt": "2026-12-26T06:29:15.331Z",
  "items": [
   {
    "id": "126879",
@@ -92,17 +92,17 @@
    "lng": 2.35484
   },
   {
-   "id": "117739",
-   "title": "Mariella Simoni",
-   "teaser": "La trajectoire artistique singulière de Mariella Simoni (née en 1948) revisite les articulations entre art conceptuel et abstraction, entre poésie et matière. Originaire de la région du lac de Garde en Italie, l’artiste étudie l’histoire de l’art à Parme, ainsi que la philosophie et la psychanalyse. Ses premières œuvres, au milieu des années 1970, affirment d’emblée son intérêt pour les développements organiques et le mouvement du vivant, en recourant à l’usage d’objets en déséquilibre, ou de plantes envahissant les espaces d’expositions.",
+   "id": "117740",
+   "title": "Jean-François Bauret",
+   "teaser": "Jean-François Bauret (1932-2014) est l’un des photographes français les plus connus de sa génération. Il est principalement passé à la postérité pour ses nus et son travail pour la publicité. Dans ses réponses à des commandes comme dans ses recherches personnelles, il met en œuvre des compositions dépouillées, montrant les corps de manière directe et jouant sur les contrastes du noir et blanc. Il est notamment l’auteur d’un nu masculin ainsi que de clichés de femmes enceintes jugés provocateurs à l'époque.",
    "venue": "Musée d'Art Moderne de Paris",
    "address": "11, avenue du Président Wilson 75016 Paris",
    "start": "2026-07-21T11:00:00.000Z",
    "end": "2027-01-03T18:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/08/18/huge-d733cb9cab79c9e71fbd41f5b6a0649b.jpg",
+   "image": "https://cdn.paris.fr/qfapv4/2026/08/18/huge-86785cce8237dfc519919332f05e79ff.png",
    "price": "",
    "free": true,
-   "url": "https://www.paris.fr/evenements/mariella-simoni-117739",
+   "url": "https://www.paris.fr/evenements/jean-francois-bauret-117740",
    "lat": 48.86438,
    "lng": 2.29353
   },
@@ -122,21 +122,6 @@
    "lng": 2.29353
   },
   {
-   "id": "117737",
-   "title": "Daniel Dezeuze",
-   "teaser": "Le Musée d’Art Moderne de Paris entretient, par son histoire, un lien privilégié avec le groupe Supports/Surfaces, qu’il présenta pour la première fois sous cette appellation à l’ARC en 1970. Parmi ses fondateurs, Daniel Dezeuze (né en 1942) occupe une place déterminante.",
-   "venue": "Musée d'Art Moderne de Paris",
-   "address": "11, avenue du Président Wilson 75016 Paris",
-   "start": "2026-07-21T11:00:00.000Z",
-   "end": "2027-01-03T18:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/08/18/huge-cc0fa1b557cedbfc59085cc8fc40f390.png",
-   "price": "",
-   "free": true,
-   "url": "https://www.paris.fr/evenements/daniel-dezeuze-117737",
-   "lat": 48.86438,
-   "lng": 2.29353
-  },
-  {
    "id": "117738",
    "title": "Stéphane Bordarier",
    "teaser": "Depuis le milieu des années 1980, Stéphane Bordarier (né en 1953) développe une œuvre s’inscrivant dans cette mouvance historique qui voit la peinture devenir son propre sujet. Singulière dans le paysage de l’art contemporain, sa pratique, attentive à ce qu’il nomme la « qualité de surface », repose sur un équilibre entre contraintes imposées et liberté du geste.",
@@ -152,34 +137,34 @@
    "lng": 2.29353
   },
   {
-   "id": "117740",
-   "title": "Jean-François Bauret",
-   "teaser": "Jean-François Bauret (1932-2014) est l’un des photographes français les plus connus de sa génération. Il est principalement passé à la postérité pour ses nus et son travail pour la publicité. Dans ses réponses à des commandes comme dans ses recherches personnelles, il met en œuvre des compositions dépouillées, montrant les corps de manière directe et jouant sur les contrastes du noir et blanc. Il est notamment l’auteur d’un nu masculin ainsi que de clichés de femmes enceintes jugés provocateurs à l'époque.",
+   "id": "117737",
+   "title": "Daniel Dezeuze",
+   "teaser": "Le Musée d’Art Moderne de Paris entretient, par son histoire, un lien privilégié avec le groupe Supports/Surfaces, qu’il présenta pour la première fois sous cette appellation à l’ARC en 1970. Parmi ses fondateurs, Daniel Dezeuze (né en 1942) occupe une place déterminante.",
    "venue": "Musée d'Art Moderne de Paris",
    "address": "11, avenue du Président Wilson 75016 Paris",
    "start": "2026-07-21T11:00:00.000Z",
    "end": "2027-01-03T18:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/08/18/huge-86785cce8237dfc519919332f05e79ff.png",
+   "image": "https://cdn.paris.fr/qfapv4/2026/08/18/huge-cc0fa1b557cedbfc59085cc8fc40f390.png",
    "price": "",
    "free": true,
-   "url": "https://www.paris.fr/evenements/jean-francois-bauret-117740",
+   "url": "https://www.paris.fr/evenements/daniel-dezeuze-117737",
    "lat": 48.86438,
    "lng": 2.29353
   },
   {
-   "id": "107533",
-   "title": "Les grands âges",
-   "teaser": "Cette nouvelle exposition à découvrir au Musée de l’Homme est le fruit de la rencontre entre Samuel Pavard, biodémographe et spécialiste du vieillissement au Muséum, et Nikos Aliagas, artiste photographe.",
-   "venue": "Musée de l'Homme",
-   "address": "17, place du Trocadéro 75016 Paris",
-   "start": "2026-04-08T12:00:00.000Z",
-   "end": "2027-01-03T19:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/03/11/huge-94aba83d2f0fe787cd042701ec49e98d.png",
-   "price": "De 12 à 15 euros.",
-   "free": false,
-   "url": "https://www.paris.fr/evenements/les-grands-ages-107533",
-   "lat": 48.8626,
-   "lng": 2.2877
+   "id": "117739",
+   "title": "Mariella Simoni",
+   "teaser": "La trajectoire artistique singulière de Mariella Simoni (née en 1948) revisite les articulations entre art conceptuel et abstraction, entre poésie et matière. Originaire de la région du lac de Garde en Italie, l’artiste étudie l’histoire de l’art à Parme, ainsi que la philosophie et la psychanalyse. Ses premières œuvres, au milieu des années 1970, affirment d’emblée son intérêt pour les développements organiques et le mouvement du vivant, en recourant à l’usage d’objets en déséquilibre, ou de plantes envahissant les espaces d’expositions.",
+   "venue": "Musée d'Art Moderne de Paris",
+   "address": "11, avenue du Président Wilson 75016 Paris",
+   "start": "2026-07-21T11:00:00.000Z",
+   "end": "2027-01-03T18:00:00.000Z",
+   "image": "https://cdn.paris.fr/qfapv4/2026/08/18/huge-d733cb9cab79c9e71fbd41f5b6a0649b.jpg",
+   "price": "",
+   "free": true,
+   "url": "https://www.paris.fr/evenements/mariella-simoni-117739",
+   "lat": 48.86438,
+   "lng": 2.29353
   },
   {
    "id": "117959",
@@ -193,6 +178,21 @@
    "price": "De 10 à 13 euros.",
    "free": false,
    "url": "https://www.paris.fr/evenements/francois-morellet-traits-d-esprit-117959",
+   "lat": 48.8629,
+   "lng": 2.28834
+  },
+  {
+   "id": "108233",
+   "title": "Patrimoines en résistance, de Tombouctou à Odessa",
+   "teaser": "L’exposition réunit un ensemble exceptionnel de documents graphiques, d'oeuvres d’art contemporain et de répliques numériques des sites perdus. À la manière d’un grand reportage, l’ensemble tisse un récit documenté, visuel et sensible, où se croisent les regards des acteurs et témoins, des architectes et des artistes.",
+   "venue": "Cité de l'architecture et du patrimoine",
+   "address": "1 , place du Trocadéro et du 11 Novembre 75016 Paris",
+   "start": "2026-05-20T12:00:00.000Z",
+   "end": "2027-01-03T19:00:00.000Z",
+   "image": "https://cdn.paris.fr/qfapv4/2026/03/18/huge-6d63cf82f75ca8c41bb9208a7d584ad9.png",
+   "price": "De 10 à 13 euros.",
+   "free": false,
+   "url": "https://www.paris.fr/evenements/patrimoines-en-resistance-de-tombouctou-a-odessa-108233",
    "lat": 48.8629,
    "lng": 2.28834
   },
@@ -212,21 +212,6 @@
    "lng": 2.35484
   },
   {
-   "id": "128732",
-   "title": "Benoit Marini. Turbulence / Empreintes invisibles",
-   "teaser": "Dans le cadre du programme dédié au dialogue entre l’architecture et l'art contemporain, la Cité de l’architecture et du patrimoine invite Benoit Marini au sein de la salle Montoire / Galerie des peintures murales. Il y présente deux oeuvres, Turbulence (2025) et Empreintes invisibles (2026).",
-   "venue": "Cité de l'architecture et du patrimoine",
-   "address": "1 , place du Trocadéro et du 11 Novembre 75016 Paris",
-   "start": "2026-10-16T12:00:00.000Z",
-   "end": "2027-01-03T19:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/12/03/huge-c451df91a622bd40881088fc445fbb63.jpg",
-   "price": "De 10 à 13 euros.",
-   "free": false,
-   "url": "https://www.paris.fr/evenements/benoit-marini-turbulence-empreintes-invisibles-128732",
-   "lat": 48.8629,
-   "lng": 2.28834
-  },
-  {
    "id": "124909",
    "title": "Ma Kelu. Le souffle et le vide",
    "teaser": "Pour sa première exposition en France, l’artiste chinois Ma Kelu fait dialoguer ses peintures abstraites avec les fresques médiévales de la Cité.",
@@ -242,17 +227,32 @@
    "lng": 2.28834
   },
   {
-   "id": "108233",
-   "title": "Patrimoines en résistance, de Tombouctou à Odessa",
-   "teaser": "L’exposition réunit un ensemble exceptionnel de documents graphiques, d'oeuvres d’art contemporain et de répliques numériques des sites perdus. À la manière d’un grand reportage, l’ensemble tisse un récit documenté, visuel et sensible, où se croisent les regards des acteurs et témoins, des architectes et des artistes.",
+   "id": "107533",
+   "title": "Les grands âges",
+   "teaser": "Cette nouvelle exposition à découvrir au Musée de l’Homme est le fruit de la rencontre entre Samuel Pavard, biodémographe et spécialiste du vieillissement au Muséum, et Nikos Aliagas, artiste photographe.",
+   "venue": "Musée de l'Homme",
+   "address": "17, place du Trocadéro 75016 Paris",
+   "start": "2026-04-08T12:00:00.000Z",
+   "end": "2027-01-03T19:00:00.000Z",
+   "image": "https://cdn.paris.fr/qfapv4/2026/03/11/huge-94aba83d2f0fe787cd042701ec49e98d.png",
+   "price": "De 12 à 15 euros.",
+   "free": false,
+   "url": "https://www.paris.fr/evenements/les-grands-ages-107533",
+   "lat": 48.8626,
+   "lng": 2.2877
+  },
+  {
+   "id": "128732",
+   "title": "Benoit Marini. Turbulence / Empreintes invisibles",
+   "teaser": "Dans le cadre du programme dédié au dialogue entre l’architecture et l'art contemporain, la Cité de l’architecture et du patrimoine invite Benoit Marini au sein de la salle Montoire / Galerie des peintures murales. Il y présente deux oeuvres, Turbulence (2025) et Empreintes invisibles (2026).",
    "venue": "Cité de l'architecture et du patrimoine",
    "address": "1 , place du Trocadéro et du 11 Novembre 75016 Paris",
-   "start": "2026-05-20T12:00:00.000Z",
+   "start": "2026-10-16T12:00:00.000Z",
    "end": "2027-01-03T19:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/03/18/huge-6d63cf82f75ca8c41bb9208a7d584ad9.png",
+   "image": "https://cdn.paris.fr/qfapv4/2026/12/03/huge-c451df91a622bd40881088fc445fbb63.jpg",
    "price": "De 10 à 13 euros.",
    "free": false,
-   "url": "https://www.paris.fr/evenements/patrimoines-en-resistance-de-tombouctou-a-odessa-108233",
+   "url": "https://www.paris.fr/evenements/benoit-marini-turbulence-empreintes-invisibles-128732",
    "lat": 48.8629,
    "lng": 2.28834
   },
@@ -287,21 +287,6 @@
    "lng": 2.35621
   },
   {
-   "id": "117962",
-   "title": "Le savoir en trompe-l’œil. Corée, 18e-20e siècle",
-   "teaser": "Une plongée fascinante à la découverte d'un art du trompe-l'oeil en Corée, entre bibliothèques savantes et mondes oniriques !",
-   "venue": "Musée Guimet",
-   "address": "6, place d'Iéna 75016 Paris",
-   "start": "2026-09-16T11:00:00.000Z",
-   "end": "2027-01-04T18:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/08/24/huge-ef246ec713240d5335a4e3bc5fcf7d96.jpg",
-   "price": "De 0 à 13 euros.",
-   "free": false,
-   "url": "https://www.paris.fr/evenements/le-savoir-en-trompe-l-oeil-coree-18e-20e-siecle-117962",
-   "lat": 48.86502,
-   "lng": 2.2937
-  },
-  {
    "id": "117973",
    "title": "Portraits de famille",
    "teaser": "La famille de Jean-Jacques Henner occupe une place essentielle dans son œuvre. Après la mort de son père, Georges Guillaume Henner, ses proches lui témoignent un soutien indéfectible et l’accompagnent tout au long de sa carrière.",
@@ -315,6 +300,21 @@
    "url": "https://www.paris.fr/evenements/portraits-de-famille-117973",
    "lat": 48.88304,
    "lng": 2.30771
+  },
+  {
+   "id": "117962",
+   "title": "Le savoir en trompe-l’œil. Corée, 18e-20e siècle",
+   "teaser": "Une plongée fascinante à la découverte d'un art du trompe-l'oeil en Corée, entre bibliothèques savantes et mondes oniriques !",
+   "venue": "Musée Guimet",
+   "address": "6, place d'Iéna 75016 Paris",
+   "start": "2026-09-16T11:00:00.000Z",
+   "end": "2027-01-04T18:00:00.000Z",
+   "image": "https://cdn.paris.fr/qfapv4/2026/08/24/huge-ef246ec713240d5335a4e3bc5fcf7d96.jpg",
+   "price": "De 0 à 13 euros.",
+   "free": false,
+   "url": "https://www.paris.fr/evenements/le-savoir-en-trompe-l-oeil-coree-18e-20e-siecle-117962",
+   "lat": 48.86502,
+   "lng": 2.2937
   },
   {
    "id": "127133",
@@ -377,21 +377,6 @@
    "lng": 2.35542
   },
   {
-   "id": "117724",
-   "title": "Le monde selon Penn",
-   "teaser": "Des années 1940 au début des années 2000, « Le monde selon Penn » retrace dans la Galerie 2 le parcours d’Irving Penn grâce à un ensemble exceptionnel de photographies issues de la Collection Pinault.",
-   "venue": "Bourse de Commerce — Pinault Collection",
-   "address": "2, rue de Viarmes 75001 Paris",
-   "start": "2026-09-16T12:00:00.000Z",
-   "end": "2027-01-10T19:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/08/18/huge-1ea40e4789abff919f8b1ae0c15a66a2.jpg",
-   "price": "De 7 à 9 euros.",
-   "free": false,
-   "url": "https://www.paris.fr/evenements/le-monde-selon-penn-117724",
-   "lat": 48.86295,
-   "lng": 2.3424
-  },
-  {
    "id": "116713",
    "title": "Stan Douglas. Parallax",
    "teaser": "Depuis la fin des années 1980, Stan Douglas développe une œuvre ambitieuse qui interroge la manière dont l’histoire se construit, se représente et se transmet. À travers des dispositifs narratifs complexes, il met en lumière les mécanismes par lesquels les images façonnent notre perception du réel et révèlent les tensions sociales, politiques et culturelles propres à chaque époque.",
@@ -420,6 +405,21 @@
    "url": "https://www.paris.fr/evenements/soleil-et-lune-andreas-eriksson-en-dialogue-avec-ivan-agueli-116800",
    "lat": 48.85811,
    "lng": 2.3623
+  },
+  {
+   "id": "117724",
+   "title": "Le monde selon Penn",
+   "teaser": "Des années 1940 au début des années 2000, « Le monde selon Penn » retrace dans la Galerie 2 le parcours d’Irving Penn grâce à un ensemble exceptionnel de photographies issues de la Collection Pinault.",
+   "venue": "Bourse de Commerce — Pinault Collection",
+   "address": "2, rue de Viarmes 75001 Paris",
+   "start": "2026-09-16T12:00:00.000Z",
+   "end": "2027-01-10T19:00:00.000Z",
+   "image": "https://cdn.paris.fr/qfapv4/2026/08/18/huge-1ea40e4789abff919f8b1ae0c15a66a2.jpg",
+   "price": "De 7 à 9 euros.",
+   "free": false,
+   "url": "https://www.paris.fr/evenements/le-monde-selon-penn-117724",
+   "lat": 48.86295,
+   "lng": 2.3424
   },
   {
    "id": "117923",
@@ -512,21 +512,6 @@
    "lng": 2.36664
   },
   {
-   "id": "127126",
-   "title": "Yves Marchand & Romain Meffre. Les Ruines de Détroit, 20 ans après",
-   "teaser": "Vingt ans après leur première rencontre avec Détroit, Yves Marchand et Romain Meffre reviennent là où tout a commencé. Cette fois, la question n’est plus de savoir ce que cet ancien bastion industriel a perdu, mais de regarder ce qu’il est devenu. Pour accompagner la sortie de leur nouveau livre chez Albin Michel, la galerie Polka revient sur ce travail qui a marqué le début de leur aventure photographique.",
-   "venue": "Polka Galerie",
-   "address": "Cour de Venise - 12, rue Saint-Gilles 75003 Paris",
-   "start": "2026-11-12T11:00:00.000Z",
-   "end": "2027-01-16T19:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/11/05/huge-adad01a21d3d0550c8a60645aab7dd76.jpg",
-   "price": "",
-   "free": true,
-   "url": "https://www.paris.fr/evenements/yves-marchand-romain-meffre-les-ruines-de-detroit-20-ans-apres-127126",
-   "lat": 48.85787,
-   "lng": 2.36664
-  },
-  {
    "id": "127128",
    "title": "Rebekka Deubner. Strip",
    "teaser": "Un fond rouge-orangé, presque incandescent. Une boucle jaune irrégulière, attachée par un petit anneau à ce qui semble être un fragment de tissu dont on distingue les coutures desquelles s’échappent quelques fils élimés. La matière a été portée, s’est même certainement adaptée à la forme d’un corps. Quelque chose semble s’être inscrit là, dans la tension même de la matière, à la surface brillante du papier photographique.",
@@ -540,6 +525,21 @@
    "url": "https://www.paris.fr/evenements/rebekka-deubner-strip-127128",
    "lat": 48.86408,
    "lng": 2.35386
+  },
+  {
+   "id": "127126",
+   "title": "Yves Marchand & Romain Meffre. Les Ruines de Détroit, 20 ans après",
+   "teaser": "Vingt ans après leur première rencontre avec Détroit, Yves Marchand et Romain Meffre reviennent là où tout a commencé. Cette fois, la question n’est plus de savoir ce que cet ancien bastion industriel a perdu, mais de regarder ce qu’il est devenu. Pour accompagner la sortie de leur nouveau livre chez Albin Michel, la galerie Polka revient sur ce travail qui a marqué le début de leur aventure photographique.",
+   "venue": "Polka Galerie",
+   "address": "Cour de Venise - 12, rue Saint-Gilles 75003 Paris",
+   "start": "2026-11-12T11:00:00.000Z",
+   "end": "2027-01-16T19:00:00.000Z",
+   "image": "https://cdn.paris.fr/qfapv4/2026/11/05/huge-adad01a21d3d0550c8a60645aab7dd76.jpg",
+   "price": "",
+   "free": true,
+   "url": "https://www.paris.fr/evenements/yves-marchand-romain-meffre-les-ruines-de-detroit-20-ans-apres-127126",
+   "lat": 48.85787,
+   "lng": 2.36664
   },
   {
    "id": "128593",
@@ -662,21 +662,6 @@
    "lng": 2.35285
   },
   {
-   "id": "127878",
-   "title": "Exposition solo « La gravité ascendante » : Xia JiQing",
-   "teaser": "LooLooLook Gallery présente « La gravité ascendante », la première exposition personnelle à Paris de l’artiste chinois Xia JiQing. Inscrite dans le projet curatorial indépendant 2026–2027 de la galerie, l’exposition réunit des œuvres où le charbon de bois, matière transformée par le feu, devient un élément de construction. Par ses reliefs, ses textures et ses formes géométriques, l’artiste explore les rapports entre densité, espace et équilibre. Entre surfaces sculptées, reliefs et formes géométriques, l’artiste repousse les limites de la peinture pour faire émerger un espace où la pesanteur semble contenir sa propre force d’élévation.",
-   "venue": "LooLooLook Gallery",
-   "address": "12 rue de la Sourdière 75001 Paris",
-   "start": "2026-12-03T11:00:00.000Z",
-   "end": "2027-01-23T19:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/11/19/huge-d343a11d8d09c183866400149d161e23.jpg",
-   "price": "",
-   "free": true,
-   "url": "https://www.paris.fr/evenements/exposition-solo-la-gravite-ascendante-xia-jiqing-127878",
-   "lat": 48.86565,
-   "lng": 2.33207
-  },
-  {
    "id": "126867",
    "title": "Jean Marquis, arpenteur du quotidien. Photographies 1951-1983",
    "teaser": "La galerie Roger-Viollet explore pour la première fois le travail de Jean Marquis. Une sélection de 110 tirages contemporains proposés en édition limitée à 30 exemplaires.",
@@ -690,6 +675,21 @@
    "url": "https://www.paris.fr/evenements/jean-marquis-arpenteur-du-quotidien-photographies-1951-1983-126867",
    "lat": 48.8572,
    "lng": 2.33642
+  },
+  {
+   "id": "127878",
+   "title": "Exposition solo « La gravité ascendante » : Xia JiQing",
+   "teaser": "LooLooLook Gallery présente « La gravité ascendante », la première exposition personnelle à Paris de l’artiste chinois Xia JiQing. Inscrite dans le projet curatorial indépendant 2026–2027 de la galerie, l’exposition réunit des œuvres où le charbon de bois, matière transformée par le feu, devient un élément de construction. Par ses reliefs, ses textures et ses formes géométriques, l’artiste explore les rapports entre densité, espace et équilibre. Entre surfaces sculptées, reliefs et formes géométriques, l’artiste repousse les limites de la peinture pour faire émerger un espace où la pesanteur semble contenir sa propre force d’élévation.",
+   "venue": "LooLooLook Gallery",
+   "address": "12 rue de la Sourdière 75001 Paris",
+   "start": "2026-12-03T11:00:00.000Z",
+   "end": "2027-01-23T19:00:00.000Z",
+   "image": "https://cdn.paris.fr/qfapv4/2026/11/19/huge-d343a11d8d09c183866400149d161e23.jpg",
+   "price": "",
+   "free": true,
+   "url": "https://www.paris.fr/evenements/exposition-solo-la-gravite-ascendante-xia-jiqing-127878",
+   "lat": 48.86565,
+   "lng": 2.33207
   },
   {
    "id": "cluny-flamel",
