@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T06:31:03.554Z",
+ "updatedAt": "2026-12-27T12:26:46.575Z",
  "items": [
   {
    "id": "126879",
@@ -182,21 +182,6 @@
    "lng": 2.28834
   },
   {
-   "id": "128732",
-   "title": "Benoit Marini. Turbulence / Empreintes invisibles",
-   "teaser": "Dans le cadre du programme dédié au dialogue entre l’architecture et l'art contemporain, la Cité de l’architecture et du patrimoine invite Benoit Marini au sein de la salle Montoire / Galerie des peintures murales. Il y présente deux oeuvres, Turbulence (2025) et Empreintes invisibles (2026).",
-   "venue": "Cité de l'architecture et du patrimoine",
-   "address": "1 , place du Trocadéro et du 11 Novembre 75016 Paris",
-   "start": "2026-10-16T12:00:00.000Z",
-   "end": "2027-01-03T19:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/12/03/huge-c451df91a622bd40881088fc445fbb63.jpg",
-   "price": "De 10 à 13 euros.",
-   "free": false,
-   "url": "https://www.paris.fr/evenements/benoit-marini-turbulence-empreintes-invisibles-128732",
-   "lat": 48.8629,
-   "lng": 2.28834
-  },
-  {
    "id": "107533",
    "title": "Les grands âges",
    "teaser": "Cette nouvelle exposition à découvrir au Musée de l’Homme est le fruit de la rencontre entre Samuel Pavard, biodémographe et spécialiste du vieillissement au Muséum, et Nikos Aliagas, artiste photographe.",
@@ -225,6 +210,21 @@
    "url": "https://www.paris.fr/evenements/helene-fauquet-vivresse-116992",
    "lat": 48.8592,
    "lng": 2.35484
+  },
+  {
+   "id": "128732",
+   "title": "Benoit Marini. Turbulence / Empreintes invisibles",
+   "teaser": "Dans le cadre du programme dédié au dialogue entre l’architecture et l'art contemporain, la Cité de l’architecture et du patrimoine invite Benoit Marini au sein de la salle Montoire / Galerie des peintures murales. Il y présente deux oeuvres, Turbulence (2025) et Empreintes invisibles (2026).",
+   "venue": "Cité de l'architecture et du patrimoine",
+   "address": "1 , place du Trocadéro et du 11 Novembre 75016 Paris",
+   "start": "2026-10-16T12:00:00.000Z",
+   "end": "2027-01-03T19:00:00.000Z",
+   "image": "https://cdn.paris.fr/qfapv4/2026/12/03/huge-c451df91a622bd40881088fc445fbb63.jpg",
+   "price": "De 10 à 13 euros.",
+   "free": false,
+   "url": "https://www.paris.fr/evenements/benoit-marini-turbulence-empreintes-invisibles-128732",
+   "lat": 48.8629,
+   "lng": 2.28834
   },
   {
    "id": "117959",
