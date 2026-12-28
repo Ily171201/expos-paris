@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T12:39:25.622Z",
+ "updatedAt": "2026-12-28T18:32:29.853Z",
  "items": [
   {
    "id": "126879",
@@ -690,21 +690,6 @@
    "url": "https://www.paris.fr/evenements/exposition-solo-la-gravite-ascendante-xia-jiqing-127878",
    "lat": 48.86565,
    "lng": 2.33207
-  },
-  {
-   "id": "117753",
-   "title": "Nicolas Flamel. Alchimiste de papier",
-   "teaser": "Alchimiste visionnaire, immortel, magicien, détenteur de secrets universels… Nicolas Flamel est de ces figures qui nourrissent les fantasmes ! Mais qu’en est-il de la réalité historique de ce bourgeois parisien du XIVe siècle ?",
-   "venue": "Musée du Cluny",
-   "address": "28, rue du Sommerard 75005 Paris",
-   "start": "2026-10-13T10:30:00.000Z",
-   "end": "2027-01-24T17:45:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/08/18/huge-546b4c3ea6f6963388dc7ad7636456a2.jpg",
-   "price": "De 12 à 14 euros.",
-   "free": false,
-   "url": "https://www.paris.fr/evenements/nicolas-flamel-alchimiste-de-papier-117753",
-   "lat": 48.85052,
-   "lng": 2.34323
   },
   {
    "id": "cluny-flamel",
