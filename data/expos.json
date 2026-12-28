@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T18:23:58.471Z",
+ "updatedAt": "2026-12-28T00:30:31.857Z",
  "items": [
   {
    "id": "126879",
@@ -690,6 +690,66 @@
    "url": "https://www.paris.fr/evenements/exposition-solo-la-gravite-ascendante-xia-jiqing-127878",
    "lat": 48.86565,
    "lng": 2.33207
+  },
+  {
+   "id": "117753",
+   "title": "Nicolas Flamel. Alchimiste de papier",
+   "teaser": "Alchimiste visionnaire, immortel, magicien, détenteur de secrets universels… Nicolas Flamel est de ces figures qui nourrissent les fantasmes ! Mais qu’en est-il de la réalité historique de ce bourgeois parisien du XIVe siècle ?",
+   "venue": "Musée du Cluny",
+   "address": "28, rue du Sommerard 75005 Paris",
+   "start": "2026-10-13T10:30:00.000Z",
+   "end": "2027-01-24T17:45:00.000Z",
+   "image": "https://cdn.paris.fr/qfapv4/2026/08/18/huge-546b4c3ea6f6963388dc7ad7636456a2.jpg",
+   "price": "De 12 à 14 euros.",
+   "free": false,
+   "url": "https://www.paris.fr/evenements/nicolas-flamel-alchimiste-de-papier-117753",
+   "lat": 48.85052,
+   "lng": 2.34323
+  },
+  {
+   "id": "117942",
+   "title": "Visionnaires. Carte blanche à Prune Nourry",
+   "teaser": "Le Petit Palais invite Prune Nourry à investir l’ensemble du musée pour mettre en lumière, dans son exposition « Visionnaires », des femmes sculptrices méconnues ou oubliées par l’Histoire de l’art.",
+   "venue": "Petit Palais - Musée des beaux-arts de la Ville de Paris",
+   "address": "2 avenue Winston-Churchill 75008 Paris",
+   "start": "2026-10-20T11:00:00.000Z",
+   "end": "2027-01-24T18:00:00.000Z",
+   "image": "https://cdn.paris.fr/qfapv4/2026/08/24/huge-684eac921ec901258807bb34d4c5e106.jpg",
+   "price": "",
+   "free": true,
+   "url": "https://www.paris.fr/evenements/visionnaires-carte-blanche-a-prune-nourry-117942",
+   "lat": 48.86608,
+   "lng": 2.31364
+  },
+  {
+   "id": "117951",
+   "title": "L'étoffe de l'artiste. De Rosa Bonheur à Sonia Delaunay",
+   "teaser": "À la suite de la redécouverte des vêtements d’Antoine Bourdelle en 2020, le musée Bourdelle explore, dans une nouvelle exposition, les représentations et les stratégies de mise en scène des artistes à travers leurs habits, de la fin du 19e siècle au milieu du 20e siècle. Le parcours de « L’étoffe de l’artiste » est ponctué de vêtements méconnus portés par des figures emblématiques ou plus confidentielles, hommes comme femmes – notamment Gustav Klimt, Rosa Bonheur, Foujita, Sonia Delaunay, Camille Bernier –, en dialogue avec des peintures, sculptures, arts graphiques et photographies.",
+   "venue": "Musée Bourdelle",
+   "address": "18, rue Antoine Bourdelle 75015 Paris",
+   "start": "2026-09-23T11:00:00.000Z",
+   "end": "2027-01-24T18:00:00.000Z",
+   "image": "https://cdn.paris.fr/qfapv4/2026/08/24/huge-5a470a2ffd4504c244df517836193b09.jpg",
+   "price": "De 10 à 12 euros.",
+   "free": false,
+   "url": "https://www.paris.fr/evenements/l-etoffe-de-l-artiste-de-rosa-bonheur-a-sonia-delaunay-117951",
+   "lat": 48.84298,
+   "lng": 2.31859
+  },
+  {
+   "id": "117747",
+   "title": "« Kerry James Marshall. The Histories »",
+   "teaser": "Le Musée d’Art Moderne de Paris présente du 18 septembre 2026 au 24 janvier 2027 la première exposition en France consacrée à l’artiste américain Kerry James Marshall (né en 1955 à Birmingham, Alabama, États-Unis).",
+   "venue": "Musée d'Art Moderne de Paris",
+   "address": "11, avenue du Président Wilson 75016 Paris",
+   "start": "2026-09-18T11:00:00.000Z",
+   "end": "2027-01-24T18:00:00.000Z",
+   "image": "https://cdn.paris.fr/qfapv4/2026/08/18/huge-0d6e2afcb827e6cc7ccca4e4b7fa2dc7.jpg",
+   "price": "De 0 à 17 euros.",
+   "free": false,
+   "url": "https://www.paris.fr/evenements/kerry-james-marshall-the-histories-117747",
+   "lat": 48.86438,
+   "lng": 2.29353
   },
   {
    "id": "cluny-flamel",
