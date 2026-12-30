@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T12:32:51.186Z",
+ "updatedAt": "2026-12-30T18:31:32.032Z",
  "items": [
   {
    "id": "126879",
@@ -722,21 +722,6 @@
    "lng": 2.31087
   },
   {
-   "id": "117951",
-   "title": "L'étoffe de l'artiste. De Rosa Bonheur à Sonia Delaunay",
-   "teaser": "À la suite de la redécouverte des vêtements d’Antoine Bourdelle en 2020, le musée Bourdelle explore, dans une nouvelle exposition, les représentations et les stratégies de mise en scène des artistes à travers leurs habits, de la fin du 19e siècle au milieu du 20e siècle. Le parcours de « L’étoffe de l’artiste » est ponctué de vêtements méconnus portés par des figures emblématiques ou plus confidentielles, hommes comme femmes – notamment Gustav Klimt, Rosa Bonheur, Foujita, Sonia Delaunay, Camille Bernier –, en dialogue avec des peintures, sculptures, arts graphiques et photographies.",
-   "venue": "Musée Bourdelle",
-   "address": "18, rue Antoine Bourdelle 75015 Paris",
-   "start": "2026-09-23T11:00:00.000Z",
-   "end": "2027-01-24T18:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/08/24/huge-5a470a2ffd4504c244df517836193b09.jpg",
-   "price": "De 10 à 12 euros.",
-   "free": false,
-   "url": "https://www.paris.fr/evenements/l-etoffe-de-l-artiste-de-rosa-bonheur-a-sonia-delaunay-117951",
-   "lat": 48.84298,
-   "lng": 2.31859
-  },
-  {
    "id": "117931",
    "title": "« Je passe ma vie à peindre ». Un parcours Claude Monet en galerie impressionniste",
    "teaser": "À l’occasion du centenaire de sa disparition, Claude Monet est mis à l’honneur dans la galerie impressionniste (salles 29 à 35) à travers un parcours dédié.",
@@ -752,64 +737,19 @@
    "lng": 2.32727
   },
   {
-   "id": "117937",
-   "title": "Eva Gonzalès. Parcours d'une artiste libre",
-   "teaser": "Le Petit Palais présente une monographie inédite consacrée à la peintre Eva Gonzalès (1847-1883), avant une étape au Van Gogh Museum d’Amsterdam en février 2027. Contemporaine de Mary Cassatt et de Berthe Morisot, auxquelles elle est souvent associée, Eva Gonzalès n’a pourtant jamais fait l’objet d’une rétrospective d’envergure, ni en France ni à l’international.",
-   "venue": "Petit Palais - Musée des beaux-arts de la Ville de Paris",
-   "address": "2 avenue Winston-Churchill 75008 Paris",
-   "start": "2026-09-15T11:00:00.000Z",
+   "id": "117951",
+   "title": "L'étoffe de l'artiste. De Rosa Bonheur à Sonia Delaunay",
+   "teaser": "À la suite de la redécouverte des vêtements d’Antoine Bourdelle en 2020, le musée Bourdelle explore, dans une nouvelle exposition, les représentations et les stratégies de mise en scène des artistes à travers leurs habits, de la fin du 19e siècle au milieu du 20e siècle. Le parcours de « L’étoffe de l’artiste » est ponctué de vêtements méconnus portés par des figures emblématiques ou plus confidentielles, hommes comme femmes – notamment Gustav Klimt, Rosa Bonheur, Foujita, Sonia Delaunay, Camille Bernier –, en dialogue avec des peintures, sculptures, arts graphiques et photographies.",
+   "venue": "Musée Bourdelle",
+   "address": "18, rue Antoine Bourdelle 75015 Paris",
+   "start": "2026-09-23T11:00:00.000Z",
    "end": "2027-01-24T18:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/08/24/huge-11b9ea9a94d0166d2e65a1b99f8fb042.png",
-   "price": "De 0 à 14 euros.",
+   "image": "https://cdn.paris.fr/qfapv4/2026/08/24/huge-5a470a2ffd4504c244df517836193b09.jpg",
+   "price": "De 10 à 12 euros.",
    "free": false,
-   "url": "https://www.paris.fr/evenements/eva-gonzales-parcours-d-une-artiste-libre-117937",
-   "lat": 48.86608,
-   "lng": 2.31364
-  },
-  {
-   "id": "117942",
-   "title": "Visionnaires. Carte blanche à Prune Nourry",
-   "teaser": "Le Petit Palais invite Prune Nourry à investir l’ensemble du musée pour mettre en lumière, dans son exposition « Visionnaires », des femmes sculptrices méconnues ou oubliées par l’Histoire de l’art.",
-   "venue": "Petit Palais - Musée des beaux-arts de la Ville de Paris",
-   "address": "2 avenue Winston-Churchill 75008 Paris",
-   "start": "2026-10-20T11:00:00.000Z",
-   "end": "2027-01-24T18:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/08/24/huge-684eac921ec901258807bb34d4c5e106.jpg",
-   "price": "",
-   "free": true,
-   "url": "https://www.paris.fr/evenements/visionnaires-carte-blanche-a-prune-nourry-117942",
-   "lat": 48.86608,
-   "lng": 2.31364
-  },
-  {
-   "id": "117747",
-   "title": "« Kerry James Marshall. The Histories »",
-   "teaser": "Le Musée d’Art Moderne de Paris présente du 18 septembre 2026 au 24 janvier 2027 la première exposition en France consacrée à l’artiste américain Kerry James Marshall (né en 1955 à Birmingham, Alabama, États-Unis).",
-   "venue": "Musée d'Art Moderne de Paris",
-   "address": "11, avenue du Président Wilson 75016 Paris",
-   "start": "2026-09-18T11:00:00.000Z",
-   "end": "2027-01-24T18:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/08/18/huge-0d6e2afcb827e6cc7ccca4e4b7fa2dc7.jpg",
-   "price": "De 0 à 17 euros.",
-   "free": false,
-   "url": "https://www.paris.fr/evenements/kerry-james-marshall-the-histories-117747",
-   "lat": 48.86438,
-   "lng": 2.29353
-  },
-  {
-   "id": "117749",
-   "title": "Simone Fattal. Des villes au fond d’un lac",
-   "teaser": "À l’automne 2026, le Musée d’Art Moderne de Paris dédie une importante exposition à Simone Fattal, artiste libano-étatsunienne née en 1942 à Damas et installée à Paris depuis de nombreuses années.",
-   "venue": "Musée d'Art Moderne de Paris",
-   "address": "11, avenue du Président Wilson 75016 Paris",
-   "start": "2026-09-18T11:00:00.000Z",
-   "end": "2027-01-24T18:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/11/20/huge-98148c224658d94ab9a0f05bd7485d3d.jpg",
-   "price": "De 0 à 17 euros.",
-   "free": false,
-   "url": "https://www.paris.fr/evenements/simone-fattal-des-villes-au-fond-d-un-lac-117749",
-   "lat": 48.86438,
-   "lng": 2.29353
+   "url": "https://www.paris.fr/evenements/l-etoffe-de-l-artiste-de-rosa-bonheur-a-sonia-delaunay-117951",
+   "lat": 48.84298,
+   "lng": 2.31859
   },
   {
    "id": "cluny-flamel",
