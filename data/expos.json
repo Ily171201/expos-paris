@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T06:46:45.029Z",
+ "updatedAt": "2026-12-31T12:36:50.892Z",
  "items": [
   {
    "id": "117725",
@@ -392,21 +392,6 @@
    "lng": 2.3623
   },
   {
-   "id": "117923",
-   "title": "Andy Warhol. La ligne et l’image",
-   "teaser": "Si le nom d’Andy Warhol évoque immédiatement les sérigraphies et les portraits de célébrités, son œuvre dessinée occupe une place essentielle dans sa pratique artistique. L’exposition « Andy Warhol. La ligne et l’image » révèle combien ce médium, loin d’être accessoire, accompagne l’ensemble de sa carrière.",
-   "venue": "Musée du Luxembourg",
-   "address": "19, rue de Vaugirard 75006 Paris",
-   "start": "2026-09-16T11:30:00.000Z",
-   "end": "2027-01-10T19:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/08/24/huge-98c9ec3092cdb000c3accd3543c4110a.jpg",
-   "price": "De 0 à 14 euros.",
-   "free": false,
-   "url": "https://www.paris.fr/evenements/andy-warhol-la-ligne-et-l-image-117923",
-   "lat": 48.84889,
-   "lng": 2.33407
-  },
-  {
    "id": "126874",
    "title": "Gerard Malanga",
    "teaser": "Figure emblématique de la Factory d’Andy Warhol, Gerard Malanga fut l’un des témoins privilégiés de la scène artistique new-yorkaise des années 1960/1970, dont il a photographié les figures, les rencontres et les moments de vie. Photographe, poète et cinéaste, il en fut à la fois un acteur et un observateur attentif. À travers une sélection de photographies, la Galerie du Jour agnès b. revient sur cette époque où artistes, musiciens, écrivains, cinéastes, danseurs et poètes se côtoyaient dans une effervescence créative et une liberté qui continuent, aujourd’hui encore, à nous fasciner.",
@@ -420,6 +405,21 @@
    "url": "https://www.paris.fr/evenements/gerard-malanga-126874",
    "lat": 48.83131,
    "lng": 2.37504
+  },
+  {
+   "id": "117923",
+   "title": "Andy Warhol. La ligne et l’image",
+   "teaser": "Si le nom d’Andy Warhol évoque immédiatement les sérigraphies et les portraits de célébrités, son œuvre dessinée occupe une place essentielle dans sa pratique artistique. L’exposition « Andy Warhol. La ligne et l’image » révèle combien ce médium, loin d’être accessoire, accompagne l’ensemble de sa carrière.",
+   "venue": "Musée du Luxembourg",
+   "address": "19, rue de Vaugirard 75006 Paris",
+   "start": "2026-09-16T11:30:00.000Z",
+   "end": "2027-01-10T19:00:00.000Z",
+   "image": "https://cdn.paris.fr/qfapv4/2026/08/24/huge-98c9ec3092cdb000c3accd3543c4110a.jpg",
+   "price": "De 0 à 14 euros.",
+   "free": false,
+   "url": "https://www.paris.fr/evenements/andy-warhol-la-ligne-et-l-image-117923",
+   "lat": 48.84889,
+   "lng": 2.33407
   },
   {
    "id": "116713",
