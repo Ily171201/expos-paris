@@ -1,21 +1,6 @@
 {
- "updatedAt": "2026-12-31T18:30:52.671Z",
+ "updatedAt": "2027-01-01T00:31:23.557Z",
  "items": [
-  {
-   "id": "117725",
-   "title": "The History of Tears",
-   "teaser": "Pinault Collection présente dans la Rotonde et les vingt-quatre vitrines de la Bourse de Commerce une exposition de l'artiste américaine Barbara Kruger, « The History of Tears ».",
-   "venue": "Bourse de Commerce — Pinault Collection",
-   "address": "2, rue de Viarmes 75001 Paris",
-   "start": "2026-10-07T12:00:00.000Z",
-   "end": "2026-12-31T19:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/08/18/huge-6a19499d613f66a66149b66d3afad4ca.jpg",
-   "price": "De 10 à 15 euros.",
-   "free": false,
-   "url": "https://www.paris.fr/evenements/the-history-of-tears-117725",
-   "lat": 48.86295,
-   "lng": 2.3424
-  },
   {
    "id": "126331",
    "title": "Balade en mer",
