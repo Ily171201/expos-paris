@@ -1,21 +1,6 @@
 {
- "updatedAt": "2027-01-01T18:25:33.348Z",
+ "updatedAt": "2027-01-02T00:28:48.953Z",
  "items": [
-  {
-   "id": "126331",
-   "title": "Balade en mer",
-   "teaser": "Laissez-vous guider jusqu'au bord de mer, en compagnie d'un·e médiateur·trice !",
-   "venue": "Lafayette Anticipations",
-   "address": "9 rue du Plâtre 75004 Paris",
-   "start": "2026-10-22T18:00:00.000Z",
-   "end": "2027-01-01T17:45:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/10/20/huge-f2e84f768c0dc4c4d5ba3c675f3802e2.jpeg",
-   "price": "",
-   "free": true,
-   "url": "https://www.paris.fr/evenements/balade-en-mer-126331",
-   "lat": 48.8592,
-   "lng": 2.35484
-  },
   {
    "id": "128817",
    "title": "Juanjo Guarnido - « Le Dernier Croque-Mitaine »",
@@ -347,21 +332,6 @@
    "lng": 2.35542
   },
   {
-   "id": "116800",
-   "title": "Soleil et Lune. Andreas Eriksson en dialogue avec Ivan Aguéli",
-   "teaser": "L’Institut suédois consacre son exposition d’automne à Andreas Eriksson (né en 1975), figure majeure de la scène artistique contemporaine. Son œuvre méditative, aux tons terreux et végétaux, est mise en regard de celle d'Ivan Aguéli (1869 – 1917), artiste, penseur et grand voyageur.",
-   "venue": "Institut suédois",
-   "address": "11, rue Payenne 75003 Paris",
-   "start": "2026-10-20T13:00:00.000Z",
-   "end": "2027-01-10T19:00:00.000Z",
-   "image": "https://cdn.paris.fr/qfapv4/2026/07/21/huge-757686f419a37ae26c7ff42acf018c6a.jpg",
-   "price": "",
-   "free": true,
-   "url": "https://www.paris.fr/evenements/soleil-et-lune-andreas-eriksson-en-dialogue-avec-ivan-agueli-116800",
-   "lat": 48.85811,
-   "lng": 2.3623
-  },
-  {
    "id": "126874",
    "title": "Gerard Malanga",
    "teaser": "Figure emblématique de la Factory d’Andy Warhol, Gerard Malanga fut l’un des témoins privilégiés de la scène artistique new-yorkaise des années 1960/1970, dont il a photographié les figures, les rencontres et les moments de vie. Photographe, poète et cinéaste, il en fut à la fois un acteur et un observateur attentif. À travers une sélection de photographies, la Galerie du Jour agnès b. revient sur cette époque où artistes, musiciens, écrivains, cinéastes, danseurs et poètes se côtoyaient dans une effervescence créative et une liberté qui continuent, aujourd’hui encore, à nous fasciner.",
@@ -375,6 +345,21 @@
    "url": "https://www.paris.fr/evenements/gerard-malanga-126874",
    "lat": 48.83131,
    "lng": 2.37504
+  },
+  {
+   "id": "116800",
+   "title": "Soleil et Lune. Andreas Eriksson en dialogue avec Ivan Aguéli",
+   "teaser": "L’Institut suédois consacre son exposition d’automne à Andreas Eriksson (né en 1975), figure majeure de la scène artistique contemporaine. Son œuvre méditative, aux tons terreux et végétaux, est mise en regard de celle d'Ivan Aguéli (1869 – 1917), artiste, penseur et grand voyageur.",
+   "venue": "Institut suédois",
+   "address": "11, rue Payenne 75003 Paris",
+   "start": "2026-10-20T13:00:00.000Z",
+   "end": "2027-01-10T19:00:00.000Z",
+   "image": "https://cdn.paris.fr/qfapv4/2026/07/21/huge-757686f419a37ae26c7ff42acf018c6a.jpg",
+   "price": "",
+   "free": true,
+   "url": "https://www.paris.fr/evenements/soleil-et-lune-andreas-eriksson-en-dialogue-avec-ivan-agueli-116800",
+   "lat": 48.85811,
+   "lng": 2.3623
   },
   {
    "id": "117724",
